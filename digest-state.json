@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-11-29T13:10:00Z",
-  "last_run_window": "Sun 29 Nov ~09:10 MYT through ~21:10 MYT (weekend; US closed; searches returned no dated 28-29 Nov 2026 reports, no material change)",
+  "last_run_utc": "2026-11-30T01:10:00Z",
+  "last_run_window": "Sun 29 Nov ~21:10 MYT through Mon 30 Nov ~09:10 MYT (weekend; also back-fills Fri 27 Nov half-day close; no dated weekend macro news found)",
   "stories": [
     {
       "id": "nasdaq-nov2-session",
@@ -258,6 +258,12 @@
       "id": "brent-nov26",
       "headline": "Brent ~$90.8, WTI ~$84.1 (down from ~$98 stored); war began late Feb",
       "score": 3,
+      "direction": "bullish"
+    },
+    {
+      "id": "nasdaq-nov27-blackfriday-rally",
+      "headline": "Fri 27 Nov half-day: S&P +1.60% to 7,297.49, Nasdaq Comp +2.31% to 24,129.50, Dow +1.18%; week S&P +5.6% (best since Apr 2025), Nasdaq +6.7%; chips/AI lead (secondary sources, minor figure variance)",
+      "score": 6,
       "direction": "bullish"
     }
   ]
