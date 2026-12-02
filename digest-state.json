@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-01T13:05:11Z",
-  "last_run_window": "Tue 1 Dec ~09:10 MYT through ~21:05 MYT (pre US Tue session; searches returned no dated material news)",
+  "last_run_utc": "2026-12-02T01:10:00Z",
+  "last_run_window": "Tue 1 Dec ~21:05 MYT through Wed 2 Dec ~09:10 MYT (US Tue 1 Dec session)",
   "stories": [
     {
       "id": "nasdaq-nov2-session",
@@ -265,6 +265,24 @@
       "headline": "Fri 27 Nov half-day: S&P +1.60% to 7,297.49, Nasdaq Comp +2.31% to 24,129.50, Dow +1.18%; week S&P +5.6% (best since Apr 2025), Nasdaq +6.7%; chips/AI lead (secondary sources, minor figure variance)",
       "score": 6,
       "direction": "bullish"
+    },
+    {
+      "id": "nasdaq-dec1-ai-rebound",
+      "headline": "Tue 1 Dec: S&P +0.8% to 7,404.20, Nasdaq Comp +1.3% to 24,800.05, Dow +0.2%; chips/Nvidia lead AI rebound (AP figures via secondary summary)",
+      "score": 5,
+      "direction": "bullish"
+    },
+    {
+      "id": "ust-10yr-dec1-above-5",
+      "headline": "10yr reportedly topped 5% Tue ahead of Fed (secondary sources; conflicts with stored ~4.94% 20 Nov, unverified)",
+      "score": 5,
+      "direction": "bearish"
+    },
+    {
+      "id": "dec-hike-odds-dec1",
+      "headline": "Dec 9 FOMC (2pm ET, Warsh 2:30pm): 25bp hike ~89% priced; ~60% odds of two hikes by 27 Jan",
+      "score": 6,
+      "direction": "bearish"
     }
   ]
 }
