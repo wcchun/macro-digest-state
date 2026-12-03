@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-02T13:05:23Z",
-  "last_run_window": "Wed 2 Dec ~09:10 MYT through ~21:05 MYT (pre-market ahead of US Wed 2 Dec session)",
+  "last_run_utc": "2026-12-03T01:10:00Z",
+  "last_run_window": "Wed 2 Dec ~21:05 MYT through Thu 3 Dec ~09:10 MYT (US Wed 2 Dec session, after-hours, pre-market ahead of Thu 3 Dec)",
   "stories": [
     {
       "id": "nasdaq-nov2-session",
@@ -256,9 +256,9 @@
     },
     {
       "id": "brent-nov26",
-      "headline": "Brent ~$90.8, WTI ~$84.1 (down from ~$98 stored); war began late Feb",
+      "headline": "Brent ~$95 (up from ~$90.8 stored) on Gulf tanker tension; Hormuz-mines headline single low-reliability source (ZeroHedge)",
       "score": 3,
-      "direction": "bullish"
+      "direction": "bearish"
     },
     {
       "id": "nasdaq-nov27-blackfriday-rally",
@@ -274,20 +274,32 @@
     },
     {
       "id": "ust-10yr-dec1-above-5",
-      "headline": "10yr ~5.08% (two-week high 5.076%) Wed pre-market per Reuters; confirms >5% level (supersedes unverified flags)",
+      "headline": "10yr ~5.08% Wed (from ~5.06% Tue close); >5% level holds; strong data + oil cited (Reuters/FXStreet/Benzinga via aggregators)",
       "score": 5,
       "direction": "bearish"
     },
     {
       "id": "dec-hike-odds-dec1",
-      "headline": "Dec 9 FOMC (2pm ET, Warsh 2:30pm): 25bp hike ~88-94% priced (source variance); ~60% odds of two hikes by 27 Jan",
+      "headline": "Dec 9 FOMC (2pm ET, Warsh 2:30pm): 25bp hike ~90% priced; some 50bp bets building; ISM services Thu 3 Dec, NFP Fri 4 Dec precede",
       "score": 6,
       "direction": "bearish"
     },
     {
       "id": "dxy-21m-high-dec2",
-      "headline": "Dollar near 21-month high on Fed bets, yen through 160 (Reuters via MarketScreener, Wed 2 Dec)",
+      "headline": "Dollar multi-month/21-month high; yen ~161.2, back in intervention-watch territory (Wed 2 Dec; FXStreet/Reuters)",
       "score": 4,
+      "direction": "bearish"
+    },
+    {
+      "id": "nasdaq-dec2-close",
+      "headline": "Wed 2 Dec: Nasdaq Comp ~-0.27% to 24,733.82 (another source -0.4%), S&P ~+0.2%, Dow ~+0.8% (health care); snaps 3-day rally; magnitude varies by source",
+      "score": 5,
+      "direction": "bearish"
+    },
+    {
+      "id": "nvda-huang-hearing-dec2",
+      "headline": "Nvidia -2.3% (one source -4%) as Huang congressional closed-door appearance digested; Nasdaq futs slipped; Taiwan swung +2.7%/-1.5%; role still conflicting (sources say both former and current CEO)",
+      "score": 5,
       "direction": "bearish"
     }
   ]
