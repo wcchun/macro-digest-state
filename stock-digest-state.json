@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2026-12-02T13:06:12Z",
+  "last_run_utc": "2026-12-03T01:05:54Z",
   "tickers": {
     "PLTR": {
-      "last_run_window": "delta since Wed 2 Dec ~09:05 MYT (chained run, Wed 2 Dec ~21:10 MYT): searches returned no dated in-window items; nothing new scoring 4+.",
+      "last_run_window": "delta since Wed 2 Dec ~21:10 MYT (chained run, Thu 3 Dec ~09:10 MYT): searches returned no dated in-window items; nothing new scoring 4+.",
       "stories": [
         {
           "id": "maven-anthropic-supply-chain-risk-ruling-aug27",
@@ -319,8 +319,14 @@
       ]
     },
     "TSLA": {
-      "last_run_window": "delta since Wed 2 Dec ~09:05 MYT (chained run, Wed 2 Dec ~21:10 MYT): searches returned no dated in-window items; nothing new scoring 4+.",
+      "last_run_window": "delta since Wed 2 Dec ~21:10 MYT (chained run, Thu 3 Dec ~09:10 MYT): searches returned no dated in-window items; nothing new scoring 4+.",
       "stories": [
+        {
+          "id": "tsla-annual-meeting-dec3-iss-gl-against-denholm",
+          "headline": "Annual meeting Dec 3 (3pm CT) at Giga Texas; ISS/Glass Lewis reportedly recommend against Denholm re-election (blog-sourced, unverified)",
+          "score": 3,
+          "direction": "neutral"
+        },
         {
           "id": "project-crystal-sun-solar-factory-tx-aug11-12",
           "headline": "Tesla files $10.1B 'Project Crystal Sun' solar-cell factory tax-incentive application in Fort Bend County, TX (filed Aug 11); ingot-to-module facility, ~9,712 permanent jobs, construction 2026-2028, commercial production targeted Q1 2029; company says it is still evaluating a competing out-of-state site so the commitment is non-binding; VC Chamath Palihapitiya's Aug 12 'all in on nuclear/solar' post amplified retail attention",
@@ -870,7 +876,7 @@
       ]
     },
     "FIG": {
-      "last_run_window": "delta since Wed 2 Dec ~09:05 MYT (chained run, Wed 2 Dec ~21:10 MYT): searches returned no dated in-window items; nothing new scoring 4+.",
+      "last_run_window": "delta since Wed 2 Dec ~21:10 MYT (chained run, Thu 3 Dec ~09:10 MYT): searches returned no dated in-window items; nothing new scoring 4+.",
       "stories": [
         {
           "id": "config-2026-ai-feature-suite",
@@ -1060,7 +1066,7 @@
       ]
     },
     "ECHO": {
-      "last_run_window": "delta since Wed 2 Dec ~09:05 MYT (chained run, Wed 2 Dec ~21:10 MYT): searches returned no dated in-window items; nothing new scoring 4+.",
+      "last_run_window": "delta since Wed 2 Dec ~21:10 MYT (chained run, Thu 3 Dec ~09:10 MYT): searches returned no dated in-window items; nothing new scoring 4+.",
       "stories": [
         {
           "id": "echo-hughes-examiner-fraudulent-transfer-allegations-aug26",
@@ -1101,7 +1107,7 @@
       ]
     },
     "ONDS": {
-      "last_run_window": "delta since Wed 2 Dec ~09:05 MYT (chained run, Wed 2 Dec ~21:10 MYT): searches returned no dated in-window items; nothing new scoring 4+.",
+      "last_run_window": "delta since Wed 2 Dec ~21:10 MYT (chained run, Thu 3 Dec ~09:10 MYT): searches returned no dated in-window items; nothing new scoring 4+.",
       "stories": [
         {
           "id": "onds-insignito-ottopia-caribou-acquisition-sep23",
