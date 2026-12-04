@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2026-12-03T13:06:02Z",
+  "last_run_utc": "2026-12-04T01:08:00Z",
   "tickers": {
     "PLTR": {
-      "last_run_window": "delta since Thu 3 Dec ~09:05 MYT (chained run, Thu 3 Dec ~21:05 MYT): searches returned no dated in-window items; nothing new scoring 4+.",
+      "last_run_window": "delta since Thu 3 Dec ~21:05 MYT (chained run, Fri 4 Dec ~09:05 MYT): 2 catch-up items from 1-2 Dec surfaced (FIS deal, Bernstein/Stifel initiations).",
       "stories": [
         {
           "id": "maven-anthropic-supply-chain-risk-ruling-aug27",
@@ -315,11 +315,23 @@
           "headline": "Q3 rev $2.31B vs ~$2.18B est (+96% y/y), adj EPS $0.44 vs ~$0.41; FY26 rev guide raised to ~$8.53B, Q4 guide ~$2.65B; US commercial +148% to $984M passes US gov; stock -3% regular then ~-3.8% AH on valuation",
           "score": 8,
           "direction": "neutral"
+        },
+        {
+          "id": "pltr-fis-5yr-foundry-aip-deal-dec1",
+          "headline": "Palantir signs five-year Foundry/AIP deal with FIS (Italian API maker, Bain-backed); financial terms undisclosed",
+          "score": 4,
+          "direction": "bullish"
+        },
+        {
+          "id": "pltr-bernstein-stifel-initiations-buy-dec1",
+          "headline": "Bernstein (Weed) initiates Outperform PT $274 and Stifel (Reback) initiates Buy PT $205",
+          "score": 5,
+          "direction": "bullish"
         }
       ]
     },
     "TSLA": {
-      "last_run_window": "delta since Thu 3 Dec ~09:05 MYT (chained run, Thu 3 Dec ~21:05 MYT): searches returned no dated in-window items; nothing new scoring 4+.",
+      "last_run_window": "delta since Thu 3 Dec ~21:05 MYT (chained run, Fri 4 Dec ~09:05 MYT): annual-meeting commentary, Miami Cybercab date, crash-data critique.",
       "stories": [
         {
           "id": "tsla-annual-meeting-dec3-iss-gl-against-denholm",
@@ -872,11 +884,29 @@
           "headline": "Canaccord raises PT to $442 from $410; Deutsche reiterates Buy; Goldman Neutral $360; Gary Black questions reported 75% FSD attach rate (may include free-trial users)",
           "score": 3,
           "direction": "neutral"
+        },
+        {
+          "id": "tsla-cybercab-miami-paid-launch-dec10",
+          "headline": "Tesla teases Cybercab paid passenger service in Miami from Dec 10 (third city after Austin, Dallas)",
+          "score": 4,
+          "direction": "bullish"
+        },
+        {
+          "id": "tsla-shareholder-meeting-musk-claims-dec3",
+          "headline": "Annual meeting: Musk '99% confident' unsupervised driving works 'everywhere on Earth next year'; Cybertruck line may survive in limited form; no Cybercab owner-ride timeline",
+          "score": 3,
+          "direction": "neutral"
+        },
+        {
+          "id": "tsla-cybercab-crash-data-odowd-critique-dec3",
+          "headline": "Dan O'Dowd/Electrek critique of robotaxi crash rate (232k mi/crash vs ~530k human); 8 Cybercab NHTSA crash reports",
+          "score": 3,
+          "direction": "bearish"
         }
       ]
     },
     "FIG": {
-      "last_run_window": "delta since Thu 3 Dec ~09:05 MYT (chained run, Thu 3 Dec ~21:05 MYT): searches returned no dated in-window items; nothing new scoring 4+.",
+      "last_run_window": "delta since Thu 3 Dec ~21:05 MYT (chained run, Fri 4 Dec ~09:05 MYT): no new in-window items scoring 4+.",
       "stories": [
         {
           "id": "config-2026-ai-feature-suite",
@@ -1066,7 +1096,7 @@
       ]
     },
     "ECHO": {
-      "last_run_window": "delta since Thu 3 Dec ~09:05 MYT (chained run, Thu 3 Dec ~21:05 MYT): searches returned no dated in-window items; nothing new scoring 4+.",
+      "last_run_window": "delta since Thu 3 Dec ~21:05 MYT (chained run, Fri 4 Dec ~09:05 MYT): no new in-window items scoring 4+.",
       "stories": [
         {
           "id": "echo-hughes-examiner-fraudulent-transfer-allegations-aug26",
@@ -1107,7 +1137,7 @@
       ]
     },
     "ONDS": {
-      "last_run_window": "delta since Thu 3 Dec ~09:05 MYT (chained run, Thu 3 Dec ~21:05 MYT): searches returned no dated in-window items; nothing new scoring 4+.",
+      "last_run_window": "delta since Thu 3 Dec ~21:05 MYT (chained run, Fri 4 Dec ~09:05 MYT): no new in-window items scoring 4+.",
       "stories": [
         {
           "id": "onds-insignito-ottopia-caribou-acquisition-sep23",
