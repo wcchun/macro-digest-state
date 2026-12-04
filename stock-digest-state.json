@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2026-12-04T01:08:00Z",
+  "last_run_utc": "2026-12-04T13:05:00Z",
   "tickers": {
     "PLTR": {
-      "last_run_window": "delta since Thu 3 Dec ~21:05 MYT (chained run, Fri 4 Dec ~09:05 MYT): 2 catch-up items from 1-2 Dec surfaced (FIS deal, Bernstein/Stifel initiations).",
+      "last_run_window": "delta since Fri 4 Dec ~09:08 MYT (chained run, Fri 4 Dec ~21:05 MYT): no new dated in-window items found scoring 4+.",
       "stories": [
         {
           "id": "maven-anthropic-supply-chain-risk-ruling-aug27",
@@ -331,7 +331,7 @@
       ]
     },
     "TSLA": {
-      "last_run_window": "delta since Thu 3 Dec ~21:05 MYT (chained run, Fri 4 Dec ~09:05 MYT): annual-meeting commentary, Miami Cybercab date, crash-data critique.",
+      "last_run_window": "delta since Fri 4 Dec ~09:08 MYT (chained run, Fri 4 Dec ~21:05 MYT): no new dated in-window items found scoring 4+.",
       "stories": [
         {
           "id": "tsla-annual-meeting-dec3-iss-gl-against-denholm",
@@ -906,7 +906,7 @@
       ]
     },
     "FIG": {
-      "last_run_window": "delta since Thu 3 Dec ~21:05 MYT (chained run, Fri 4 Dec ~09:05 MYT): no new in-window items scoring 4+.",
+      "last_run_window": "delta since Fri 4 Dec ~09:08 MYT (chained run, Fri 4 Dec ~21:05 MYT): no new dated in-window items found scoring 4+.",
       "stories": [
         {
           "id": "config-2026-ai-feature-suite",
@@ -1096,7 +1096,7 @@
       ]
     },
     "ECHO": {
-      "last_run_window": "delta since Thu 3 Dec ~21:05 MYT (chained run, Fri 4 Dec ~09:05 MYT): no new in-window items scoring 4+.",
+      "last_run_window": "delta since Fri 4 Dec ~09:08 MYT (chained run, Fri 4 Dec ~21:05 MYT): no new dated in-window items found scoring 4+.",
       "stories": [
         {
           "id": "echo-hughes-examiner-fraudulent-transfer-allegations-aug26",
@@ -1137,7 +1137,7 @@
       ]
     },
     "ONDS": {
-      "last_run_window": "delta since Thu 3 Dec ~21:05 MYT (chained run, Fri 4 Dec ~09:05 MYT): no new in-window items scoring 4+.",
+      "last_run_window": "delta since Fri 4 Dec ~09:08 MYT (chained run, Fri 4 Dec ~21:05 MYT): no new dated in-window items found scoring 4+.",
       "stories": [
         {
           "id": "onds-insignito-ottopia-caribou-acquisition-sep23",
