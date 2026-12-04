@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-03T13:10:00Z",
-  "last_run_window": "Thu 3 Dec ~09:10 MYT through ~21:10 MYT (Asia session, pre-US-open Thu 3 Dec); no verifiable new items found",
+  "last_run_utc": "2026-12-04T01:10:00Z",
+  "last_run_window": "Thu 3 Dec ~21:10 MYT through Fri 4 Dec ~09:10 MYT (US session Thu 3 Dec + after-hours); magnitudes from secondary sources",
   "stories": [
     {
       "id": "nasdaq-nov2-session",
@@ -300,6 +300,24 @@
       "id": "nvda-huang-hearing-dec2",
       "headline": "Nvidia -2.3% (one source -4%) as Huang congressional closed-door appearance digested; Nasdaq futs slipped; Taiwan swung +2.7%/-1.5%; role still conflicting (sources say both former and current CEO)",
       "score": 5,
+      "direction": "bearish"
+    },
+    {
+      "id": "ism-services-nov",
+      "headline": "Nov ISM services 55.8 vs ~54.6 exp; prices paid 68.5, employment 48.9 (secondary sources: Newsquawk/StockNow)",
+      "score": 5,
+      "direction": "bearish"
+    },
+    {
+      "id": "thu-dec3-session-mixed",
+      "headline": "Thu 3 Dec: US stocks mixed, S&P ~flat after early dip; AI cyber-security-risk sentiment swings; 10yr >5% (Schaeffer's/Newsquawk; closing figures unverified)",
+      "score": 4,
+      "direction": "neutral"
+    },
+    {
+      "id": "nvda-senate-testimony-dec3",
+      "headline": "Huang Senate Banking testimony Thu did little to ease legal uncertainty on Nvidia (TipRanks/Newsquawk; role still conflicting)",
+      "score": 4,
       "direction": "bearish"
     }
   ]
