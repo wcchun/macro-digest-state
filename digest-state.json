@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-04T13:05:00Z",
-  "last_run_window": "Fri 4 Dec ~09:10 MYT through ~21:05 MYT (pre-market; Nov NFP due 21:30 MYT not yet out); no material new items found",
+  "last_run_utc": "2026-12-05T01:10:00Z",
+  "last_run_window": "Fri 4 Dec ~21:05 MYT through Sat 5 Dec ~09:10 MYT (Nov NFP 21:30 MYT, full Fri US session, after-hours)",
   "stories": [
     {
       "id": "nasdaq-nov2-session",
@@ -279,12 +279,6 @@
       "direction": "bearish"
     },
     {
-      "id": "dec-hike-odds-dec1",
-      "headline": "Dec 9 FOMC (2pm ET, Warsh 2:30pm): 25bp hike ~90% priced; some 50bp bets building; ISM services Thu 3 Dec, NFP Fri 4 Dec precede",
-      "score": 6,
-      "direction": "bearish"
-    },
-    {
       "id": "dxy-21m-high-dec2",
       "headline": "Dollar multi-month/21-month high; yen ~161.2, back in intervention-watch territory (Wed 2 Dec; FXStreet/Reuters)",
       "score": 4,
@@ -318,6 +312,48 @@
       "id": "nvda-senate-testimony-dec3",
       "headline": "Huang Senate Banking testimony Thu did little to ease legal uncertainty on Nvidia (TipRanks/Newsquawk; role still conflicting)",
       "score": 4,
+      "direction": "bearish"
+    },
+    {
+      "id": "nov-nfp-miss",
+      "headline": "Nov NFP -6K vs +86K exp; unemployment 4.0% (from 4.1%) on -178K labor force; AHE +0.2% m/m; Sep/Oct revised -78K; 3m avg 47K (CNBC)",
+      "score": 7,
+      "direction": "neutral"
+    },
+    {
+      "id": "ai-selloff-dec4",
+      "headline": "Fri 4 Dec: Nasdaq Comp -2.37% to 24,186.78, S&P -1.47% to 7,297.07, Dow -0.77%, XLK -3%+; OpenAI ~$50B annualized rev flat/20% below target (WSJ); VIX ~21.7",
+      "score": 8,
+      "direction": "bearish"
+    },
+    {
+      "id": "nvda-10q-delay-dec4",
+      "headline": "Nvidia -7%+, AMD -7%+ Fri; Semafor: Nvidia to delay 10-Q again (single-source, unverified)",
+      "score": 6,
+      "direction": "bearish"
+    },
+    {
+      "id": "ust-10yr-dec4-close",
+      "headline": "Fri 4 Dec: 10yr ~5.02% (-5bp) after weak NFP; widget figure, unverified",
+      "score": 4,
+      "direction": "bullish"
+    },
+    {
+      "id": "btc-below-50k-dec4",
+      "headline": "Bitcoin <$50K first time in ~2 yrs (low ~48K); gold +1.3% ~$3,820; risk-off tell",
+      "score": 3,
+      "direction": "bearish"
+    },
+    {
+      "id": "ant-nasdaq100-dec21",
+      "headline": "Anthropic (ANT) joins Nasdaq-100 on 21 Dec; closed higher Fri",
+      "score": 3,
+      "direction": "neutral"
+    },
+    {
+      "id": "dec-hike-odds-dec4",
+      "headline": "Dec 9 FOMC (2pm ET): weak NFP removes 50bp tail; 25bp hike still the base case, pricing tilted further to 25bp (CNBC/Yahoo; no exact odds)",
+      "score": 5,
       "direction": "bearish"
     }
   ]
