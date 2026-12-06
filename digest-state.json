@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-05T01:10:00Z",
-  "last_run_window": "Fri 4 Dec ~21:05 MYT through Sat 5 Dec ~09:10 MYT (Nov NFP 21:30 MYT, full Fri US session, after-hours)",
+  "last_run_utc": "2026-12-06T01:10:00Z",
+  "last_run_window": "Sat 5 Dec ~09:10 MYT through Sun 6 Dec ~09:10 MYT (weekend; US markets closed; no material new information found)",
   "stories": [
     {
       "id": "nasdaq-nov2-session",
@@ -354,6 +354,12 @@
       "id": "dec-hike-odds-dec4",
       "headline": "Dec 9 FOMC (2pm ET): weak NFP removes 50bp tail; 25bp hike still the base case, pricing tilted further to 25bp (CNBC/Yahoo; no exact odds)",
       "score": 5,
+      "direction": "bearish"
+    },
+    {
+      "id": "ricketts-coons-chip-export-bill",
+      "headline": "Ricketts/Coons bill to block advanced AI chip exports to China >2 yrs (reported intro 4 Dec; dating unreliable, single aggregator); Lutnick Senate Banking hearing Thu 10 Dec",
+      "score": 3,
       "direction": "bearish"
     }
   ]
