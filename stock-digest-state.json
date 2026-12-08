@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2026-12-08T01:05:07Z",
+  "last_run_utc": "2026-12-08T13:05:22Z",
   "tickers": {
     "PLTR": {
-      "last_run_window": "delta since Mon 7 Dec ~21:05 MYT (chained run, Tue 8 Dec ~09:05 MYT; Mon 7 Dec US session covered): searches returned no new dated in-window items scoring 4+.",
+      "last_run_window": "delta since Tue 8 Dec ~09:05 MYT (chained run, Tue 8 Dec ~21:05 MYT): searches returned no verifiable new dated in-window items scoring 4+.",
       "stories": [
         {
           "id": "maven-anthropic-supply-chain-risk-ruling-aug27",
@@ -331,7 +331,7 @@
       ]
     },
     "TSLA": {
-      "last_run_window": "delta since Mon 7 Dec ~21:05 MYT (chained run, Tue 8 Dec ~09:05 MYT; Mon 7 Dec US session covered): searches returned no new dated in-window items scoring 4+.",
+      "last_run_window": "delta since Tue 8 Dec ~09:05 MYT (chained run, Tue 8 Dec ~21:05 MYT): searches returned no verifiable new dated in-window items scoring 4+.",
       "stories": [
         {
           "id": "tsla-annual-meeting-dec3-iss-gl-against-denholm",
@@ -906,7 +906,7 @@
       ]
     },
     "FIG": {
-      "last_run_window": "delta since Mon 7 Dec ~21:05 MYT (chained run, Tue 8 Dec ~09:05 MYT; Mon 7 Dec US session covered): searches returned no new dated in-window items scoring 4+.",
+      "last_run_window": "delta since Tue 8 Dec ~09:05 MYT (chained run, Tue 8 Dec ~21:05 MYT): searches returned no verifiable new dated in-window items scoring 4+.",
       "stories": [
         {
           "id": "config-2026-ai-feature-suite",
@@ -1096,7 +1096,7 @@
       ]
     },
     "ECHO": {
-      "last_run_window": "delta since Mon 7 Dec ~21:05 MYT (chained run, Tue 8 Dec ~09:05 MYT; Mon 7 Dec US session covered): searches returned no new dated in-window items scoring 4+.",
+      "last_run_window": "delta since Tue 8 Dec ~09:05 MYT (chained run, Tue 8 Dec ~21:05 MYT): searches returned no verifiable new dated in-window items scoring 4+.",
       "stories": [
         {
           "id": "echo-hughes-examiner-fraudulent-transfer-allegations-aug26",
@@ -1137,7 +1137,7 @@
       ]
     },
     "ONDS": {
-      "last_run_window": "delta since Mon 7 Dec ~21:05 MYT (chained run, Tue 8 Dec ~09:05 MYT; Mon 7 Dec US session covered): searches returned no new dated in-window items scoring 4+.",
+      "last_run_window": "delta since Tue 8 Dec ~09:05 MYT (chained run, Tue 8 Dec ~21:05 MYT): searches returned no verifiable new dated in-window items scoring 4+.",
       "stories": [
         {
           "id": "onds-insignito-ottopia-caribou-acquisition-sep23",
