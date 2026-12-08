@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-08T01:04:28Z",
-  "last_run_window": "Mon 7 Dec ~21:05 MYT through Tue 8 Dec ~09:05 MYT (US session Mon 7 Dec + overnight; searches returned nothing dated 7-8 Dec 2026; no material new information)",
+  "last_run_utc": "2026-12-08T13:04:21Z",
+  "last_run_window": "Tue 8 Dec ~09:05 MYT through ~21:05 MYT (captures Mon 7 Dec US session close, which prior run missed, plus pre-FOMC Tue; no Tue 8 Dec US-session data yet)",
   "stories": [
     {
       "id": "nasdaq-nov2-session",
@@ -359,6 +359,18 @@
     {
       "id": "ricketts-coons-chip-export-bill",
       "headline": "Ricketts/Coons bill to block advanced AI chip exports to China >2 yrs (reported intro 4 Dec; dating unreliable, single aggregator); Lutnick Senate Banking hearing Thu 10 Dec",
+      "score": 3,
+      "direction": "bearish"
+    },
+    {
+      "id": "nasdaq-dec7-close",
+      "headline": "Mon 7 Dec: Nasdaq Comp -1.49% to 23,826.04, S&P -1.02% to 7,222.54, Dow -0.67%, R2K -1.81%; AI valuation anxiety (Amodei warnings) ahead of Wed FOMC; VIX highest since late Nov (Investing.com/Invezz/Vistap)",
+      "score": 6,
+      "direction": "bearish"
+    },
+    {
+      "id": "tsla-spacex-merger-end-dec7",
+      "headline": "Tesla -~11% after SpaceX merger talks ended; Nvidia also a drag Mon (Kiplinger; magnitude single source)",
       "score": 3,
       "direction": "bearish"
     }
