@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2026-12-08T13:05:22Z",
+  "last_run_utc": "2026-12-09T01:05:40Z",
   "tickers": {
     "PLTR": {
-      "last_run_window": "delta since Tue 8 Dec ~09:05 MYT (chained run, Tue 8 Dec ~21:05 MYT): searches returned no verifiable new dated in-window items scoring 4+.",
+      "last_run_window": "delta since Tue 8 Dec ~21:05 MYT (chained run, Wed 9 Dec ~09:05 MYT): no verifiable new dated in-window items scoring 4+.",
       "stories": [
         {
           "id": "maven-anthropic-supply-chain-risk-ruling-aug27",
@@ -331,7 +331,7 @@
       ]
     },
     "TSLA": {
-      "last_run_window": "delta since Tue 8 Dec ~09:05 MYT (chained run, Tue 8 Dec ~21:05 MYT): searches returned no verifiable new dated in-window items scoring 4+.",
+      "last_run_window": "delta since Tue 8 Dec ~21:05 MYT (chained run, Wed 9 Dec ~09:05 MYT): no new in-window items; late-caught Mon 7 Dec items added to the tracked list.",
       "stories": [
         {
           "id": "tsla-annual-meeting-dec3-iss-gl-against-denholm",
@@ -902,11 +902,23 @@
           "headline": "Dan O'Dowd/Electrek critique of robotaxi crash rate (232k mi/crash vs ~530k human); 8 Cybercab NHTSA crash reports",
           "score": 3,
           "direction": "bearish"
+        },
+        {
+          "id": "tesla-spacex-merger-talks-ended-dec7",
+          "headline": "Tesla and SpaceX end merger talks (filings Mon 7 Dec): special committees could not agree terms, chiefly valuation, and were dissolved; Musk says a deal 'could still happen at one point but is clearly off for now'; TSLA -10.4% Mon, a further ~-1.8% Tue; partnership on Terafab continues. Late catch: not in earlier state.",
+          "score": 8,
+          "direction": "bearish"
+        },
+        {
+          "id": "bnp-paribas-downgrade-underperform-pt268-dec",
+          "headline": "BNP Paribas downgrades TSLA to Underperform from Neutral, cuts PT ~36% to $268 (reported around the merger-talks collapse)",
+          "score": 5,
+          "direction": "bearish"
         }
       ]
     },
     "FIG": {
-      "last_run_window": "delta since Tue 8 Dec ~09:05 MYT (chained run, Tue 8 Dec ~21:05 MYT): searches returned no verifiable new dated in-window items scoring 4+.",
+      "last_run_window": "delta since Tue 8 Dec ~21:05 MYT (chained run, Wed 9 Dec ~09:05 MYT): no verifiable new dated in-window items scoring 4+.",
       "stories": [
         {
           "id": "config-2026-ai-feature-suite",
@@ -1055,7 +1067,7 @@
       ]
     },
     "GPRO": {
-      "last_run_window": "delta since Sun 22 Nov ~09:10 MYT (chained run, Sun 22 Nov evening MYT; weekend): nothing new scoring 4+; searches returned only stale/already-tracked items.",
+      "last_run_window": "delta since Tue 8 Dec ~21:05 MYT (chained run, Wed 9 Dec ~09:05 MYT): no verifiable new dated in-window items scoring 4+.",
       "stories": [
         {
           "id": "gpro-starman-optical-merger-285m-sep1",
@@ -1096,7 +1108,7 @@
       ]
     },
     "ECHO": {
-      "last_run_window": "delta since Tue 8 Dec ~09:05 MYT (chained run, Tue 8 Dec ~21:05 MYT): searches returned no verifiable new dated in-window items scoring 4+.",
+      "last_run_window": "delta since Tue 8 Dec ~21:05 MYT (chained run, Wed 9 Dec ~09:05 MYT): no verifiable new dated in-window items scoring 4+.",
       "stories": [
         {
           "id": "echo-hughes-examiner-fraudulent-transfer-allegations-aug26",
@@ -1137,7 +1149,7 @@
       ]
     },
     "ONDS": {
-      "last_run_window": "delta since Tue 8 Dec ~09:05 MYT (chained run, Tue 8 Dec ~21:05 MYT): searches returned no verifiable new dated in-window items scoring 4+.",
+      "last_run_window": "delta since Tue 8 Dec ~21:05 MYT (chained run, Wed 9 Dec ~09:05 MYT): no verifiable new dated in-window items scoring 4+.",
       "stories": [
         {
           "id": "onds-insignito-ottopia-caribou-acquisition-sep23",
