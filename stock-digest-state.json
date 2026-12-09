@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2026-12-09T01:05:40Z",
+  "last_run_utc": "2026-12-09T13:04:41Z",
   "tickers": {
     "PLTR": {
-      "last_run_window": "delta since Tue 8 Dec ~21:05 MYT (chained run, Wed 9 Dec ~09:05 MYT): no verifiable new dated in-window items scoring 4+.",
+      "last_run_window": "delta since Wed 9 Dec ~09:05 MYT (chained run, Wed 9 Dec ~21:05 MYT): no verifiable new dated in-window items scoring 4+.",
       "stories": [
         {
           "id": "maven-anthropic-supply-chain-risk-ruling-aug27",
@@ -331,7 +331,7 @@
       ]
     },
     "TSLA": {
-      "last_run_window": "delta since Tue 8 Dec ~21:05 MYT (chained run, Wed 9 Dec ~09:05 MYT): no new in-window items; late-caught Mon 7 Dec items added to the tracked list.",
+      "last_run_window": "delta since Wed 9 Dec ~09:05 MYT (chained run, Wed 9 Dec ~21:05 MYT): no verifiable new dated in-window items scoring 4+.",
       "stories": [
         {
           "id": "tsla-annual-meeting-dec3-iss-gl-against-denholm",
@@ -918,7 +918,7 @@
       ]
     },
     "FIG": {
-      "last_run_window": "delta since Tue 8 Dec ~21:05 MYT (chained run, Wed 9 Dec ~09:05 MYT): no verifiable new dated in-window items scoring 4+.",
+      "last_run_window": "delta since Wed 9 Dec ~09:05 MYT (chained run, Wed 9 Dec ~21:05 MYT): no verifiable new dated in-window items scoring 4+.",
       "stories": [
         {
           "id": "config-2026-ai-feature-suite",
@@ -1108,7 +1108,7 @@
       ]
     },
     "ECHO": {
-      "last_run_window": "delta since Tue 8 Dec ~21:05 MYT (chained run, Wed 9 Dec ~09:05 MYT): no verifiable new dated in-window items scoring 4+.",
+      "last_run_window": "delta since Wed 9 Dec ~09:05 MYT (chained run, Wed 9 Dec ~21:05 MYT): no verifiable new dated in-window items scoring 4+.",
       "stories": [
         {
           "id": "echo-hughes-examiner-fraudulent-transfer-allegations-aug26",
@@ -1149,7 +1149,7 @@
       ]
     },
     "ONDS": {
-      "last_run_window": "delta since Tue 8 Dec ~21:05 MYT (chained run, Wed 9 Dec ~09:05 MYT): no verifiable new dated in-window items scoring 4+.",
+      "last_run_window": "delta since Wed 9 Dec ~09:05 MYT (chained run, Wed 9 Dec ~21:05 MYT): no verifiable new dated in-window items scoring 4+; late-caught Thu 3 Dec BRO/Regna AI item added to tracked list.",
       "stories": [
         {
           "id": "onds-insignito-ottopia-caribou-acquisition-sep23",
@@ -1198,6 +1198,12 @@
           "headline": "Ondas Q3 2026 results (8-K, 12 Nov): op loss $189.5M (vs $162.9M Q2); Q4 revenue guide >$250M; company-wide adj. EBITDA profitability pulled in to Q3 2027; headline revenue vs $147M consensus not confirmed",
           "score": 6,
           "direction": "neutral"
+        },
+        {
+          "id": "onds-bro-ai-regna-sovereign-launch-dec3",
+          "headline": "Ondas launches AI-enhanced BRO platform (Omnisys) on Regna AI sovereign environment for air-gapped gov/defense deployment; no dollar figure attached",
+          "score": 4,
+          "direction": "bullish"
         }
       ]
     }
