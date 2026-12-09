@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-09T01:10:00Z",
-  "last_run_window": "Tue 8 Dec ~21:05 MYT through Wed 9 Dec ~09:10 MYT (captures Tue 8 Dec US session close; pre-FOMC, no Wed data yet)",
+  "last_run_utc": "2026-12-09T13:05:00Z",
+  "last_run_window": "Wed 9 Dec ~09:10 MYT through ~21:05 MYT (pre-market Wed 9 Dec US; FOMC 2pm ET not yet released)",
   "stories": [
     {
       "id": "nasdaq-nov2-session",
