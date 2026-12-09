@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-08T13:04:21Z",
-  "last_run_window": "Tue 8 Dec ~09:05 MYT through ~21:05 MYT (captures Mon 7 Dec US session close, which prior run missed, plus pre-FOMC Tue; no Tue 8 Dec US-session data yet)",
+  "last_run_utc": "2026-12-09T01:10:00Z",
+  "last_run_window": "Tue 8 Dec ~21:05 MYT through Wed 9 Dec ~09:10 MYT (captures Tue 8 Dec US session close; pre-FOMC, no Wed data yet)",
   "stories": [
     {
       "id": "nasdaq-nov2-session",
@@ -371,6 +371,42 @@
     {
       "id": "tsla-spacex-merger-end-dec7",
       "headline": "Tesla -~11% after SpaceX merger talks ended; Nvidia also a drag Mon (Kiplinger; magnitude single source)",
+      "score": 3,
+      "direction": "bearish"
+    },
+    {
+      "id": "nasdaq-dec8-close",
+      "headline": "Tue 8 Dec: Nasdaq Comp +0.84% to ~24,026, NDX +0.90% to ~26,691, S&P +0.48% to ~7,257, Dow +0.63%; tech sector +1.45% leads but breadth thin (decliners > advancers), R2K -0.32%; SOX underperformed (Reuters/investingLive)",
+      "score": 6,
+      "direction": "bullish"
+    },
+    {
+      "id": "software-megacap-rebound-dec8",
+      "headline": "Software/megacap rebound Tue: MSFT +3.99%, AMZN +1.6%, META +1.5%, AAPL +1.3%; APP +11%, FTNT +9.6%, DDOG +8%; NVDA -0.7% choppy after -16% over 4 sessions; GOOGL -1.1%, TSLA -0.9% (investingLive)",
+      "score": 5,
+      "direction": "bullish"
+    },
+    {
+      "id": "ust-yields-dec8",
+      "headline": "Tue 8 Dec: 10yr ~5.01% flat, 2yr +4bp to ~4.83% (investingLive; single source)",
+      "score": 4,
+      "direction": "bearish"
+    },
+    {
+      "id": "fomc-dec9-preview",
+      "headline": "Wed 9 Dec FOMC 2pm ET: 25bp hike widely expected (CME FedWatch); focus on dot plot / Warsh presser 2:30pm ET; investors 'sitting on hands'; Nov CPI Thu 10 Dec",
+      "score": 6,
+      "direction": "bearish"
+    },
+    {
+      "id": "nvda-10q-delay-huang-probe-dec8",
+      "headline": "Nvidia confirmed delaying 10-Q (supersedes Semafor-unverified); Huang scrutiny over alleged link to ex-Megaspeed exec accused of Chinese intel ties; House Intelligence Cttee appearance Thu 10 Dec (Reuters)",
+      "score": 6,
+      "direction": "bearish"
+    },
+    {
+      "id": "tsla-bnp-downgrade-dec8",
+      "headline": "Tesla downgraded to underperform by BNP after SpaceX merger talks ended",
       "score": 3,
       "direction": "bearish"
     }
