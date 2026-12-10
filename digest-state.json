@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-09T13:05:00Z",
-  "last_run_window": "Wed 9 Dec ~09:10 MYT through ~21:05 MYT (pre-market Wed 9 Dec US; FOMC 2pm ET not yet released)",
+  "last_run_utc": "2026-12-10T01:04:50Z",
+  "last_run_window": "Wed 9 Dec ~21:05 MYT through Thu 10 Dec ~09:10 MYT (FOMC decision, US Wed session close; Nov CPI Thu 8:30am ET not yet out)",
   "stories": [
     {
       "id": "nasdaq-nov2-session",
@@ -394,13 +394,13 @@
     },
     {
       "id": "fomc-dec9-preview",
-      "headline": "Wed 9 Dec FOMC 2pm ET: 25bp hike widely expected (CME FedWatch); focus on dot plot / Warsh presser 2:30pm ET; investors 'sitting on hands'; Nov CPI Thu 10 Dec",
-      "score": 6,
+      "headline": "Wed 9 Dec FOMC: 25bp hike delivered (vote reported 12-0); superseded by fomc-dec9-hike-dots",
+      "score": 3,
       "direction": "bearish"
     },
     {
       "id": "nvda-10q-delay-huang-probe-dec8",
-      "headline": "Nvidia confirmed delaying 10-Q (supersedes Semafor-unverified); Huang scrutiny over alleged link to ex-Megaspeed exec accused of Chinese intel ties; House Intelligence Cttee appearance Thu 10 Dec (Reuters)",
+      "headline": "Nvidia confirmed delaying 10-Q (supersedes Semafor-unverified); Huang scrutiny over alleged link to ex-Megaspeed exec accused of Chinese intel ties; House Intelligence Cttee appearance Thu 10 Dec (Reuters) | Wed 9 Dec: 10-Q reportedly filed (see nvda-10q-filed-dec9)",
       "score": 6,
       "direction": "bearish"
     },
@@ -409,6 +409,42 @@
       "headline": "Tesla downgraded to underperform by BNP after SpaceX merger talks ended",
       "score": 3,
       "direction": "bearish"
+    },
+    {
+      "id": "fomc-dec9-hike-dots",
+      "headline": "Wed 9 Dec FOMC: 25bp hike as expected; dots show ~50bp more hikes in 2027 (unexpected), 2027 inflation projections raised, target not reached until 2028; Nasdaq fell as much as -1.5% post-Warsh presser then recovered (Reuters/Investing.com/Yahoo; target range figure inconsistent across sources)",
+      "score": 6,
+      "direction": "bearish"
+    },
+    {
+      "id": "nasdaq-dec9-close",
+      "headline": "Wed 9 Dec: Nasdaq Comp +0.2% to 24,063.38, S&P flat 7,257.99, Dow flat; comm services/cons. discretionary -0.8%, industrials/materials +1%+ (Reuters/Investing.com)",
+      "score": 4,
+      "direction": "neutral"
+    },
+    {
+      "id": "ust-yields-dec9",
+      "headline": "Wed 9 Dec: 10yr ~4.96% (-4bp), curve flattened, 2s10s 13bp flattest since Dec 2024; some sources conflict on direction (Reuters/Yahoo)",
+      "score": 4,
+      "direction": "neutral"
+    },
+    {
+      "id": "msft-salesforce-drop-dec9",
+      "headline": "Wed 9 Dec: MSFT -3.7/-4%, CRM -4.7% (software fade after Tue rebound; catalyst unclear)",
+      "score": 5,
+      "direction": "bearish"
+    },
+    {
+      "id": "nvda-10q-filed-dec9",
+      "headline": "Wed 9 Dec: Nvidia +2.4% on delayed 10-Q filing, removing a filing overhang; SOXX +3%, MU +8-9% (CHIPS buyback restriction expired) (Investing.com/Yahoo; filing contents unverified)",
+      "score": 5,
+      "direction": "bullish"
+    },
+    {
+      "id": "usdjpy-intervention-dec9",
+      "headline": "USD/JPY >161, intervention zone; DXY ~-0.2% Wed; Bank of Canada hiked (Reuters)",
+      "score": 3,
+      "direction": "neutral"
     }
   ]
 }
