@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-10T13:06:00Z",
-  "last_run_window": "Thu 10 Dec ~09:05 MYT through ~21:05 MYT (pre-US-open; Nov CPI due 21:30 MYT, not yet out; no new verifiable items)",
+  "last_run_utc": "2026-12-11T01:10:00Z",
+  "last_run_window": "Thu 10 Dec ~21:06 MYT through Fri 11 Dec ~09:10 MYT (Nov CPI, full Thu US session, post-close)",
   "stories": [
     {
       "id": "nasdaq-nov2-session",
@@ -445,6 +445,54 @@
       "headline": "USD/JPY >161, intervention zone; DXY ~-0.2% Wed; Bank of Canada hiked (Reuters)",
       "score": 3,
       "direction": "neutral"
+    },
+    {
+      "id": "nasdaq-dec10-rout",
+      "headline": "Thu 10 Dec: S&P -2.9% to ~7,047, Nasdaq Comp -3.0% to ~23,334, NDX -3.2% (~17% below 6 Oct high), Dow -1,500pts (~-3.1%), R2K -2.7%, SOX -4.6%, VIX +27% to ~26; S&P shed >$1T (Yahoo/NBC)",
+      "score": 8,
+      "direction": "bearish"
+    },
+    {
+      "id": "nov-cpi-dec10",
+      "headline": "Nov CPI -0.1% m/m vs 0.0% exp (oil), y/y 3.7%; core +0.2% in line, 2.9% y/y; not the driver - selloff blamed on post-FOMC hike dots/AI angst; Jan hike bets up (Yahoo)",
+      "score": 4,
+      "direction": "neutral"
+    },
+    {
+      "id": "nvda-dec10-huang-selloff",
+      "headline": "Nvidia -5.5% (-49% from Oct high); 10-Q lists Huang loss as risk factor; Huang 3rd closed-door congressional appearance (House Intel); NVDA/AAPL/GOOGL each lost >$100B cap (Yahoo/NBC)",
+      "score": 6,
+      "direction": "bearish"
+    },
+    {
+      "id": "neocloud-ai-infra-dec10",
+      "headline": "Nscale 'managed ramp-down' of W.Va data center on project financing (puts Anthropic ~$45B commitment in question); Rowan Digital pauses Texas project; CRWV/NBIS fell (Yahoo; single source)",
+      "score": 6,
+      "direction": "bearish"
+    },
+    {
+      "id": "avgo-beat-dec10",
+      "headline": "Broadcom results beat estimates; shares up (reported ~+4%, single aggregator) but did not offset chip rout",
+      "score": 4,
+      "direction": "bullish"
+    },
+    {
+      "id": "dxy-dec10",
+      "headline": "DXY up as much as 0.86% to highest since Mar 2025 (Yahoo)",
+      "score": 4,
+      "direction": "bearish"
+    },
+    {
+      "id": "ant-lockup-dec15",
+      "headline": "Anthropic ~303M shares (~21% float) eligible for sale 15 Dec; ANT ~116 (-3.5%) Thu",
+      "score": 4,
+      "direction": "bearish"
+    },
+    {
+      "id": "btc-dec10",
+      "headline": "Bitcoin back below $48K (Yahoo)",
+      "score": 2,
+      "direction": "bearish"
     }
   ]
 }
