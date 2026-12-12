@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-11T13:05:00Z",
-  "last_run_window": "Fri 11 Dec ~09:10 MYT through ~21:05 MYT (Asia day, pre US open; no verified new items)",
+  "last_run_utc": "2026-12-12T01:10:00Z",
+  "last_run_window": "Fri 11 Dec US session (21:30 MYT Fri - 04:00 MYT Sat) through ~09:10 MYT Sat 12 Dec",
   "stories": [
     {
       "id": "nasdaq-nov2-session",
@@ -492,6 +492,24 @@
       "id": "btc-dec10",
       "headline": "Bitcoin back below $48K (Yahoo)",
       "score": 2,
+      "direction": "bearish"
+    },
+    {
+      "id": "nasdaq-dec11-rebound",
+      "headline": "Fri 11 Dec: Nasdaq Comp +1.09% to 23,587.96, NDX +1.3-1.7% (sources differ), S&P ~+0.3%, Dow/R2K lower; SOX +4.2% after -4.7% Thu; AVGO ~+8%, NVDA ~+2%; week: S&P ~-3.2/3.4%, Nasdaq ~-2.5% (investingLive/StocksDownUnder)",
+      "score": 5,
+      "direction": "bullish"
+    },
+    {
+      "id": "oil-plunge-dec11",
+      "headline": "Oil -6/7% Fri to four-month low; yields eased from Thu pressure (figures unverified; Around Prague/investingLive)",
+      "score": 4,
+      "direction": "bullish"
+    },
+    {
+      "id": "fed-hike-talk-dec11",
+      "headline": "Fri: Fed speakers talk further hikes (investingLive wrap headline; details unverified)",
+      "score": 4,
       "direction": "bearish"
     }
   ]
