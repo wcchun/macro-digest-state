@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2026-12-15T01:04:00Z",
+  "last_run_utc": "2026-12-15T13:04:00Z",
   "tickers": {
     "PLTR": {
-      "last_run_window": "delta since Mon 14 Dec ~21:04 MYT (chained run, Tue 15 Dec ~09:04 MYT; after Mon US session): no verifiable new dated in-window items scoring 4+.",
+      "last_run_window": "delta since Tue 15 Dec ~09:04 MYT (chained run, Tue 15 Dec ~21:04 MYT; pre-US-open)",
       "stories": [
         {
           "id": "maven-anthropic-supply-chain-risk-ruling-aug27",
@@ -331,7 +331,7 @@
       ]
     },
     "TSLA": {
-      "last_run_window": "delta since Mon 14 Dec ~21:04 MYT (chained run, Tue 15 Dec ~09:04 MYT; after Mon US session): no verifiable new dated in-window items scoring 4+.",
+      "last_run_window": "delta since Tue 15 Dec ~09:04 MYT (chained run, Tue 15 Dec ~21:04 MYT; pre-US-open)",
       "stories": [
         {
           "id": "tsla-annual-meeting-dec3-iss-gl-against-denholm",
@@ -920,11 +920,23 @@
           "headline": "Wells Fargo (Ken Gawrelski) initiates TSLA at Equal Weight, PT $345, calling robotaxi/Optimus 'massive call options'",
           "score": 4,
           "direction": "neutral"
+        },
+        {
+          "id": "tsla-eu-council-vote-assisted-driving-approved-dec15",
+          "headline": "EU member states clear Tesla 'Assisted Driving' (FSD Supervised) by qualified majority (Germany, France in favour); Commission decision due January before EU-wide type approval",
+          "score": 6,
+          "direction": "bullish"
+        },
+        {
+          "id": "tsla-china-fsd-listing-unconfirmed-dec14",
+          "headline": "Reports China appeared on Tesla FSD subscription list; unconfirmed by Tesla",
+          "score": 4,
+          "direction": "bullish"
         }
       ]
     },
     "FIG": {
-      "last_run_window": "delta since Mon 14 Dec ~21:04 MYT (chained run, Tue 15 Dec ~09:04 MYT; after Mon US session): no verifiable new dated in-window items scoring 4+.",
+      "last_run_window": "delta since Tue 15 Dec ~09:04 MYT (chained run, Tue 15 Dec ~21:04 MYT; pre-US-open)",
       "stories": [
         {
           "id": "config-2026-ai-feature-suite",
@@ -1069,6 +1081,12 @@
           "headline": "Figma Q3 2026: revenue $391.4M (+43% y/y, $16.4M above guidance high end), non-GAAP op margin 12% vs ~6% expected, FY26 revenue guide raised to ~$1.497-1.499B vs ~$1.471B consensus; CNBC says shares sank as CFO trades near-term revenue for longer-term AI-related growth",
           "score": 7,
           "direction": "bearish"
+        },
+        {
+          "id": "fig-piper-sandler-downgrade-neutral-pt20-dec15",
+          "headline": "Piper Sandler downgrades FIG to Neutral from Overweight, PT $30\u2192$20, citing tougher 2027 comps and margin pressure",
+          "score": 5,
+          "direction": "bearish"
         }
       ]
     },
@@ -1114,7 +1132,7 @@
       ]
     },
     "ECHO": {
-      "last_run_window": "delta since Mon 14 Dec ~21:04 MYT (chained run, Tue 15 Dec ~09:04 MYT; after Mon US session): no verifiable new dated in-window items scoring 4+.",
+      "last_run_window": "delta since Tue 15 Dec ~09:04 MYT (chained run, Tue 15 Dec ~21:04 MYT; pre-US-open)",
       "stories": [
         {
           "id": "echo-hughes-examiner-fraudulent-transfer-allegations-aug26",
@@ -1155,7 +1173,7 @@
       ]
     },
     "ONDS": {
-      "last_run_window": "delta since Mon 14 Dec ~21:04 MYT (chained run, Tue 15 Dec ~09:04 MYT; after Mon US session): no verifiable new dated in-window items scoring 4+.",
+      "last_run_window": "delta since Tue 15 Dec ~09:04 MYT (chained run, Tue 15 Dec ~21:04 MYT; pre-US-open)",
       "stories": [
         {
           "id": "onds-insignito-ottopia-caribou-acquisition-sep23",
