@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-15T13:04:17Z",
-  "last_run_window": "Tue 15 Dec 09:05 MYT through ~21:05 MYT (Asia/Europe day, before US open); searches surfaced no verifiable new material items",
+  "last_run_utc": "2026-12-16T01:05:00Z",
+  "last_run_window": "Tue 15 Dec 21:05 MYT through Wed 16 Dec ~09:05 MYT (Tue US session close, after-hours)",
   "stories": [
     {
       "id": "nasdaq-nov2-session",
@@ -509,6 +509,36 @@
     {
       "id": "fed-hike-talk-dec11",
       "headline": "Fri: Fed speakers talk further hikes (investingLive wrap headline; details unverified)",
+      "score": 4,
+      "direction": "bearish"
+    },
+    {
+      "id": "nasdaq-dec15-reversal",
+      "headline": "Tue 15 Dec: Nasdaq Comp -0.87% to ~23,106, S&P -1.30% to 6,893.46, Dow -1.62% to 47,713.51; opened higher on Oracle, reversed to session lows on hot core PPI; Nasdaq/Dow erase 2026 gains (investingLive/Motley Fool/Swingfolio)",
+      "score": 6,
+      "direction": "bearish"
+    },
+    {
+      "id": "core-ppi-nov-dec15",
+      "headline": "Nov PPI -0.1% m/m in line, core +0.4% vs ~0.2% exp; Jan 27 hike odds ~80-85%; 10yr ~4.87-4.93% (sources differ)",
+      "score": 6,
+      "direction": "bearish"
+    },
+    {
+      "id": "oracle-fq2-dec15",
+      "headline": "Oracle FQ2 beat, rev +38% to ~$22.1B, new contracts reportedly ~$42B (Google/Meta); ORCL ~+10%; AI infra demand offset but did not hold index",
+      "score": 5,
+      "direction": "bullish"
+    },
+    {
+      "id": "nvda-china-pause-dec15",
+      "headline": "Nvidia halts China shipments of export-compliant AI chips (cancelled RTX Pro 5500) amid Huang probes (Reuters via CNBC/TechCrunch); Lutnick Senate Banking hearing Thu 17 Dec",
+      "score": 5,
+      "direction": "bearish"
+    },
+    {
+      "id": "dxy-dec14-15",
+      "headline": "DXY ~105.7, 21-month high, 7-week win streak; Jan hike ~80%+ (FXStreet)",
       "score": 4,
       "direction": "bearish"
     }
