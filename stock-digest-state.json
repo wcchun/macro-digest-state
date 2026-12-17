@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2026-12-16T13:05:00Z",
+  "last_run_utc": "2026-12-17T01:05:32Z",
   "tickers": {
     "PLTR": {
-      "last_run_window": "delta since Wed 16 Dec ~09:04 MYT (chained run, Wed 16 Dec ~21:04 MYT; US pre-market): no verifiable new items scoring 4+",
+      "last_run_window": "delta since Wed 16 Dec ~21:05 MYT (chained run, Thu 17 Dec ~09:10 MYT; covers Wed US session + after-hours): no verifiable new items scoring 4+",
       "stories": [
         {
           "id": "maven-anthropic-supply-chain-risk-ruling-aug27",
@@ -337,7 +337,7 @@
       ]
     },
     "TSLA": {
-      "last_run_window": "delta since Wed 16 Dec ~09:04 MYT (chained run, Wed 16 Dec ~21:04 MYT; US pre-market): no verifiable new items scoring 4+",
+      "last_run_window": "delta since Wed 16 Dec ~21:05 MYT (chained run, Thu 17 Dec ~09:10 MYT; covers Wed US session + after-hours): 1 new item (NHTSA SGO fatal-crash disclosure)",
       "stories": [
         {
           "id": "tsla-annual-meeting-dec3-iss-gl-against-denholm",
@@ -938,11 +938,17 @@
           "headline": "Reports China appeared on Tesla FSD subscription list; unconfirmed by Tesla",
           "score": 4,
           "direction": "bullish"
+        },
+        {
+          "id": "tsla-nhtsa-sgo-de-leon-springs-fatal-fsd-engaged-dec15",
+          "headline": "Tesla's latest NHTSA SGO filing confirms Autopilot/FSD engaged in Oct De Leon Springs, FL crash that killed a 12-year-old; causation undetermined, FHP probe open; monthly ADAS crash report count at record",
+          "score": 4,
+          "direction": "bearish"
         }
       ]
     },
     "FIG": {
-      "last_run_window": "delta since Wed 16 Dec ~09:04 MYT (chained run, Wed 16 Dec ~21:04 MYT; US pre-market): no verifiable new items scoring 4+",
+      "last_run_window": "delta since Wed 16 Dec ~21:05 MYT (chained run, Thu 17 Dec ~09:10 MYT; covers Wed US session + after-hours): no verifiable new items scoring 4+",
       "stories": [
         {
           "id": "config-2026-ai-feature-suite",
@@ -1138,7 +1144,7 @@
       ]
     },
     "ECHO": {
-      "last_run_window": "delta since Wed 16 Dec ~09:04 MYT (chained run, Wed 16 Dec ~21:04 MYT; US pre-market): no verifiable new items scoring 4+",
+      "last_run_window": "delta since Wed 16 Dec ~21:05 MYT (chained run, Thu 17 Dec ~09:10 MYT; covers Wed US session + after-hours): no verifiable new items scoring 4+",
       "stories": [
         {
           "id": "echo-hughes-examiner-fraudulent-transfer-allegations-aug26",
@@ -1179,7 +1185,7 @@
       ]
     },
     "ONDS": {
-      "last_run_window": "delta since Wed 16 Dec ~09:04 MYT (chained run, Wed 16 Dec ~21:04 MYT; US pre-market): no verifiable new items scoring 4+",
+      "last_run_window": "delta since Wed 16 Dec ~21:05 MYT (chained run, Thu 17 Dec ~09:10 MYT; covers Wed US session + after-hours): no verifiable new items scoring 4+",
       "stories": [
         {
           "id": "onds-insignito-ottopia-caribou-acquisition-sep23",
