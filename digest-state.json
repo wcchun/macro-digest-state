@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-16T13:05:00Z",
-  "last_run_window": "Wed 16 Dec 09:05 MYT through Wed 16 Dec ~21:05 MYT (Asia session / US pre-market; no new dated coverage found)",
+  "last_run_utc": "2026-12-17T01:10:00Z",
+  "last_run_window": "Wed 16 Dec US session (Wed 16 Dec ~21:05 MYT through Thu 17 Dec ~09:10 MYT): pre-market, intraday, after-hours",
   "stories": [
     {
       "id": "nasdaq-nov2-session",
@@ -541,6 +541,36 @@
       "headline": "DXY ~105.7, 21-month high, 7-week win streak; Jan hike ~80%+ (FXStreet)",
       "score": 4,
       "direction": "bearish"
+    },
+    {
+      "id": "nasdaq-dec16-chip-rally",
+      "headline": "Wed 16 Dec: S&P +1.17% to 6,974.08, Nasdaq Comp +1.48% to 23,448.50, Dow +0.43% to 47,916.42, R2K +0.8%/-0.5% (sources differ); SOX +~6%, VIX -6% to ~23.8; bounce after 2-day slide, 'dead cat' debate (Motley Fool/ceoeconomy/Eurasia Business News)",
+      "score": 6,
+      "direction": "bullish"
+    },
+    {
+      "id": "us-china-chip-export-trumpxi-dec16",
+      "headline": "China MFA: Trump told Xi US would export more chips to China; lifted chips (AMD +9.3%); unconfirmed by US side; contrasts Nvidia China pause / Ricketts-Coons bill",
+      "score": 6,
+      "direction": "bullish"
+    },
+    {
+      "id": "micron-apple-deal-dec16",
+      "headline": "Apple-Micron $8.5B US memory deal; MU +7.9% to ~$801.79; MU earnings AMC Thu 17 Dec (implied +/-8.2%)",
+      "score": 4,
+      "direction": "bullish"
+    },
+    {
+      "id": "ust-yields-retail-sales-dec16",
+      "headline": "Nov retail sales in line; yields rose intraday (10yr +6bp to ~4.90%, 30yr ~5.30%) but one source has 10yr closing -2bp ~4.84% (conflict)",
+      "score": 4,
+      "direction": "neutral"
+    },
+    {
+      "id": "flash-pmi-dec16",
+      "headline": "Dec S&P Global flash composite PMI 51.3, sharp slowdown; homebuilder sentiment 15-yr low",
+      "score": 4,
+      "direction": "neutral"
     }
   ]
 }
