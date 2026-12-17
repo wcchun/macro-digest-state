@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2026-12-17T01:05:32Z",
+  "last_run_utc": "2026-12-17T13:05:03Z",
   "tickers": {
     "PLTR": {
-      "last_run_window": "delta since Wed 16 Dec ~21:05 MYT (chained run, Thu 17 Dec ~09:10 MYT; covers Wed US session + after-hours): no verifiable new items scoring 4+",
+      "last_run_window": "delta since Thu 17 Dec ~09:05 MYT (chained run, Thu 17 Dec ~21:05 MYT; covers Thu Asia day + US pre-market): no verifiable new items scoring 4+",
       "stories": [
         {
           "id": "maven-anthropic-supply-chain-risk-ruling-aug27",
@@ -337,7 +337,7 @@
       ]
     },
     "TSLA": {
-      "last_run_window": "delta since Wed 16 Dec ~21:05 MYT (chained run, Thu 17 Dec ~09:10 MYT; covers Wed US session + after-hours): 1 new item (NHTSA SGO fatal-crash disclosure)",
+      "last_run_window": "delta since Thu 17 Dec ~09:05 MYT (chained run, Thu 17 Dec ~21:05 MYT; covers Thu Asia day + US pre-market): no verifiable new items scoring 4+",
       "stories": [
         {
           "id": "tsla-annual-meeting-dec3-iss-gl-against-denholm",
@@ -948,7 +948,7 @@
       ]
     },
     "FIG": {
-      "last_run_window": "delta since Wed 16 Dec ~21:05 MYT (chained run, Thu 17 Dec ~09:10 MYT; covers Wed US session + after-hours): no verifiable new items scoring 4+",
+      "last_run_window": "delta since Thu 17 Dec ~09:05 MYT (chained run, Thu 17 Dec ~21:05 MYT; covers Thu Asia day + US pre-market): no verifiable new items scoring 4+",
       "stories": [
         {
           "id": "config-2026-ai-feature-suite",
@@ -1144,7 +1144,7 @@
       ]
     },
     "ECHO": {
-      "last_run_window": "delta since Wed 16 Dec ~21:05 MYT (chained run, Thu 17 Dec ~09:10 MYT; covers Wed US session + after-hours): no verifiable new items scoring 4+",
+      "last_run_window": "delta since Thu 17 Dec ~09:05 MYT (chained run, Thu 17 Dec ~21:05 MYT; covers Thu Asia day + US pre-market): no verifiable new items scoring 4+",
       "stories": [
         {
           "id": "echo-hughes-examiner-fraudulent-transfer-allegations-aug26",
@@ -1185,7 +1185,7 @@
       ]
     },
     "ONDS": {
-      "last_run_window": "delta since Wed 16 Dec ~21:05 MYT (chained run, Thu 17 Dec ~09:10 MYT; covers Wed US session + after-hours): no verifiable new items scoring 4+",
+      "last_run_window": "delta since Thu 17 Dec ~09:05 MYT (chained run, Thu 17 Dec ~21:05 MYT; covers Thu Asia day + US pre-market): no verifiable new items scoring 4+",
       "stories": [
         {
           "id": "onds-insignito-ottopia-caribou-acquisition-sep23",
