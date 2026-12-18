@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2026-12-17T13:05:03Z",
+  "last_run_utc": "2026-12-18T01:05:25Z",
   "tickers": {
     "PLTR": {
-      "last_run_window": "delta since Thu 17 Dec ~09:05 MYT (chained run, Thu 17 Dec ~21:05 MYT; covers Thu Asia day + US pre-market): no verifiable new items scoring 4+",
+      "last_run_window": "delta since Thu 17 Dec ~21:05 MYT (chained run, Fri 18 Dec ~09:05 MYT): no verifiable new items scoring 4+",
       "stories": [
         {
           "id": "maven-anthropic-supply-chain-risk-ruling-aug27",
@@ -337,7 +337,7 @@
       ]
     },
     "TSLA": {
-      "last_run_window": "delta since Thu 17 Dec ~09:05 MYT (chained run, Thu 17 Dec ~21:05 MYT; covers Thu Asia day + US pre-market): no verifiable new items scoring 4+",
+      "last_run_window": "delta since Thu 17 Dec ~21:05 MYT (chained run, Fri 18 Dec ~09:05 MYT): CA DMV driverless-testing application",
       "stories": [
         {
           "id": "tsla-annual-meeting-dec3-iss-gl-against-denholm",
@@ -944,11 +944,17 @@
           "headline": "Tesla's latest NHTSA SGO filing confirms Autopilot/FSD engaged in Oct De Leon Springs, FL crash that killed a 12-year-old; causation undetermined, FHP probe open; monthly ADAS crash report count at record",
           "score": 4,
           "direction": "bearish"
+        },
+        {
+          "id": "tsla-ca-dmv-driverless-testing-application-dec17",
+          "headline": "Tesla applies to California DMV for driverless (no safety driver) testing permit; under review",
+          "score": 4,
+          "direction": "bullish"
         }
       ]
     },
     "FIG": {
-      "last_run_window": "delta since Thu 17 Dec ~09:05 MYT (chained run, Thu 17 Dec ~21:05 MYT; covers Thu Asia day + US pre-market): no verifiable new items scoring 4+",
+      "last_run_window": "delta since Thu 17 Dec ~21:05 MYT (chained run, Fri 18 Dec ~09:05 MYT): Morgan Stanley PT cut",
       "stories": [
         {
           "id": "config-2026-ai-feature-suite",
@@ -1099,6 +1105,12 @@
           "headline": "Piper Sandler downgrades FIG to Neutral from Overweight, PT $30\u2192$20, citing tougher 2027 comps and margin pressure",
           "score": 5,
           "direction": "bearish"
+        },
+        {
+          "id": "fig-morgan-stanley-pt-cut-20-from-33-ew-dec17",
+          "headline": "Morgan Stanley cuts PT to $20 from $33, Equal-weight; shares at new 52-week lows",
+          "score": 4,
+          "direction": "bearish"
         }
       ]
     },
@@ -1144,7 +1156,7 @@
       ]
     },
     "ECHO": {
-      "last_run_window": "delta since Thu 17 Dec ~09:05 MYT (chained run, Thu 17 Dec ~21:05 MYT; covers Thu Asia day + US pre-market): no verifiable new items scoring 4+",
+      "last_run_window": "delta since Thu 17 Dec ~21:05 MYT (chained run, Fri 18 Dec ~09:05 MYT): no verifiable new items scoring 4+",
       "stories": [
         {
           "id": "echo-hughes-examiner-fraudulent-transfer-allegations-aug26",
@@ -1185,7 +1197,7 @@
       ]
     },
     "ONDS": {
-      "last_run_window": "delta since Thu 17 Dec ~09:05 MYT (chained run, Thu 17 Dec ~21:05 MYT; covers Thu Asia day + US pre-market): no verifiable new items scoring 4+",
+      "last_run_window": "delta since Thu 17 Dec ~21:05 MYT (chained run, Fri 18 Dec ~09:05 MYT): Cyberhawk FAA waiver",
       "stories": [
         {
           "id": "onds-insignito-ottopia-caribou-acquisition-sep23",
@@ -1245,6 +1257,12 @@
           "id": "onds-aran-defense-acquisition-closed-dec11",
           "headline": "Ondas completes previously announced acquisition of Aran Defense Ltd.; adds defense technologies and customer relationships (no new dollar figures)",
           "score": 4,
+          "direction": "bullish"
+        },
+        {
+          "id": "onds-cyberhawk-faa-waiver-4-drones-per-pilot-dec17",
+          "headline": "Cyberhawk wins nationwide FAA waiver for up to 4 inspection drones per pilot; ONDS +13% to $4.22",
+          "score": 5,
           "direction": "bullish"
         }
       ]
