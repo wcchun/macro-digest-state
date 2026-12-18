@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-17T13:05:00Z",
-  "last_run_window": "Thu 17 Dec ~09:10 MYT through ~21:05 MYT: Asia hours / pre-market (no verified new material items)",
+  "last_run_utc": "2026-12-18T01:05:00Z",
+  "last_run_window": "Thu 17 Dec ~21:05 MYT through Fri 18 Dec ~09:05 MYT: Thu US session, Micron after-hours, Asia open",
   "stories": [
     {
       "id": "nasdaq-nov2-session",
@@ -569,6 +569,36 @@
     {
       "id": "flash-pmi-dec16",
       "headline": "Dec S&P Global flash composite PMI 51.3, sharp slowdown; homebuilder sentiment 15-yr low",
+      "score": 4,
+      "direction": "neutral"
+    },
+    {
+      "id": "nasdaq-dec17-panic-rally",
+      "headline": "Thu 17 Dec: Nasdaq Comp +4.1% (~24,420), S&P +3.2%, Dow +2.2% (+1,057pts); chip-led 'panic buying' from oversold AI-trade, no clear outside catalyst (CNBC live blog; WSJ level via aggregator; yields/dollar unverified)",
+      "score": 8,
+      "direction": "bullish"
+    },
+    {
+      "id": "chip-rally-dec17",
+      "headline": "Thu 17 Dec: NVDA +~12%, AMD +~12%, INTC +9%, AVGO +~8%; SOXX/SMH +8% best day since 23 Nov (CNBC)",
+      "score": 7,
+      "direction": "bullish"
+    },
+    {
+      "id": "mu-fq1-dec17",
+      "headline": "Micron FQ1 beat (EPS 39.93 vs ~38.4; rev $63.6B vs ~62.1B; guide $68B vs 67.6B) but MU -4 to -8% after hours (closed +7% to ~$860) on memory-cyclicality worries; NDX futs -0.7%",
+      "score": 6,
+      "direction": "bearish"
+    },
+    {
+      "id": "lutnick-senate-dec17",
+      "headline": "Lutnick Senate Banking hearing on Nvidia chip-smuggling; could not say how many chips went to China (CNBC citing CFR's McGuire); no policy action reported",
+      "score": 4,
+      "direction": "bearish"
+    },
+    {
+      "id": "boj-dec18",
+      "headline": "BoJ expected to hike to 1.5% Fri 18 Dec; Nikkei +~1% on in-line 2.6% core CPI (CNBC; outcome pending)",
       "score": 4,
       "direction": "neutral"
     }
