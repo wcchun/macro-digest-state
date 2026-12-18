@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2026-12-18T01:05:25Z",
+  "last_run_utc": "2026-12-18T13:05:24Z",
   "tickers": {
     "PLTR": {
-      "last_run_window": "delta since Thu 17 Dec ~21:05 MYT (chained run, Fri 18 Dec ~09:05 MYT): no verifiable new items scoring 4+",
+      "last_run_window": "delta since Fri 18 Dec ~09:05 MYT (chained run, Fri 18 Dec ~21:05 MYT): JPMorgan top-pick call (16 Dec, caught late)",
       "stories": [
         {
           "id": "maven-anthropic-supply-chain-risk-ruling-aug27",
@@ -333,11 +333,17 @@
           "headline": "Palantir expands Zeta Global partnership to help businesses train and own their AI models (no dollar figure disclosed)",
           "score": 4,
           "direction": "bullish"
+        },
+        {
+          "id": "pltr-jpm-top-security-software-pick-2027-pt262-dec16",
+          "headline": "JPMorgan names PLTR top 2027 security-software pick, Overweight, PT $262",
+          "score": 4,
+          "direction": "bullish"
         }
       ]
     },
     "TSLA": {
-      "last_run_window": "delta since Thu 17 Dec ~21:05 MYT (chained run, Fri 18 Dec ~09:05 MYT): CA DMV driverless-testing application",
+      "last_run_window": "delta since Fri 18 Dec ~09:05 MYT (chained run, Fri 18 Dec ~21:05 MYT): Round Rock Cybercab crash / service restriction (15-16 Dec, caught late)",
       "stories": [
         {
           "id": "tsla-annual-meeting-dec3-iss-gl-against-denholm",
@@ -950,11 +956,17 @@
           "headline": "Tesla applies to California DMV for driverless (no safety driver) testing permit; under review",
           "score": 4,
           "direction": "bullish"
+        },
+        {
+          "id": "tsla-round-rock-cybercab-guardrail-crash-service-restricted-dec15-16",
+          "headline": "Cybercab hits guardrail in Round Rock TX; Tesla blocks service area and pulls robotaxis from 45+ mph roads",
+          "score": 5,
+          "direction": "bearish"
         }
       ]
     },
     "FIG": {
-      "last_run_window": "delta since Thu 17 Dec ~21:05 MYT (chained run, Fri 18 Dec ~09:05 MYT): Morgan Stanley PT cut",
+      "last_run_window": "delta since Fri 18 Dec ~09:05 MYT (chained run, Fri 18 Dec ~21:05 MYT): KeyBanc downgrade",
       "stories": [
         {
           "id": "config-2026-ai-feature-suite",
@@ -1111,6 +1123,12 @@
           "headline": "Morgan Stanley cuts PT to $20 from $33, Equal-weight; shares at new 52-week lows",
           "score": 4,
           "direction": "bearish"
+        },
+        {
+          "id": "fig-keybanc-downgrade-underweight-pt13-dec18",
+          "headline": "KeyBanc cuts FIG to Underweight from Sector Weight, PT $13",
+          "score": 5,
+          "direction": "bearish"
         }
       ]
     },
@@ -1156,7 +1174,7 @@
       ]
     },
     "ECHO": {
-      "last_run_window": "delta since Thu 17 Dec ~21:05 MYT (chained run, Fri 18 Dec ~09:05 MYT): no verifiable new items scoring 4+",
+      "last_run_window": "delta since Fri 18 Dec ~09:05 MYT (chained run, Fri 18 Dec ~21:05 MYT): no verifiable new items scoring 4+",
       "stories": [
         {
           "id": "echo-hughes-examiner-fraudulent-transfer-allegations-aug26",
@@ -1197,7 +1215,7 @@
       ]
     },
     "ONDS": {
-      "last_run_window": "delta since Thu 17 Dec ~21:05 MYT (chained run, Fri 18 Dec ~09:05 MYT): Cyberhawk FAA waiver",
+      "last_run_window": "delta since Fri 18 Dec ~09:05 MYT (chained run, Fri 18 Dec ~21:05 MYT): no new items scoring 4+ (FAA waiver already tracked)",
       "stories": [
         {
           "id": "onds-insignito-ottopia-caribou-acquisition-sep23",
