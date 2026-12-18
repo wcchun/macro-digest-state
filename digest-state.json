@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-18T01:05:00Z",
-  "last_run_window": "Thu 17 Dec ~21:05 MYT through Fri 18 Dec ~09:05 MYT: Thu US session, Micron after-hours, Asia open",
+  "last_run_utc": "2026-12-18T13:05:00Z",
+  "last_run_window": "Fri 18 Dec ~09:05 MYT through ~21:05 MYT: Asia/Europe session, BoJ hike, US pre-market ahead of quad-witching",
   "stories": [
     {
       "id": "nasdaq-nov2-session",
@@ -574,7 +574,7 @@
     },
     {
       "id": "nasdaq-dec17-panic-rally",
-      "headline": "Thu 17 Dec: Nasdaq Comp +4.1% (~24,420), S&P +3.2%, Dow +2.2% (+1,057pts); chip-led 'panic buying' from oversold AI-trade, no clear outside catalyst (CNBC live blog; WSJ level via aggregator; yields/dollar unverified)",
+      "headline": "Thu 17 Dec close: Nasdaq Comp +4.14% to 24,420.18, S&P +3.19%, SOX +8.65%, best S&P day since Nov; chip-led oversold bounce, no clear catalyst (CNBC)",
       "score": 8,
       "direction": "bullish"
     },
@@ -586,7 +586,7 @@
     },
     {
       "id": "mu-fq1-dec17",
-      "headline": "Micron FQ1 beat (EPS 39.93 vs ~38.4; rev $63.6B vs ~62.1B; guide $68B vs 67.6B) but MU -4 to -8% after hours (closed +7% to ~$860) on memory-cyclicality worries; NDX futs -0.7%",
+      "headline": "Micron FQ1 beat (EPS 39.93 vs ~38.4; rev $63.6B vs ~62.1B; guide $68B vs 67.6B) but MU -4 to -8% after hours (closed +7% to ~$860) on memory-cyclicality worries; NDX futs -0.7% | Fri pre-mkt: MU ~-5 to -7%, NDX futs ~-0.4 to -1% (guide ~$68B vs some >$70B whisper)",
       "score": 6,
       "direction": "bearish"
     },
@@ -598,8 +598,26 @@
     },
     {
       "id": "boj-dec18",
-      "headline": "BoJ expected to hike to 1.5% Fri 18 Dec; Nikkei +~1% on in-line 2.6% core CPI (CNBC; outcome pending)",
+      "headline": "BoJ hiked to 1.50% (7-2, Asada/Sato dissent), as expected; Ueda no timetable, will weigh hike each meeting; USD/JPY back >161, muted reaction (Bloomberg/Babypips)",
       "score": 4,
+      "direction": "neutral"
+    },
+    {
+      "id": "ust-yields-dec17-18",
+      "headline": "Thu: 10yr +9bp to 4.99% (2nd day up, oil up); Fri am ~4.97-4.98%, 2yr ~4.80%, 30yr ~5.37% (CNBC)",
+      "score": 5,
+      "direction": "bearish"
+    },
+    {
+      "id": "hammack-bowman-dec17",
+      "headline": "Hammack: a few more hikes needed in 2026-27, favours small steady steps; Bowman (16 Dec): risk of large correction in equity valuations if AI returns disappoint (CNBC)",
+      "score": 4,
+      "direction": "bearish"
+    },
+    {
+      "id": "quad-witching-dec18",
+      "headline": "Fri 18 Dec quad witching, ~$7.6T notional options expiry + index rebalances; distorts flows/volume (financialmarkets/ADVFN)",
+      "score": 3,
       "direction": "neutral"
     }
   ]
