@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2026-12-19T01:10:00Z",
+  "last_run_utc": "2026-12-19T13:10:00Z",
   "tickers": {
     "PLTR": {
-      "last_run_window": "delta since Fri 18 Dec ~21:05 MYT (chained run, Sat 19 Dec ~09:05 MYT): Fri 18 Dec US session + after-hours - no new items 4+ beyond tracked; Karp sovereign-AI remarks / Mizuho PT cut / Glazer Form 144 scored <4",
+      "last_run_window": "delta since Sat 19 Dec ~09:10 MYT (chained run, Sat 19 Dec ~21:05 MYT): weekend, no verifiable new items scoring 4+; stories unchanged",
       "stories": [
         {
           "id": "maven-anthropic-supply-chain-risk-ruling-aug27",
@@ -349,7 +349,7 @@
       ]
     },
     "TSLA": {
-      "last_run_window": "delta since Fri 18 Dec ~21:05 MYT (chained run, Sat 19 Dec ~09:05 MYT): Fri 18 Dec US session + after-hours - Seaport PT raise (3) and golden cross only; no new items 4+",
+      "last_run_window": "delta since Sat 19 Dec ~09:10 MYT (chained run, Sat 19 Dec ~21:05 MYT): weekend, no verifiable new items scoring 4+; stories unchanged",
       "stories": [
         {
           "id": "tsla-annual-meeting-dec3-iss-gl-against-denholm",
@@ -978,7 +978,7 @@
       ]
     },
     "FIG": {
-      "last_run_window": "delta since Fri 18 Dec ~21:05 MYT (chained run, Sat 19 Dec ~09:05 MYT): Fri 18 Dec US session + after-hours - Wells Fargo PT cut only (3); KeyBanc downgrade unchanged (=)",
+      "last_run_window": "delta since Sat 19 Dec ~09:10 MYT (chained run, Sat 19 Dec ~21:05 MYT): weekend, no verifiable new items scoring 4+; stories unchanged",
       "stories": [
         {
           "id": "config-2026-ai-feature-suite",
@@ -1192,7 +1192,7 @@
       ]
     },
     "ECHO": {
-      "last_run_window": "delta since Fri 18 Dec ~21:05 MYT (chained run, Sat 19 Dec ~09:05 MYT): Fri 18 Dec US session + after-hours - no verifiable new items scoring 4+",
+      "last_run_window": "delta since Sat 19 Dec ~09:10 MYT (chained run, Sat 19 Dec ~21:05 MYT): weekend, no verifiable new items scoring 4+; stories unchanged",
       "stories": [
         {
           "id": "echo-hughes-examiner-fraudulent-transfer-allegations-aug26",
@@ -1233,7 +1233,7 @@
       ]
     },
     "ONDS": {
-      "last_run_window": "delta since Fri 18 Dec ~21:05 MYT (chained run, Sat 19 Dec ~09:05 MYT): Fri 18 Dec US session + after-hours - DZYNE US Army counter-drone IDIQ (NEW, 5)",
+      "last_run_window": "delta since Sat 19 Dec ~09:10 MYT (chained run, Sat 19 Dec ~21:05 MYT): weekend, no verifiable new items scoring 4+; stories unchanged",
       "stories": [
         {
           "id": "onds-insignito-ottopia-caribou-acquisition-sep23",
