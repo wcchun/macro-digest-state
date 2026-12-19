@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2026-12-18T13:05:24Z",
+  "last_run_utc": "2026-12-19T01:10:00Z",
   "tickers": {
     "PLTR": {
-      "last_run_window": "delta since Fri 18 Dec ~09:05 MYT (chained run, Fri 18 Dec ~21:05 MYT): JPMorgan top-pick call (16 Dec, caught late)",
+      "last_run_window": "delta since Fri 18 Dec ~21:05 MYT (chained run, Sat 19 Dec ~09:05 MYT): Fri 18 Dec US session + after-hours - no new items 4+ beyond tracked; Karp sovereign-AI remarks / Mizuho PT cut / Glazer Form 144 scored <4",
       "stories": [
         {
           "id": "maven-anthropic-supply-chain-risk-ruling-aug27",
@@ -339,11 +339,17 @@
           "headline": "JPMorgan names PLTR top 2027 security-software pick, Overweight, PT $262",
           "score": 4,
           "direction": "bullish"
+        },
+        {
+          "id": "pltr-mizuho-pt-cut-230-from-245-dec18",
+          "headline": "Mizuho trims PLTR PT to $230 from $245, keeps Buy",
+          "score": 3,
+          "direction": "bearish"
         }
       ]
     },
     "TSLA": {
-      "last_run_window": "delta since Fri 18 Dec ~09:05 MYT (chained run, Fri 18 Dec ~21:05 MYT): Round Rock Cybercab crash / service restriction (15-16 Dec, caught late)",
+      "last_run_window": "delta since Fri 18 Dec ~21:05 MYT (chained run, Sat 19 Dec ~09:05 MYT): Fri 18 Dec US session + after-hours - Seaport PT raise (3) and golden cross only; no new items 4+",
       "stories": [
         {
           "id": "tsla-annual-meeting-dec3-iss-gl-against-denholm",
@@ -962,11 +968,17 @@
           "headline": "Cybercab hits guardrail in Round Rock TX; Tesla blocks service area and pulls robotaxis from 45+ mph roads",
           "score": 5,
           "direction": "bearish"
+        },
+        {
+          "id": "tsla-seaport-pt-483-buy-dec18",
+          "headline": "Seaport Global raises PT to $483 from $475, Buy; stock +~3-4% Fri",
+          "score": 3,
+          "direction": "bullish"
         }
       ]
     },
     "FIG": {
-      "last_run_window": "delta since Fri 18 Dec ~09:05 MYT (chained run, Fri 18 Dec ~21:05 MYT): KeyBanc downgrade",
+      "last_run_window": "delta since Fri 18 Dec ~21:05 MYT (chained run, Sat 19 Dec ~09:05 MYT): Fri 18 Dec US session + after-hours - Wells Fargo PT cut only (3); KeyBanc downgrade unchanged (=)",
       "stories": [
         {
           "id": "config-2026-ai-feature-suite",
@@ -1129,6 +1141,12 @@
           "headline": "KeyBanc cuts FIG to Underweight from Sector Weight, PT $13",
           "score": 5,
           "direction": "bearish"
+        },
+        {
+          "id": "fig-wells-fargo-pt-cut-25-from-30-ow-dec18",
+          "headline": "Wells Fargo cuts PT to $25 from $30, stays Overweight",
+          "score": 3,
+          "direction": "bearish"
         }
       ]
     },
@@ -1174,7 +1192,7 @@
       ]
     },
     "ECHO": {
-      "last_run_window": "delta since Fri 18 Dec ~09:05 MYT (chained run, Fri 18 Dec ~21:05 MYT): no verifiable new items scoring 4+",
+      "last_run_window": "delta since Fri 18 Dec ~21:05 MYT (chained run, Sat 19 Dec ~09:05 MYT): Fri 18 Dec US session + after-hours - no verifiable new items scoring 4+",
       "stories": [
         {
           "id": "echo-hughes-examiner-fraudulent-transfer-allegations-aug26",
@@ -1215,7 +1233,7 @@
       ]
     },
     "ONDS": {
-      "last_run_window": "delta since Fri 18 Dec ~09:05 MYT (chained run, Fri 18 Dec ~21:05 MYT): no new items scoring 4+ (FAA waiver already tracked)",
+      "last_run_window": "delta since Fri 18 Dec ~21:05 MYT (chained run, Sat 19 Dec ~09:05 MYT): Fri 18 Dec US session + after-hours - DZYNE US Army counter-drone IDIQ (NEW, 5)",
       "stories": [
         {
           "id": "onds-insignito-ottopia-caribou-acquisition-sep23",
@@ -1282,6 +1300,18 @@
           "headline": "Cyberhawk wins nationwide FAA waiver for up to 4 inspection drones per pilot; ONDS +13% to $4.22",
           "score": 5,
           "direction": "bullish"
+        },
+        {
+          "id": "onds-dzyne-army-counter-uas-idiq-500m-ceiling-dec18",
+          "headline": "Ondas unit DZYNE wins US Army counter-drone IDIQ, $500M ceiling thru 16 Dec 2029; first delivery order only $865,716; Army discretionary order-by-order; ONDS +~9-11% Fri",
+          "score": 5,
+          "direction": "bullish"
+        },
+        {
+          "id": "onds-lake-street-pt-cut-14-from-19-buy-dec18",
+          "headline": "Lake Street cuts PT to $14 from $19, Buy, citing sector multiple compression",
+          "score": 3,
+          "direction": "bearish"
         }
       ]
     }
