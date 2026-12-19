@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-18T13:05:00Z",
-  "last_run_window": "Fri 18 Dec ~09:05 MYT through ~21:05 MYT: Asia/Europe session, BoJ hike, US pre-market ahead of quad-witching",
+  "last_run_utc": "2026-12-19T01:03:00Z",
+  "last_run_window": "Fri 18 Dec ~21:05 MYT through Sat 19 Dec ~09:03 MYT: US Friday quad-witching session and close; weekend begins",
   "stories": [
     {
       "id": "nasdaq-nov2-session",
@@ -616,9 +616,27 @@
     },
     {
       "id": "quad-witching-dec18",
-      "headline": "Fri 18 Dec quad witching, ~$7.6T notional options expiry + index rebalances; distorts flows/volume (financialmarkets/ADVFN)",
+      "headline": "Fri 18 Dec quad witching (~$7.6-8.3T notional) completed; NDX annual reconstitution effective before Mon open (ANT joins 21 Dec); distorted flows/volume",
       "score": 3,
       "direction": "neutral"
+    },
+    {
+      "id": "nasdaq-dec18-close",
+      "headline": "Fri 18 Dec close (single undated source, Particle): Nasdaq Comp ~24,888 (~+1.9% d/d vs 24,420 Thu; week ~+5.5%), S&P ~7,301 (week ~+3.3%), Dow ~49,574 (~+1.2% d/d, week ~+1.2%); Nasdaq out of correction; tech/cybersecurity lead; early session was choppy (S&P -0.3%, tech lagging at 10am ET per 24/7 Wall St)",
+      "score": 6,
+      "direction": "bullish"
+    },
+    {
+      "id": "mu-dec18-reaction",
+      "headline": "Micron -6 to -8% in Fri trading (~$788-806) on guide $68B short of bullish whispers, China/export-control worries; HBM sold out CY2027, GM 87%; ~4% of QQQ; closing figure unverified (24/7 Wall St/Particle)",
+      "score": 5,
+      "direction": "bearish"
+    },
+    {
+      "id": "nvda-dec18-extend",
+      "headline": "Nvidia extended recent gains Fri (no figure; Particle)",
+      "score": 3,
+      "direction": "bullish"
     }
   ]
 }
