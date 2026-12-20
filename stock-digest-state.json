@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2026-12-20T01:05:00Z",
+  "last_run_utc": "2026-12-20T13:05:00Z",
   "tickers": {
     "PLTR": {
-      "last_run_window": "delta since Sat 19 Dec ~21:05 MYT (chained run, Sun 20 Dec ~09:05 MYT): weekend, no verifiable new items scoring 4+; stories unchanged",
+      "last_run_window": "delta since Sun 20 Dec ~09:05 MYT (chained run, Sun 20 Dec ~21:05 MYT): weekend, no verifiable new items scoring 4+; stories unchanged",
       "stories": [
         {
           "id": "maven-anthropic-supply-chain-risk-ruling-aug27",
@@ -349,7 +349,7 @@
       ]
     },
     "TSLA": {
-      "last_run_window": "delta since Sat 19 Dec ~21:05 MYT (chained run, Sun 20 Dec ~09:05 MYT): weekend, no verifiable new items scoring 4+; stories unchanged",
+      "last_run_window": "delta since Sun 20 Dec ~09:05 MYT (chained run, Sun 20 Dec ~21:05 MYT): weekend, no verifiable new items scoring 4+; stories unchanged",
       "stories": [
         {
           "id": "tsla-annual-meeting-dec3-iss-gl-against-denholm",
@@ -978,7 +978,7 @@
       ]
     },
     "FIG": {
-      "last_run_window": "delta since Sat 19 Dec ~21:05 MYT (chained run, Sun 20 Dec ~09:05 MYT): weekend, no verifiable new items scoring 4+; stories unchanged",
+      "last_run_window": "delta since Sun 20 Dec ~09:05 MYT (chained run, Sun 20 Dec ~21:05 MYT): weekend, no verifiable new items scoring 4+; stories unchanged",
       "stories": [
         {
           "id": "config-2026-ai-feature-suite",
@@ -1192,7 +1192,7 @@
       ]
     },
     "ECHO": {
-      "last_run_window": "delta since Sat 19 Dec ~21:05 MYT (chained run, Sun 20 Dec ~09:05 MYT): weekend, no verifiable new items scoring 4+; stories unchanged",
+      "last_run_window": "delta since Sun 20 Dec ~09:05 MYT (chained run, Sun 20 Dec ~21:05 MYT): weekend, no verifiable new items scoring 4+; stories unchanged",
       "stories": [
         {
           "id": "echo-hughes-examiner-fraudulent-transfer-allegations-aug26",
@@ -1233,7 +1233,7 @@
       ]
     },
     "ONDS": {
-      "last_run_window": "delta since Sat 19 Dec ~21:05 MYT (chained run, Sun 20 Dec ~09:05 MYT): weekend, no verifiable new items scoring 4+; stories unchanged",
+      "last_run_window": "delta since Sun 20 Dec ~09:05 MYT (chained run, Sun 20 Dec ~21:05 MYT): weekend, no verifiable new items scoring 4+; stories unchanged",
       "stories": [
         {
           "id": "onds-insignito-ottopia-caribou-acquisition-sep23",
