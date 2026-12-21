@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2026-12-20T13:05:00Z",
+  "last_run_utc": "2026-12-21T01:10:00Z",
   "tickers": {
     "PLTR": {
-      "last_run_window": "delta since Sun 20 Dec ~09:05 MYT (chained run, Sun 20 Dec ~21:05 MYT): weekend, no verifiable new items scoring 4+; stories unchanged",
+      "last_run_window": "delta since Sun 20 Dec 21:05 MYT (chained run, Mon 21 Dec ~09:10 MYT): weekend tail, no new verifiable items scoring 4+; late-surfaced FAA sole-source item added",
       "stories": [
         {
           "id": "maven-anthropic-supply-chain-risk-ruling-aug27",
@@ -345,11 +345,17 @@
           "headline": "Mizuho trims PLTR PT to $230 from $245, keeps Buy",
           "score": 3,
           "direction": "bearish"
+        },
+        {
+          "id": "pltr-faa-sole-source-foundry-framework-intent-dec16",
+          "headline": "FAA says (Dec 16) it intends to award Palantir a sole-source framework contract for Foundry licenses/renewals/support; no dollar value disclosed (surfaced via secondary coverage)",
+          "score": 4,
+          "direction": "bullish"
         }
       ]
     },
     "TSLA": {
-      "last_run_window": "delta since Sun 20 Dec ~09:05 MYT (chained run, Sun 20 Dec ~21:05 MYT): weekend, no verifiable new items scoring 4+; stories unchanged",
+      "last_run_window": "delta since Sun 20 Dec 21:05 MYT (chained run, Mon 21 Dec ~09:10 MYT): weekend tail, no new verifiable items scoring 4+; late-surfaced NHTSA SGO crash data item added",
       "stories": [
         {
           "id": "tsla-annual-meeting-dec3-iss-gl-against-denholm",
@@ -974,11 +980,17 @@
           "headline": "Seaport Global raises PT to $483 from $475, Buy; stock +~3-4% Fri",
           "score": 3,
           "direction": "bullish"
+        },
+        {
+          "id": "tsla-nhtsa-sgo-15-driverless-robotaxi-crashes-dec15",
+          "headline": "NHTSA Dec 15 SGO data adds 23 Tesla Robotaxi crash reports (Oct-Nov), 15 driverless, outside Tesla's own safety report window (blog/tracker-sourced, unverified)",
+          "score": 4,
+          "direction": "bearish"
         }
       ]
     },
     "FIG": {
-      "last_run_window": "delta since Sun 20 Dec ~09:05 MYT (chained run, Sun 20 Dec ~21:05 MYT): weekend, no verifiable new items scoring 4+; stories unchanged",
+      "last_run_window": "delta since Sun 20 Dec 21:05 MYT (chained run, Mon 21 Dec ~09:10 MYT): weekend tail, no new verifiable items scoring 4+; stories unchanged",
       "stories": [
         {
           "id": "config-2026-ai-feature-suite",
@@ -1192,7 +1204,7 @@
       ]
     },
     "ECHO": {
-      "last_run_window": "delta since Sun 20 Dec ~09:05 MYT (chained run, Sun 20 Dec ~21:05 MYT): weekend, no verifiable new items scoring 4+; stories unchanged",
+      "last_run_window": "delta since Sun 20 Dec 21:05 MYT (chained run, Mon 21 Dec ~09:10 MYT): weekend tail, no new verifiable items scoring 4+; late-surfaced Hughes/bondholder and American Tower items added (headline-level only)",
       "stories": [
         {
           "id": "echo-hughes-examiner-fraudulent-transfer-allegations-aug26",
@@ -1229,11 +1241,23 @@
           "headline": "EchoStar Q3 2026 10-Q: Wireless net subscribers -284K over nine months to 7.193M (vs +585K in 9M 2025); three-month Q3 split not confirmed",
           "score": 5,
           "direction": "bearish"
+        },
+        {
+          "id": "echo-wsj-bondholders-clash-hughes-control-dec15",
+          "headline": "WSJ (Dec 15, headline-level only): EchoStar and bondholders clash over control of Hughes",
+          "score": 4,
+          "direction": "bearish"
+        },
+        {
+          "id": "echo-american-tower-settlement-525m-spectrum-dec6",
+          "headline": "American Tower proposes settlement incl. $525M payment tied to EchoStar spectrum transactions (Dec 6; details unverified)",
+          "score": 4,
+          "direction": "neutral"
         }
       ]
     },
     "ONDS": {
-      "last_run_window": "delta since Sun 20 Dec ~09:05 MYT (chained run, Sun 20 Dec ~21:05 MYT): weekend, no verifiable new items scoring 4+; stories unchanged",
+      "last_run_window": "delta since Sun 20 Dec 21:05 MYT (chained run, Mon 21 Dec ~09:10 MYT): weekend tail, no new verifiable items scoring 4+; stories unchanged",
       "stories": [
         {
           "id": "onds-insignito-ottopia-caribou-acquisition-sep23",
