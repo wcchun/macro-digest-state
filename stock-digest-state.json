@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2026-12-21T01:10:00Z",
+  "last_run_utc": "2026-12-21T13:04:00Z",
   "tickers": {
     "PLTR": {
-      "last_run_window": "delta since Sun 20 Dec 21:05 MYT (chained run, Mon 21 Dec ~09:10 MYT): weekend tail, no new verifiable items scoring 4+; late-surfaced FAA sole-source item added",
+      "last_run_window": "delta since Mon 21 Dec 09:10 MYT (chained run, Mon 21 Dec ~21:05 MYT): pre-market only; Karp year-end shorter-contracts comment scored 3 (skipped)",
       "stories": [
         {
           "id": "maven-anthropic-supply-chain-risk-ruling-aug27",
@@ -355,7 +355,7 @@
       ]
     },
     "TSLA": {
-      "last_run_window": "delta since Sun 20 Dec 21:05 MYT (chained run, Mon 21 Dec ~09:10 MYT): weekend tail, no new verifiable items scoring 4+; late-surfaced NHTSA SGO crash data item added",
+      "last_run_window": "delta since Mon 21 Dec 09:10 MYT (chained run, Mon 21 Dec ~21:05 MYT): pre-market only; Berlin Cybercab hiring item added",
       "stories": [
         {
           "id": "tsla-annual-meeting-dec3-iss-gl-against-denholm",
@@ -986,11 +986,17 @@
           "headline": "NHTSA Dec 15 SGO data adds 23 Tesla Robotaxi crash reports (Oct-Nov), 15 driverless, outside Tesla's own safety report window (blog/tracker-sourced, unverified)",
           "score": 4,
           "direction": "bearish"
+        },
+        {
+          "id": "tsla-berlin-cybercab-hiring-thousands-dec21",
+          "headline": "Tesla plans to hire thousands more at Giga Berlin as the plant is expanded for Cybercab production (target 2029)",
+          "score": 4,
+          "direction": "bullish"
         }
       ]
     },
     "FIG": {
-      "last_run_window": "delta since Sun 20 Dec 21:05 MYT (chained run, Mon 21 Dec ~09:10 MYT): weekend tail, no new verifiable items scoring 4+; stories unchanged",
+      "last_run_window": "delta since Mon 21 Dec 09:10 MYT (chained run, Mon 21 Dec ~21:05 MYT): pre-market only; no new verifiable items scoring 4+",
       "stories": [
         {
           "id": "config-2026-ai-feature-suite",
@@ -1204,7 +1210,7 @@
       ]
     },
     "ECHO": {
-      "last_run_window": "delta since Sun 20 Dec 21:05 MYT (chained run, Mon 21 Dec ~09:10 MYT): weekend tail, no new verifiable items scoring 4+; late-surfaced Hughes/bondholder and American Tower items added (headline-level only)",
+      "last_run_window": "delta since Mon 21 Dec 09:10 MYT (chained run, Mon 21 Dec ~21:05 MYT): pre-market only; no new verifiable items scoring 4+",
       "stories": [
         {
           "id": "echo-hughes-examiner-fraudulent-transfer-allegations-aug26",
@@ -1257,7 +1263,7 @@
       ]
     },
     "ONDS": {
-      "last_run_window": "delta since Sun 20 Dec 21:05 MYT (chained run, Mon 21 Dec ~09:10 MYT): weekend tail, no new verifiable items scoring 4+; stories unchanged",
+      "last_run_window": "delta since Mon 21 Dec 09:10 MYT (chained run, Mon 21 Dec ~21:05 MYT): pre-market only; no new verifiable items scoring 4+",
       "stories": [
         {
           "id": "onds-insignito-ottopia-caribou-acquisition-sep23",
