@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-22T13:05:00Z",
-  "last_run_window": "Tue 22 Dec ~09:05 MYT through ~21:05 MYT: Mon 21 Dec US session recap not found; no verifiable new information",
+  "last_run_utc": "2026-12-23T01:15:00Z",
+  "last_run_window": "Tue 22 Dec ~21:05 MYT through Wed 23 Dec ~09:15 MYT: Tue 22 Dec US session + overnight",
   "stories": [
     {
       "id": "nasdaq-nov2-session",
@@ -637,6 +637,42 @@
       "headline": "Nvidia extended recent gains Fri (no figure; Particle)",
       "score": 3,
       "direction": "bullish"
+    },
+    {
+      "id": "house-chip-export-bill-dec22",
+      "headline": "House passed Export Controls Modernization Act 331-0 (tighter AI chip/SME licensing, anti-smuggling, push allies to match); awaits Trump signature; China threatens retaliation",
+      "score": 7,
+      "direction": "bearish"
+    },
+    {
+      "id": "nasdaq-dec22-close",
+      "headline": "Tue 22 Dec: Nasdaq Comp -1.08% to 24,745.98, S&P -0.42% to 7,318.07, Dow -0.04%, R2K -0.7%, SOX -4.6%, tech sector -2.1%; snaps 4-day win streak (Eurasia Business News/Motley Fool/CNBC)",
+      "score": 6,
+      "direction": "bearish"
+    },
+    {
+      "id": "nvda-sp-downgrade-dec22",
+      "headline": "S&P cuts Nvidia to AA- from AA, negative outlook (governance/controls, export probes); NVDA -4.6% to 134.93; Huang mulls leasing chips",
+      "score": 5,
+      "direction": "bearish"
+    },
+    {
+      "id": "ust-yields-dec22",
+      "headline": "Tue 22 Dec: 10yr ~5.01%, 30yr ~5.41%, ~2-week highs on further-tightening pricing",
+      "score": 4,
+      "direction": "bearish"
+    },
+    {
+      "id": "oil-tanker-attacks-dec22",
+      "headline": "Brent +3.7% to $93.90, WTI $84.34 on tanker attacks incl. Basra",
+      "score": 3,
+      "direction": "bearish"
+    },
+    {
+      "id": "pce-gdp-dec23-preview",
+      "headline": "Wed 23 Dec: Nov PCE (cons. headline 0.0% m/m, 3.7% y/y; core ~3.4% y/y per TE), Q3 GDP, claims",
+      "score": 4,
+      "direction": "neutral"
     }
   ]
 }
