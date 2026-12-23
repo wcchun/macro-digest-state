@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2026-12-23T01:20:00Z",
+  "last_run_utc": "2026-12-23T13:05:00Z",
   "tickers": {
     "PLTR": {
-      "last_run_window": "delta since Tue 22 Dec ~21:04 MYT (chained run, Wed 23 Dec ~09:20 MYT): US session overnight; web search surfaced no dated, verifiable new items scoring 4+; stories carried unchanged",
+      "last_run_window": "delta since Wed 23 Dec ~09:20 MYT (chained run, Wed 23 Dec ~21:05 MYT): web search surfaced no dated, verifiable new items scoring 4+; stories carried unchanged",
       "stories": [
         {
           "id": "maven-anthropic-supply-chain-risk-ruling-aug27",
@@ -355,7 +355,7 @@
       ]
     },
     "TSLA": {
-      "last_run_window": "delta since Tue 22 Dec ~21:04 MYT (chained run, Wed 23 Dec ~09:20 MYT): US session overnight; web search surfaced no dated, verifiable new items scoring 4+; stories carried unchanged",
+      "last_run_window": "delta since Wed 23 Dec ~09:20 MYT (chained run, Wed 23 Dec ~21:05 MYT): web search surfaced no dated, verifiable new items scoring 4+; stories carried unchanged",
       "stories": [
         {
           "id": "tsla-annual-meeting-dec3-iss-gl-against-denholm",
@@ -996,7 +996,7 @@
       ]
     },
     "FIG": {
-      "last_run_window": "delta since Tue 22 Dec ~21:04 MYT (chained run, Wed 23 Dec ~09:20 MYT): US session overnight; web search surfaced no dated, verifiable new items scoring 4+; stories carried unchanged",
+      "last_run_window": "delta since Wed 23 Dec ~09:20 MYT (chained run, Wed 23 Dec ~21:05 MYT): web search surfaced no dated, verifiable new items scoring 4+; stories carried unchanged",
       "stories": [
         {
           "id": "config-2026-ai-feature-suite",
@@ -1210,7 +1210,7 @@
       ]
     },
     "ECHO": {
-      "last_run_window": "delta since Tue 22 Dec ~21:04 MYT (chained run, Wed 23 Dec ~09:20 MYT): US session overnight; web search surfaced no dated, verifiable new items scoring 4+; stories carried unchanged",
+      "last_run_window": "delta since Wed 23 Dec ~09:20 MYT (chained run, Wed 23 Dec ~21:05 MYT): web search surfaced no dated, verifiable new items scoring 4+; stories carried unchanged",
       "stories": [
         {
           "id": "echo-hughes-examiner-fraudulent-transfer-allegations-aug26",
@@ -1263,7 +1263,7 @@
       ]
     },
     "ONDS": {
-      "last_run_window": "delta since Tue 22 Dec ~21:04 MYT (chained run, Wed 23 Dec ~09:20 MYT): US session overnight; web search surfaced no dated, verifiable new items scoring 4+; stories carried unchanged",
+      "last_run_window": "delta since Wed 23 Dec ~09:20 MYT (chained run, Wed 23 Dec ~21:05 MYT): web search surfaced no dated, verifiable new items scoring 4+; stories carried unchanged",
       "stories": [
         {
           "id": "onds-insignito-ottopia-caribou-acquisition-sep23",
