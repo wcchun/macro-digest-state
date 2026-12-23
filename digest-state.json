@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-23T01:15:00Z",
-  "last_run_window": "Tue 22 Dec ~21:05 MYT through Wed 23 Dec ~09:15 MYT: Tue 22 Dec US session + overnight",
+  "last_run_utc": "2026-12-23T13:05:00Z",
+  "last_run_window": "Wed 23 Dec ~09:15 MYT through ~21:05 MYT: Asia/Europe hours + US pre-market ahead of 8:30 ET PCE/GDP",
   "stories": [
     {
       "id": "nasdaq-nov2-session",
