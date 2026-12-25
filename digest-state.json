@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-24T13:05:00Z",
-  "last_run_window": "Thu 24 Dec ~09:10 MYT through ~21:05 MYT (US Christmas Eve half-day pending): no verifiable new coverage found (no Dec 23 close/PCE-GDP reaction located); stories carried unchanged",
+  "last_run_utc": "2026-12-25T01:10:00Z",
+  "last_run_window": "Thu 24 Dec ~21:05 MYT through Fri 25 Dec ~09:10 MYT (US Christmas holiday; Dec 24 half-day close unverified); first verified coverage of Wed 23 Dec close/PCE",
   "stories": [
     {
       "id": "nasdaq-nov2-session",
@@ -640,8 +640,8 @@
     },
     {
       "id": "house-chip-export-bill-dec22",
-      "headline": "House passed Export Controls Modernization Act 331-0 (tighter AI chip/SME licensing, anti-smuggling, push allies to match); awaits Trump signature; China threatens retaliation",
-      "score": 7,
+      "headline": "Congress sent Export Controls Modernization Act to Trump (House 331-0 Dec 22); Trump signals reservations (WSJ via Reuters): curbs only for Blackwell+ chips; no signature/veto confirmed; China retaliation threat",
+      "score": 5,
       "direction": "bearish"
     },
     {
@@ -670,8 +670,38 @@
     },
     {
       "id": "pce-gdp-dec23-preview",
-      "headline": "Wed 23 Dec: Nov PCE (cons. headline 0.0% m/m, 3.7% y/y; core ~3.4% y/y per TE), Q3 GDP, claims",
+      "headline": "Wed 23 Dec: Nov core PCE +0.2% m/m, 3.4% y/y (3-yr high, ~in line w/ TE ~3.4%; another source cons. 3.3%); headline 3.8% y/y vs 3.7% cons.; Q3 GDP final not verified; stocks rallied anyway (closetoclose/globalsignal substacks, secondary)",
+      "score": 5,
+      "direction": "neutral"
+    },
+    {
+      "id": "nasdaq-dec23-close",
+      "headline": "Wed 23 Dec: Nasdaq Comp +1.14% to 25,028.96, S&P +0.82% to 7,378.44, Dow +0.65% to 50,106.46 (first >50k since 9 Dec); chip-led rebound after Tue selloff (one source Nasdaq +0.55% conflicts) (strategitz/ndaq/Yahoo)",
+      "score": 5,
+      "direction": "bullish"
+    },
+    {
+      "id": "nvda-rebound-dec23",
+      "headline": "Nvidia +4.36% to $140.81 Wed, recovering most of Tue S&P-downgrade drop; chips rebound",
       "score": 4,
+      "direction": "bullish"
+    },
+    {
+      "id": "us-china-truce-ext-dec23",
+      "headline": "US-China trade truce extended 6 months to 10 Jul 2027 (Bessent/Greer); chips reportedly face 1 Jan deadline item (single substack, unverified)",
+      "score": 5,
+      "direction": "bullish"
+    },
+    {
+      "id": "oil-fed-path-dec23",
+      "headline": "Oil tumbled Wed on Fed-path/demand read (magnitude unverified; reverses Tue tanker-attack spike)",
+      "score": 3,
+      "direction": "bullish"
+    },
+    {
+      "id": "dec24-halfday-unverified",
+      "headline": "Thu 24 Dec 1pm ET early close; no verifiable closing data found; US closed Fri 25 Dec",
+      "score": 2,
       "direction": "neutral"
     }
   ]
