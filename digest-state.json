@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-25T01:10:00Z",
-  "last_run_window": "Thu 24 Dec ~21:05 MYT through Fri 25 Dec ~09:10 MYT (US Christmas holiday; Dec 24 half-day close unverified); first verified coverage of Wed 23 Dec close/PCE",
+  "last_run_utc": "2026-12-25T13:05:00Z",
+  "last_run_window": "Fri 25 Dec ~09:10 MYT through ~21:05 MYT (US Christmas holiday, markets closed; no new session or data)",
   "stories": [
     {
       "id": "nasdaq-nov2-session",
@@ -640,7 +640,7 @@
     },
     {
       "id": "house-chip-export-bill-dec22",
-      "headline": "Congress sent Export Controls Modernization Act to Trump (House 331-0 Dec 22); Trump signals reservations (WSJ via Reuters): curbs only for Blackwell+ chips; no signature/veto confirmed; China retaliation threat",
+      "headline": "Congress sent Export Controls Modernization Act to Trump (House 331-0 Dec 22); Trump signals reservations (WSJ via Reuters): curbs only for Blackwell+ chips; no signature/veto confirmed; China retaliation threat | Update 25 Dec: Trump decision deadline ~1 Jan; still noncommittal (\"We'll see\"); Congress reportedly has votes to override a veto",
       "score": 5,
       "direction": "bearish"
     },
