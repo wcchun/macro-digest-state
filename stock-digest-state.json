@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2026-12-24T13:05:25Z",
+  "last_run_utc": "2026-12-25T01:10:00Z",
   "tickers": {
     "PLTR": {
-      "last_run_window": "delta since Thu 24 Dec ~09:05 MYT (chained run, Thu 24 Dec ~21:05 MYT): web search surfaced no dated, verifiable new items scoring 4+; stories carried unchanged",
+      "last_run_window": "delta since Thu 24 Dec ~21:05 MYT (chained run Fri 25 Dec ~09:10 MYT, holiday): Burry short sentiment item added",
       "stories": [
         {
           "id": "maven-anthropic-supply-chain-risk-ruling-aug27",
@@ -351,11 +351,17 @@
           "headline": "FAA says (Dec 16) it intends to award Palantir a sole-source framework contract for Foundry licenses/renewals/support; no dollar value disclosed (surfaced via secondary coverage)",
           "score": 4,
           "direction": "bullish"
+        },
+        {
+          "id": "pltr-burry-reopens-short-dec22",
+          "headline": "Michael Burry reportedly reopens Palantir short (Seeking Alpha, Dec 22); sentiment only",
+          "score": 4,
+          "direction": "bearish"
         }
       ]
     },
     "TSLA": {
-      "last_run_window": "delta since Thu 24 Dec ~09:05 MYT (chained run, Thu 24 Dec ~21:05 MYT): web search surfaced no dated, verifiable new items scoring 4+; stories carried unchanged",
+      "last_run_window": "delta since Thu 24 Dec ~21:05 MYT (chained run Fri 25 Dec ~09:10 MYT, holiday): first private Cybercab sale added",
       "stories": [
         {
           "id": "tsla-annual-meeting-dec3-iss-gl-against-denholm",
@@ -992,11 +998,17 @@
           "headline": "Tesla plans to hire thousands more at Giga Berlin as the plant is expanded for Cybercab production (target 2029)",
           "score": 4,
           "direction": "bullish"
+        },
+        {
+          "id": "tsla-first-cybercab-private-sale-29990",
+          "headline": "Tesla completes first Cybercab sale to a private buyer at $29,990 plus monthly fee",
+          "score": 4,
+          "direction": "bullish"
         }
       ]
     },
     "FIG": {
-      "last_run_window": "delta since Thu 24 Dec ~09:05 MYT (chained run, Thu 24 Dec ~21:05 MYT): web search surfaced no dated, verifiable new items scoring 4+; stories carried unchanged",
+      "last_run_window": "delta since Thu 24 Dec ~21:05 MYT (chained run Fri 25 Dec ~09:10 MYT, holiday): no new 4+ items; stories carried",
       "stories": [
         {
           "id": "config-2026-ai-feature-suite",
@@ -1210,7 +1222,7 @@
       ]
     },
     "ECHO": {
-      "last_run_window": "delta since Thu 24 Dec ~09:05 MYT (chained run, Thu 24 Dec ~21:05 MYT): web search surfaced no dated, verifiable new items scoring 4+; stories carried unchanged",
+      "last_run_window": "delta since Thu 24 Dec ~21:05 MYT (chained run Fri 25 Dec ~09:10 MYT, holiday): creditor-trust FCC amendment filing scored <4; stories carried",
       "stories": [
         {
           "id": "echo-hughes-examiner-fraudulent-transfer-allegations-aug26",
@@ -1263,7 +1275,7 @@
       ]
     },
     "ONDS": {
-      "last_run_window": "delta since Thu 24 Dec ~09:05 MYT (chained run, Thu 24 Dec ~21:05 MYT): web search surfaced no dated, verifiable new items scoring 4+; stories carried unchanged",
+      "last_run_window": "delta since Thu 24 Dec ~21:05 MYT (chained run Fri 25 Dec ~09:10 MYT, holiday): BIRD $60M NATO contract added",
       "stories": [
         {
           "id": "onds-insignito-ottopia-caribou-acquisition-sep23",
@@ -1342,6 +1354,12 @@
           "headline": "Lake Street cuts PT to $14 from $19, Buy, citing sector multiple compression",
           "score": 3,
           "direction": "bearish"
+        },
+        {
+          "id": "onds-bird-aerosystems-60m-nato-isr-contract-dec24",
+          "headline": "BIRD Aerosystems wins ~$60M (EUR55M) ISR/missile-protection contract from unnamed European NATO state",
+          "score": 5,
+          "direction": "bullish"
         }
       ]
     }
