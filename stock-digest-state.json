@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2026-12-25T01:10:00Z",
+  "last_run_utc": "2026-12-25T13:10:00Z",
   "tickers": {
     "PLTR": {
-      "last_run_window": "delta since Thu 24 Dec ~21:05 MYT (chained run Fri 25 Dec ~09:10 MYT, holiday): Burry short sentiment item added",
+      "last_run_window": "delta since Fri 25 Dec ~09:10 MYT (chained run Fri 25 Dec ~21:10 MYT, US holiday): no new verifiable 4+ items; stories carried",
       "stories": [
         {
           "id": "maven-anthropic-supply-chain-risk-ruling-aug27",
@@ -361,7 +361,7 @@
       ]
     },
     "TSLA": {
-      "last_run_window": "delta since Thu 24 Dec ~21:05 MYT (chained run Fri 25 Dec ~09:10 MYT, holiday): first private Cybercab sale added",
+      "last_run_window": "delta since Fri 25 Dec ~09:10 MYT (chained run Fri 25 Dec ~21:10 MYT, US holiday): no new verifiable 4+ items; stories carried",
       "stories": [
         {
           "id": "tsla-annual-meeting-dec3-iss-gl-against-denholm",
@@ -1008,7 +1008,7 @@
       ]
     },
     "FIG": {
-      "last_run_window": "delta since Thu 24 Dec ~21:05 MYT (chained run Fri 25 Dec ~09:10 MYT, holiday): no new 4+ items; stories carried",
+      "last_run_window": "delta since Fri 25 Dec ~09:10 MYT (chained run Fri 25 Dec ~21:10 MYT, US holiday): no new verifiable 4+ items; stories carried",
       "stories": [
         {
           "id": "config-2026-ai-feature-suite",
@@ -1222,7 +1222,7 @@
       ]
     },
     "ECHO": {
-      "last_run_window": "delta since Thu 24 Dec ~21:05 MYT (chained run Fri 25 Dec ~09:10 MYT, holiday): creditor-trust FCC amendment filing scored <4; stories carried",
+      "last_run_window": "delta since Fri 25 Dec ~09:10 MYT (chained run Fri 25 Dec ~21:10 MYT, US holiday): no new verifiable 4+ items; stories carried",
       "stories": [
         {
           "id": "echo-hughes-examiner-fraudulent-transfer-allegations-aug26",
@@ -1275,7 +1275,7 @@
       ]
     },
     "ONDS": {
-      "last_run_window": "delta since Thu 24 Dec ~21:05 MYT (chained run Fri 25 Dec ~09:10 MYT, holiday): BIRD $60M NATO contract added",
+      "last_run_window": "delta since Fri 25 Dec ~09:10 MYT (chained run Fri 25 Dec ~21:10 MYT, US holiday): no new verifiable 4+ items; stories carried",
       "stories": [
         {
           "id": "onds-insignito-ottopia-caribou-acquisition-sep23",
