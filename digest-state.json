@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-30T01:04:18Z",
-  "last_run_window": "Tue 29 Dec ~21:05 MYT through Wed 30 Dec ~09:05 MYT (thin year-end session; searches returned no verified new items for the window)",
+  "last_run_utc": "2026-12-30T13:10:00Z",
+  "last_run_window": "Wed 30 Dec ~09:05 MYT through ~21:10 MYT (thin year-end; Dec 29 US close unverified; Dec 28 Cuba-strike session newly captured)",
   "stories": [
     {
       "id": "nasdaq-nov2-session",
@@ -703,6 +703,12 @@
       "headline": "Thu 24 Dec 1pm ET early close; no verifiable closing data found; US closed Fri 25 Dec",
       "score": 2,
       "direction": "neutral"
+    },
+    {
+      "id": "cuba-strike-dec28",
+      "headline": "US strikes on Cuba drone/missile sites; Mon 28 Dec close S&P -0.52% to ~7,392, Nasdaq Comp -0.9%; Trump 'could be more' vs officials 'none planned' (AP via local outlets, Al Jazeera; figures vary)",
+      "score": 5,
+      "direction": "bearish"
     }
   ]
 }
