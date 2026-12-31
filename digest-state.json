@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-30T13:10:00Z",
-  "last_run_window": "Wed 30 Dec ~09:05 MYT through ~21:10 MYT (thin year-end; Dec 29 US close unverified; Dec 28 Cuba-strike session newly captured)",
+  "last_run_utc": "2026-12-31T01:03:00Z",
+  "last_run_window": "Wed 30 Dec ~21:10 MYT through Thu 31 Dec ~09:00 MYT (Wed 30 Dec US session + Fed minutes; Tue 29 Dec close unverified)",
   "stories": [
     {
       "id": "nasdaq-nov2-session",
@@ -709,6 +709,24 @@
       "headline": "US strikes on Cuba drone/missile sites; Mon 28 Dec close S&P -0.52% to ~7,392, Nasdaq Comp -0.9%; Trump 'could be more' vs officials 'none planned' (AP via local outlets, Al Jazeera; figures vary)",
       "score": 5,
       "direction": "bearish"
+    },
+    {
+      "id": "nasdaq-dec30-close",
+      "headline": "Wed 30 Dec: S&P -0.84% to 7,331.44, Nasdaq Comp -0.83% to 24,729.82, Dow -0.98% to 49,962.51; 3rd straight down day; megacaps lead lower (NVDA -2.5%, META -2.3%, AAPL -1%) (Eurasia Business News/Korea Times; single-cluster figures)",
+      "score": 5,
+      "direction": "bearish"
+    },
+    {
+      "id": "fomc-minutes-dec30",
+      "headline": "Dec 8-9 FOMC minutes: almost all officials see further hikes appropriate, confirms 2027 hike path; Jan hike odds ~85% (from 63% a month ago); largely confirms dots",
+      "score": 5,
+      "direction": "bearish"
+    },
+    {
+      "id": "cyber-surge-dec30",
+      "headline": "Cybersecurity shares surge (BUG ETF +4% to record) against tech selloff",
+      "score": 3,
+      "direction": "bullish"
     }
   ]
 }
