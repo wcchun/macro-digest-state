@@ -1,5 +1,5 @@
 {
-  "run_at": "2027-01-01T01:42:09.135408+00:00",
+  "run_at": "2027-01-02T01:43:22.753760+00:00",
   "quote_context": {
     "during_us_rth": false,
     "post_close_settled": false,
@@ -7,45 +7,45 @@
   },
   "results": {
     "AAPL": {
-      "as_of": "2026-12-30",
-      "spot": 339.98,
+      "as_of": "2026-12-31",
+      "spot": 337.33,
       "iv_term_structure": [
         {
           "expiration": "2027-01-04",
-          "dte": 3,
-          "atm_iv": 0.1724
+          "dte": 2,
+          "atm_iv": 0.1909
         },
         {
           "expiration": "2027-01-06",
-          "dte": 5,
-          "atm_iv": 0.215
+          "dte": 4,
+          "atm_iv": 0.2364
         },
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.2314
+          "dte": 6,
+          "atm_iv": 0.2468
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.2341
+          "dte": 13,
+          "atm_iv": 0.2466
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.2322
+          "dte": 20,
+          "atm_iv": 0.2486
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.2664
+          "dte": 27,
+          "atm_iv": 0.2728
         }
       ],
-      "iv30_interpolated": 0.2664,
-      "term_structure_ratio": 0.647,
+      "iv30_interpolated": 0.2728,
+      "term_structure_ratio": 0.7,
       "volume_put_call_ratio": 0.94,
       "oi_put_call_ratio": 0.707,
-      "skew_25d_proxy_volpts": 1.89,
+      "skew_25d_proxy_volpts": 3.52,
       "skew_expiry_used": "2027-01-29",
       "max_pain_nearest_expiry": 340.0,
       "nearest_expiration": "2027-01-04",
@@ -57,7 +57,7 @@
           "ask": 0.15,
           "volume": 6094,
           "openInterest": 1894,
-          "impliedVolatility": 0.1431
+          "impliedVolatility": 0.1655
         },
         {
           "strike": 342.5,
@@ -66,7 +66,7 @@
           "ask": 0.4,
           "volume": 3384,
           "openInterest": 1318,
-          "impliedVolatility": 0.1416
+          "impliedVolatility": 0.1636
         },
         {
           "strike": 355.0,
@@ -75,7 +75,7 @@
           "ask": 0.01,
           "volume": 277,
           "openInterest": 794,
-          "impliedVolatility": 0.1875
+          "impliedVolatility": 0.2188
         },
         {
           "strike": 350.0,
@@ -84,7 +84,7 @@
           "ask": 0.03,
           "volume": 1572,
           "openInterest": 568,
-          "impliedVolatility": 0.1621
+          "impliedVolatility": 0.1865
         },
         {
           "strike": 340.0,
@@ -93,7 +93,7 @@
           "ask": 1.09,
           "volume": 9583,
           "openInterest": 261,
-          "impliedVolatility": 0.1533
+          "impliedVolatility": 0.177
         }
       ],
       "puts_top5_oi": [
@@ -104,7 +104,7 @@
           "ask": 4.25,
           "volume": 1334,
           "openInterest": 1126,
-          "impliedVolatility": 0.1915
+          "impliedVolatility": 0.2212
         },
         {
           "strike": 330.0,
@@ -113,7 +113,7 @@
           "ask": 0.4,
           "volume": 5765,
           "openInterest": 1002,
-          "impliedVolatility": 0.1831
+          "impliedVolatility": 0.2114
         },
         {
           "strike": 335.0,
@@ -122,7 +122,7 @@
           "ask": 1.47,
           "volume": 11663,
           "openInterest": 962,
-          "impliedVolatility": 0.1753
+          "impliedVolatility": 0.2024
         },
         {
           "strike": 337.5,
@@ -131,7 +131,7 @@
           "ask": 2.57,
           "volume": 6954,
           "openInterest": 863,
-          "impliedVolatility": 0.1763
+          "impliedVolatility": 0.2036
         },
         {
           "strike": 320.0,
@@ -140,60 +140,60 @@
           "ask": 0.07,
           "volume": 873,
           "openInterest": 833,
-          "impliedVolatility": 0.25
+          "impliedVolatility": 0.2891
         }
       ],
       "earnings_within_30d": {
         "flag": true,
         "date": "2027-01-28",
-        "days_away": 27
+        "days_away": 26
       },
       "iv_rank_to_date": {
-        "rank_pct": 72.0,
-        "sample_size": 116,
+        "rank_pct": 73.8,
+        "sample_size": 117,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "PLTR": {
-      "as_of": "2026-12-30",
-      "spot": 212.92,
+      "as_of": "2026-12-31",
+      "spot": 210.54,
       "iv_term_structure": [
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.446
+          "dte": 6,
+          "atm_iv": 0.4818
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.4671
+          "dte": 13,
+          "atm_iv": 0.4885
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.4578
+          "dte": 20,
+          "atm_iv": 0.4785
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.471
+          "dte": 27,
+          "atm_iv": 0.4866
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.6064
+          "dte": 34,
+          "atm_iv": 0.6246
         },
         {
           "expiration": "2027-02-19",
-          "dte": 49,
-          "atm_iv": 0.5801
+          "dte": 48,
+          "atm_iv": 0.5859
         }
       ],
-      "iv30_interpolated": 0.5097,
-      "term_structure_ratio": 0.875,
+      "iv30_interpolated": 0.5457,
+      "term_structure_ratio": 0.883,
       "volume_put_call_ratio": 0.84,
       "oi_put_call_ratio": 0.999,
-      "skew_25d_proxy_volpts": 0.99,
+      "skew_25d_proxy_volpts": 0.89,
       "skew_expiry_used": "2027-01-29",
       "max_pain_nearest_expiry": 197.5,
       "nearest_expiration": "2027-01-08",
@@ -205,7 +205,7 @@
           "ask": 2.75,
           "volume": 10707,
           "openInterest": 4339,
-          "impliedVolatility": 0.4392
+          "impliedVolatility": 0.4695
         },
         {
           "strike": 222.5,
@@ -214,7 +214,7 @@
           "ask": 1.47,
           "volume": 7861,
           "openInterest": 4009,
-          "impliedVolatility": 0.4304
+          "impliedVolatility": 0.4602
         },
         {
           "strike": 215.0,
@@ -223,7 +223,7 @@
           "ask": 3.65,
           "volume": 8353,
           "openInterest": 3564,
-          "impliedVolatility": 0.4457
+          "impliedVolatility": 0.4764
         },
         {
           "strike": 225.0,
@@ -232,7 +232,7 @@
           "ask": 1.05,
           "volume": 3122,
           "openInterest": 3167,
-          "impliedVolatility": 0.4285
+          "impliedVolatility": 0.458
         },
         {
           "strike": 180.0,
@@ -241,7 +241,7 @@
           "ask": 31.75,
           "volume": 57,
           "openInterest": 2983,
-          "impliedVolatility": 0.5957
+          "impliedVolatility": 0.6367
         }
       ],
       "puts_top5_oi": [
@@ -252,7 +252,7 @@
           "ask": 0.25,
           "volume": 4.0,
           "openInterest": 4409,
-          "impliedVolatility": 1.625
+          "impliedVolatility": 1.7383
         },
         {
           "strike": 200.0,
@@ -261,7 +261,7 @@
           "ask": 1.9,
           "volume": 2835.0,
           "openInterest": 2904,
-          "impliedVolatility": 0.4688
+          "impliedVolatility": 0.5012
         },
         {
           "strike": 210.0,
@@ -270,7 +270,7 @@
           "ask": 5.25,
           "volume": 3487.0,
           "openInterest": 2546,
-          "impliedVolatility": 0.4442
+          "impliedVolatility": 0.4749
         },
         {
           "strike": 175.0,
@@ -279,7 +279,7 @@
           "ask": 0.12,
           "volume": 1719.0,
           "openInterest": 2037,
-          "impliedVolatility": 0.5957
+          "impliedVolatility": 0.6367
         },
         {
           "strike": 195.0,
@@ -288,60 +288,60 @@
           "ask": 1.07,
           "volume": 4946.0,
           "openInterest": 1963,
-          "impliedVolatility": 0.4861
+          "impliedVolatility": 0.5142
         }
       ],
       "earnings_within_30d": {
-        "flag": false,
-        "date": null,
-        "days_away": null
+        "flag": true,
+        "date": "2027-02-01",
+        "days_away": 30
       },
       "iv_rank_to_date": {
-        "rank_pct": 71.6,
-        "sample_size": 117,
+        "rank_pct": 76.8,
+        "sample_size": 118,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "TSLA": {
-      "as_of": "2026-12-30",
-      "spot": 387.54,
+      "as_of": "2026-12-31",
+      "spot": 389.99,
       "iv_term_structure": [
         {
           "expiration": "2027-01-04",
-          "dte": 3,
-          "atm_iv": 0.3879
+          "dte": 2,
+          "atm_iv": 0.4467
         },
         {
           "expiration": "2027-01-06",
-          "dte": 5,
-          "atm_iv": 0.455
+          "dte": 4,
+          "atm_iv": 0.4874
         },
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.4575
+          "dte": 6,
+          "atm_iv": 0.4863
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.4627
+          "dte": 13,
+          "atm_iv": 0.4711
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.4394
+          "dte": 20,
+          "atm_iv": 0.4497
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.5041
+          "dte": 27,
+          "atm_iv": 0.513
         }
       ],
-      "iv30_interpolated": 0.5041,
-      "term_structure_ratio": 0.769,
+      "iv30_interpolated": 0.513,
+      "term_structure_ratio": 0.871,
       "volume_put_call_ratio": 0.711,
       "oi_put_call_ratio": 0.627,
-      "skew_25d_proxy_volpts": 0.37,
+      "skew_25d_proxy_volpts": 0.65,
       "skew_expiry_used": "2027-01-29",
       "max_pain_nearest_expiry": 385.0,
       "nearest_expiration": "2027-01-04",
@@ -353,7 +353,7 @@
           "ask": 4.0,
           "volume": 17337.0,
           "openInterest": 6516,
-          "impliedVolatility": 0.3773
+          "impliedVolatility": 0.4357
         },
         {
           "strike": 400.0,
@@ -362,7 +362,7 @@
           "ask": 2.49,
           "volume": 22095.0,
           "openInterest": 3939,
-          "impliedVolatility": 0.3798
+          "impliedVolatility": 0.4385
         },
         {
           "strike": 390.0,
@@ -371,7 +371,7 @@
           "ask": 6.2,
           "volume": 15924.0,
           "openInterest": 2863,
-          "impliedVolatility": 0.381
+          "impliedVolatility": 0.4399
         },
         {
           "strike": 430.0,
@@ -380,7 +380,7 @@
           "ask": 0.09,
           "volume": 1640.0,
           "openInterest": 2187,
-          "impliedVolatility": 0.4248
+          "impliedVolatility": 0.4902
         },
         {
           "strike": 410.0,
@@ -389,7 +389,7 @@
           "ask": 0.71,
           "volume": 6654.0,
           "openInterest": 2176,
-          "impliedVolatility": 0.3689
+          "impliedVolatility": 0.426
         }
       ],
       "puts_top5_oi": [
@@ -400,7 +400,7 @@
           "ask": 0.01,
           "volume": 1792.0,
           "openInterest": 8001,
-          "impliedVolatility": 1.2813
+          "impliedVolatility": 1.4688
         },
         {
           "strike": 300.0,
@@ -409,7 +409,7 @@
           "ask": 0.02,
           "volume": 151.0,
           "openInterest": 3048,
-          "impliedVolatility": 0.8281
+          "impliedVolatility": 0.9531
         },
         {
           "strike": 347.5,
@@ -418,7 +418,7 @@
           "ask": 0.19,
           "volume": 350.0,
           "openInterest": 1808,
-          "impliedVolatility": 0.5273
+          "impliedVolatility": 0.6094
         },
         {
           "strike": 320.0,
@@ -427,7 +427,7 @@
           "ask": 0.03,
           "volume": 206.0,
           "openInterest": 1594,
-          "impliedVolatility": 0.6797
+          "impliedVolatility": 0.7813
         },
         {
           "strike": 375.0,
@@ -436,60 +436,60 @@
           "ask": 1.59,
           "volume": 4112.0,
           "openInterest": 1437,
-          "impliedVolatility": 0.4082
+          "impliedVolatility": 0.4714
         }
       ],
       "earnings_within_30d": {
         "flag": true,
         "date": "2027-01-27",
-        "days_away": 26
+        "days_away": 25
       },
       "iv_rank_to_date": {
-        "rank_pct": 81.9,
-        "sample_size": 117,
+        "rank_pct": 83.4,
+        "sample_size": 118,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "FIG": {
-      "as_of": "2026-12-30",
-      "spot": 13.89,
+      "as_of": "2026-12-31",
+      "spot": 13.69,
       "iv_term_structure": [
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.5791
+          "dte": 6,
+          "atm_iv": 0.6582
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.627
+          "dte": 13,
+          "atm_iv": 0.6509
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.6099
+          "dte": 20,
+          "atm_iv": 0.6382
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.5962
+          "dte": 27,
+          "atm_iv": 0.6348
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.5752
+          "dte": 34,
+          "atm_iv": 0.583
         },
         {
           "expiration": "2027-02-19",
-          "dte": 49,
-          "atm_iv": 0.7686
+          "dte": 48,
+          "atm_iv": 0.7969
         }
       ],
-      "iv30_interpolated": 0.5902,
-      "term_structure_ratio": 0.981,
+      "iv30_interpolated": 0.6126,
+      "term_structure_ratio": 1.074,
       "volume_put_call_ratio": 1.059,
       "oi_put_call_ratio": 0.288,
-      "skew_25d_proxy_volpts": -1.46,
+      "skew_25d_proxy_volpts": -1.56,
       "skew_expiry_used": "2027-01-29",
       "max_pain_nearest_expiry": 15.5,
       "nearest_expiration": "2027-01-08",
@@ -501,7 +501,7 @@
           "ask": 0.06,
           "volume": 2.0,
           "openInterest": 712,
-          "impliedVolatility": 0.5781
+          "impliedVolatility": 0.6172
         },
         {
           "strike": 16.0,
@@ -510,7 +510,7 @@
           "ask": 0.05,
           "volume": 21.0,
           "openInterest": 204,
-          "impliedVolatility": 0.6406
+          "impliedVolatility": 0.6875
         },
         {
           "strike": 16.5,
@@ -519,7 +519,7 @@
           "ask": 0.03,
           "volume": 5.0,
           "openInterest": 108,
-          "impliedVolatility": 0.6875
+          "impliedVolatility": 0.7344
         },
         {
           "strike": 20.0,
@@ -528,7 +528,7 @@
           "ask": 0.01,
           "volume": 16.0,
           "openInterest": 83,
-          "impliedVolatility": 1.0
+          "impliedVolatility": 1.0938
         },
         {
           "strike": 18.0,
@@ -537,7 +537,7 @@
           "ask": 0.27,
           "volume": 1.0,
           "openInterest": 78,
-          "impliedVolatility": 1.3828
+          "impliedVolatility": 1.4766
         }
       ],
       "puts_top5_oi": [
@@ -548,7 +548,7 @@
           "ask": 0.28,
           "volume": 134.0,
           "openInterest": 264,
-          "impliedVolatility": 0.6133
+          "impliedVolatility": 0.6563
         },
         {
           "strike": 14.0,
@@ -557,7 +557,7 @@
           "ask": 0.77,
           "volume": 230.0,
           "openInterest": 141,
-          "impliedVolatility": 0.5977
+          "impliedVolatility": 0.6406
         },
         {
           "strike": 15.0,
@@ -566,7 +566,7 @@
           "ask": 1.82,
           "volume": 2.0,
           "openInterest": 119,
-          "impliedVolatility": 0.8242
+          "impliedVolatility": 0.8828
         },
         {
           "strike": 13.5,
@@ -575,7 +575,7 @@
           "ask": 0.41,
           "volume": 118.0,
           "openInterest": 110,
-          "impliedVolatility": 0.5586
+          "impliedVolatility": 0.5977
         },
         {
           "strike": 12.0,
@@ -584,7 +584,7 @@
           "ask": 0.08,
           "volume": 78.0,
           "openInterest": 86,
-          "impliedVolatility": 0.6172
+          "impliedVolatility": 0.6641
         }
       ],
       "earnings_within_30d": {
@@ -593,51 +593,51 @@
         "days_away": null
       },
       "iv_rank_to_date": {
-        "rank_pct": 50.7,
-        "sample_size": 117,
+        "rank_pct": 52.7,
+        "sample_size": 118,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "ECHO": {
-      "as_of": "2026-12-30",
-      "spot": 99.52,
+      "as_of": "2026-12-31",
+      "spot": 98.9,
       "iv_term_structure": [
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.5226
+          "dte": 6,
+          "atm_iv": 0.6221
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.601
+          "dte": 13,
+          "atm_iv": 0.5665
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.553
+          "dte": 20,
+          "atm_iv": 0.569
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.5896
+          "dte": 27,
+          "atm_iv": 0.609
         },
         {
           "expiration": "2027-02-19",
-          "dte": 49,
-          "atm_iv": 0.5209
+          "dte": 48,
+          "atm_iv": 0.5262
         },
         {
           "expiration": "2027-03-19",
-          "dte": 77,
-          "atm_iv": 0.5544
+          "dte": 76,
+          "atm_iv": 0.5082
         }
       ],
-      "iv30_interpolated": 0.5831,
-      "term_structure_ratio": 0.896,
-      "volume_put_call_ratio": 1.218,
+      "iv30_interpolated": 0.5972,
+      "term_structure_ratio": 1.042,
+      "volume_put_call_ratio": 1.205,
       "oi_put_call_ratio": 0.313,
-      "skew_25d_proxy_volpts": -4.85,
+      "skew_25d_proxy_volpts": -4.93,
       "skew_expiry_used": "2027-01-29",
       "max_pain_nearest_expiry": 97.0,
       "nearest_expiration": "2027-01-08",
@@ -649,7 +649,7 @@
           "ask": 1.0,
           "volume": 32.0,
           "openInterest": 303,
-          "impliedVolatility": 0.5649
+          "impliedVolatility": 0.6035
         },
         {
           "strike": 95.0,
@@ -658,7 +658,7 @@
           "ask": 6.8,
           "volume": 1.0,
           "openInterest": 197,
-          "impliedVolatility": 0.8018
+          "impliedVolatility": 0.5181
         },
         {
           "strike": 106.0,
@@ -667,7 +667,7 @@
           "ask": 1.35,
           "volume": 2.0,
           "openInterest": 173,
-          "impliedVolatility": 0.648
+          "impliedVolatility": 0.5244
         },
         {
           "strike": 115.0,
@@ -676,7 +676,7 @@
           "ask": 1.05,
           "volume": 9.0,
           "openInterest": 129,
-          "impliedVolatility": 0.7695
+          "impliedVolatility": 0.8223
         },
         {
           "strike": 110.0,
@@ -685,7 +685,7 @@
           "ask": 1.4,
           "volume": 1.0,
           "openInterest": 104,
-          "impliedVolatility": 0.6558
+          "impliedVolatility": 0.7012
         }
       ],
       "puts_top5_oi": [
@@ -696,7 +696,7 @@
           "ask": 2.15,
           "volume": 536.0,
           "openInterest": 268,
-          "impliedVolatility": 1.5996
+          "impliedVolatility": 1.71
         },
         {
           "strike": 79.0,
@@ -705,7 +705,7 @@
           "ask": 0.75,
           "volume": 250.0,
           "openInterest": 256,
-          "impliedVolatility": 1.0039
+          "impliedVolatility": 1.0742
         },
         {
           "strike": 77.0,
@@ -714,7 +714,7 @@
           "ask": 2.15,
           "volume": 1.0,
           "openInterest": 175,
-          "impliedVolatility": 1.4316
+          "impliedVolatility": 1.5303
         },
         {
           "strike": 86.0,
@@ -723,7 +723,7 @@
           "ask": 1.0,
           "volume": 15.0,
           "openInterest": 154,
-          "impliedVolatility": 0.7471
+          "impliedVolatility": 0.7979
         },
         {
           "strike": 96.0,
@@ -732,7 +732,7 @@
           "ask": 2.05,
           "volume": 8.0,
           "openInterest": 146,
-          "impliedVolatility": 0.5735
+          "impliedVolatility": 0.613
         }
       ],
       "earnings_within_30d": {
@@ -741,48 +741,48 @@
         "days_away": null
       },
       "iv_rank_to_date": {
-        "rank_pct": 87.9,
-        "sample_size": 84,
+        "rank_pct": 90.0,
+        "sample_size": 85,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "ONDS": {
-      "as_of": "2026-12-30",
-      "spot": 4.89,
+      "as_of": "2026-12-31",
+      "spot": 4.83,
       "iv_term_structure": [
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.9023
+          "dte": 6,
+          "atm_iv": 0.9648
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.9297
+          "dte": 13,
+          "atm_iv": 0.9609
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.9844
+          "dte": 20,
+          "atm_iv": 1.0059
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.9629
+          "dte": 27,
+          "atm_iv": 0.9795
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.7861
+          "dte": 34,
+          "atm_iv": 0.7969
         },
         {
           "expiration": "2027-02-19",
-          "dte": 49,
-          "atm_iv": 0.9688
+          "dte": 48,
+          "atm_iv": 0.9785
         }
       ],
-      "iv30_interpolated": 0.9124,
-      "term_structure_ratio": 0.989,
+      "iv30_interpolated": 0.9012,
+      "term_structure_ratio": 1.071,
       "volume_put_call_ratio": 0.664,
       "oi_put_call_ratio": 0.203,
       "skew_25d_proxy_volpts": -3.12,
@@ -797,7 +797,7 @@
           "ask": 0.07,
           "volume": 2209,
           "openInterest": 4683,
-          "impliedVolatility": 0.8984
+          "impliedVolatility": 0.9609
         },
         {
           "strike": 6.0,
@@ -806,7 +806,7 @@
           "ask": 0.03,
           "volume": 997,
           "openInterest": 3975,
-          "impliedVolatility": 0.9531
+          "impliedVolatility": 1.0156
         },
         {
           "strike": 5.0,
@@ -815,7 +815,7 @@
           "ask": 0.19,
           "volume": 2226,
           "openInterest": 2352,
-          "impliedVolatility": 0.8828
+          "impliedVolatility": 0.9453
         },
         {
           "strike": 4.5,
@@ -824,7 +824,7 @@
           "ask": 0.5,
           "volume": 616,
           "openInterest": 1562,
-          "impliedVolatility": 0.6953
+          "impliedVolatility": 0.7422
         },
         {
           "strike": 4.0,
@@ -833,7 +833,7 @@
           "ask": 1.13,
           "volume": 67,
           "openInterest": 838,
-          "impliedVolatility": 1.4297
+          "impliedVolatility": 1.5313
         }
       ],
       "puts_top5_oi": [
@@ -844,7 +844,7 @@
           "ask": 0.04,
           "volume": 2,
           "openInterest": 2376,
-          "impliedVolatility": 1.375
+          "impliedVolatility": 1.4688
         },
         {
           "strike": 5.0,
@@ -853,7 +853,7 @@
           "ask": 0.37,
           "volume": 999,
           "openInterest": 1125,
-          "impliedVolatility": 0.9219
+          "impliedVolatility": 0.9844
         },
         {
           "strike": 4.5,
@@ -862,7 +862,7 @@
           "ask": 0.12,
           "volume": 722,
           "openInterest": 983,
-          "impliedVolatility": 0.8906
+          "impliedVolatility": 0.9531
         },
         {
           "strike": 4.0,
@@ -871,7 +871,7 @@
           "ask": 0.03,
           "volume": 1171,
           "openInterest": 970,
-          "impliedVolatility": 0.8906
+          "impliedVolatility": 0.9531
         },
         {
           "strike": 3.0,
@@ -880,7 +880,7 @@
           "ask": 0.13,
           "volume": 23,
           "openInterest": 479,
-          "impliedVolatility": 2.5
+          "impliedVolatility": 2.6719
         }
       ],
       "earnings_within_30d": {
@@ -889,66 +889,66 @@
         "days_away": null
       },
       "iv_rank_to_date": {
-        "rank_pct": 85.8,
-        "sample_size": 69,
+        "rank_pct": 84.6,
+        "sample_size": 70,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "IWM": {
-      "as_of": "2026-12-30",
-      "spot": 262.45,
+      "as_of": "2026-12-31",
+      "spot": 259.94,
       "iv_term_structure": [
         {
           "expiration": "2027-01-04",
-          "dte": 3,
-          "atm_iv": 0.1161
+          "dte": 2,
+          "atm_iv": 0.1218
         },
         {
           "expiration": "2027-01-05",
-          "dte": 4,
-          "atm_iv": 0.1296
+          "dte": 3,
+          "atm_iv": 0.1516
         },
         {
           "expiration": "2027-01-06",
-          "dte": 5,
-          "atm_iv": 0.1398
+          "dte": 4,
+          "atm_iv": 0.1522
         },
         {
           "expiration": "2027-01-07",
-          "dte": 6,
-          "atm_iv": 0.1487
+          "dte": 5,
+          "atm_iv": 0.1583
         },
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.1585
+          "dte": 6,
+          "atm_iv": 0.1685
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.1619
+          "dte": 13,
+          "atm_iv": 0.1736
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.1623
+          "dte": 20,
+          "atm_iv": 0.1706
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.1667
+          "dte": 27,
+          "atm_iv": 0.1765
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.1656
+          "dte": 34,
+          "atm_iv": 0.1872
         }
       ],
-      "iv30_interpolated": 0.1664,
-      "term_structure_ratio": 0.698,
+      "iv30_interpolated": 0.1811,
+      "term_structure_ratio": 0.673,
       "volume_put_call_ratio": 2.413,
       "oi_put_call_ratio": 2.024,
-      "skew_25d_proxy_volpts": 4.74,
+      "skew_25d_proxy_volpts": 5.4,
       "skew_expiry_used": "2027-01-29",
       "max_pain_nearest_expiry": 265.0,
       "nearest_expiration": "2027-01-04",
@@ -960,7 +960,7 @@
           "ask": 0.01,
           "volume": 1281.0,
           "openInterest": 2162,
-          "impliedVolatility": 0.1367
+          "impliedVolatility": 0.1563
         },
         {
           "strike": 268.0,
@@ -969,7 +969,7 @@
           "ask": 0.01,
           "volume": 742.0,
           "openInterest": 1424,
-          "impliedVolatility": 0.1231
+          "impliedVolatility": 0.1406
         },
         {
           "strike": 270.0,
@@ -978,7 +978,7 @@
           "ask": 0.01,
           "volume": 351.0,
           "openInterest": 1409,
-          "impliedVolatility": 0.1484
+          "impliedVolatility": 0.1719
         },
         {
           "strike": 266.0,
@@ -987,7 +987,7 @@
           "ask": 0.03,
           "volume": 1841.0,
           "openInterest": 934,
-          "impliedVolatility": 0.1133
+          "impliedVolatility": 0.1309
         },
         {
           "strike": 267.0,
@@ -996,7 +996,7 @@
           "ask": 0.02,
           "volume": 525.0,
           "openInterest": 821,
-          "impliedVolatility": 0.1211
+          "impliedVolatility": 0.1387
         }
       ],
       "puts_top5_oi": [
@@ -1007,7 +1007,7 @@
           "ask": 2.73,
           "volume": 1641.0,
           "openInterest": 1620,
-          "impliedVolatility": 0.1355
+          "impliedVolatility": 0.1565
         },
         {
           "strike": 263.0,
@@ -1016,7 +1016,7 @@
           "ask": 3.58,
           "volume": 333.0,
           "openInterest": 1281,
-          "impliedVolatility": 0.1472
+          "impliedVolatility": 0.1699
         },
         {
           "strike": 252.0,
@@ -1025,7 +1025,7 @@
           "ask": 0.03,
           "volume": 254.0,
           "openInterest": 1176,
-          "impliedVolatility": 0.1455
+          "impliedVolatility": 0.168
         },
         {
           "strike": 257.0,
@@ -1034,7 +1034,7 @@
           "ask": 0.35,
           "volume": 5988.0,
           "openInterest": 826,
-          "impliedVolatility": 0.1238
+          "impliedVolatility": 0.1428
         },
         {
           "strike": 265.0,
@@ -1043,7 +1043,7 @@
           "ask": 5.4,
           "volume": 570.0,
           "openInterest": 765,
-          "impliedVolatility": 0.1714
+          "impliedVolatility": 0.198
         }
       ],
       "earnings_within_30d": {
@@ -1053,72 +1053,72 @@
       },
       "wheel": {
         "expiration": "2027-02-05",
-        "dte": 35,
+        "dte": 34,
         "in_30_45_window": true,
-        "spot": 262.45,
+        "spot": 259.94,
         "strikes_by_target_delta": {
           "0.15": {
             "strike": 250.0,
-            "delta": 0.185,
+            "delta": 0.23,
             "bid": 2.43,
             "ask": 2.53,
             "mid": 2.48,
             "open_interest": 273,
-            "iv": 0.197,
+            "iv": 0.1998,
             "spread_pct_of_mid": 4.03,
             "collateral_usd": 25000.0,
-            "annualised_yield_pct": 10.35,
+            "annualised_yield_pct": 10.65,
             "gate4_liquidity_ok": false,
             "target_delta": 0.15,
-            "delta_gap": 0.035,
+            "delta_gap": 0.08,
             "delta_match_ok": false
           },
           "0.20": {
+            "strike": 250.0,
+            "delta": 0.23,
+            "bid": 2.43,
+            "ask": 2.53,
+            "mid": 2.48,
+            "open_interest": 273,
+            "iv": 0.1998,
+            "spread_pct_of_mid": 4.03,
+            "collateral_usd": 25000.0,
+            "annualised_yield_pct": 10.65,
+            "gate4_liquidity_ok": false,
+            "target_delta": 0.2,
+            "delta_gap": 0.03,
+            "delta_match_ok": true
+          },
+          "0.25": {
             "strike": 252.0,
-            "delta": 0.214,
+            "delta": 0.265,
             "bid": 2.82,
             "ask": 2.93,
             "mid": 2.88,
             "open_interest": 114,
-            "iv": 0.1901,
+            "iv": 0.1928,
             "spread_pct_of_mid": 3.83,
             "collateral_usd": 25200.0,
-            "annualised_yield_pct": 11.9,
+            "annualised_yield_pct": 12.25,
             "gate4_liquidity_ok": false,
-            "target_delta": 0.2,
-            "delta_gap": 0.014,
+            "target_delta": 0.25,
+            "delta_gap": 0.015,
             "delta_match_ok": true
           },
-          "0.25": {
+          "0.30": {
             "strike": 254.0,
-            "delta": 0.248,
+            "delta": 0.305,
             "bid": 3.3,
             "ask": 3.41,
             "mid": 3.35,
             "open_interest": 18,
-            "iv": 0.1837,
+            "iv": 0.1863,
             "spread_pct_of_mid": 3.28,
             "collateral_usd": 25400.0,
-            "annualised_yield_pct": 13.77,
-            "gate4_liquidity_ok": false,
-            "target_delta": 0.25,
-            "delta_gap": 0.002,
-            "delta_match_ok": true
-          },
-          "0.30": {
-            "strike": 257.0,
-            "delta": 0.309,
-            "bid": 4.16,
-            "ask": 4.27,
-            "mid": 4.21,
-            "open_interest": 7,
-            "iv": 0.1735,
-            "spread_pct_of_mid": 2.61,
-            "collateral_usd": 25700.0,
-            "annualised_yield_pct": 17.1,
+            "annualised_yield_pct": 14.18,
             "gate4_liquidity_ok": false,
             "target_delta": 0.3,
-            "delta_gap": 0.009,
+            "delta_gap": 0.005,
             "delta_match_ok": true
           }
         },
@@ -1126,56 +1126,56 @@
         "note": "annualised_yield_pct is gross of commission; subtract round-trip fees before comparing to the tier hurdle. Delta is Black-Scholes, no dividend adjustment."
       },
       "iv_rank_to_date": {
-        "rank_pct": 53.5,
-        "sample_size": 106,
+        "rank_pct": 58.7,
+        "sample_size": 107,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "XLF": {
-      "as_of": "2026-12-30",
-      "spot": 55.43,
+      "as_of": "2026-12-31",
+      "spot": 54.9,
       "iv_term_structure": [
         {
           "expiration": "2027-01-04",
-          "dte": 3,
-          "atm_iv": 0.1748
+          "dte": 2,
+          "atm_iv": 0.147
         },
         {
           "expiration": "2027-01-06",
-          "dte": 5,
-          "atm_iv": 0.1543
+          "dte": 4,
+          "atm_iv": 0.1709
         },
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.1816
+          "dte": 6,
+          "atm_iv": 0.1838
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.1744
+          "dte": 13,
+          "atm_iv": 0.1873
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.1863
+          "dte": 20,
+          "atm_iv": 0.1815
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.173
+          "dte": 27,
+          "atm_iv": 0.1836
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.1757
+          "dte": 34,
+          "atm_iv": 0.2007
         }
       ],
-      "iv30_interpolated": 0.1738,
-      "term_structure_ratio": 1.006,
+      "iv30_interpolated": 0.1909,
+      "term_structure_ratio": 0.77,
       "volume_put_call_ratio": 1.594,
       "oi_put_call_ratio": 2.062,
-      "skew_25d_proxy_volpts": 3.17,
+      "skew_25d_proxy_volpts": 4.64,
       "skew_expiry_used": "2027-01-29",
       "max_pain_nearest_expiry": 56.0,
       "nearest_expiration": "2027-01-04",
@@ -1187,7 +1187,7 @@
           "ask": 0.05,
           "volume": 18.0,
           "openInterest": 4937,
-          "impliedVolatility": 0.2051
+          "impliedVolatility": 0.2363
         },
         {
           "strike": 56.0,
@@ -1196,7 +1196,7 @@
           "ask": 0.03,
           "volume": 228.0,
           "openInterest": 79,
-          "impliedVolatility": 0.1367
+          "impliedVolatility": 0.1582
         },
         {
           "strike": 57.0,
@@ -1205,7 +1205,7 @@
           "ask": 0.1,
           "volume": 66.0,
           "openInterest": 58,
-          "impliedVolatility": 0.3008
+          "impliedVolatility": 0.3477
         },
         {
           "strike": 55.5,
@@ -1214,7 +1214,7 @@
           "ask": 0.06,
           "volume": 386.0,
           "openInterest": 18,
-          "impliedVolatility": 0.1113
+          "impliedVolatility": 0.1279
         },
         {
           "strike": 55.0,
@@ -1223,7 +1223,7 @@
           "ask": 0.24,
           "volume": 23.0,
           "openInterest": 11,
-          "impliedVolatility": 0.125
+          "impliedVolatility": 0.1445
         }
       ],
       "puts_top5_oi": [
@@ -1234,7 +1234,7 @@
           "ask": 0.04,
           "volume": null,
           "openInterest": 55,
-          "impliedVolatility": 0.2285
+          "impliedVolatility": 0.2637
         },
         {
           "strike": 56.0,
@@ -1243,7 +1243,7 @@
           "ask": 1.24,
           "volume": 3.0,
           "openInterest": 44,
-          "impliedVolatility": 0.2217
+          "impliedVolatility": 0.2559
         },
         {
           "strike": 52.0,
@@ -1252,7 +1252,7 @@
           "ask": 0.75,
           "volume": null,
           "openInterest": 35,
-          "impliedVolatility": 0.6094
+          "impliedVolatility": 0.7041
         },
         {
           "strike": 55.0,
@@ -1261,7 +1261,7 @@
           "ask": 0.35,
           "volume": 20.0,
           "openInterest": 26,
-          "impliedVolatility": 0.1299
+          "impliedVolatility": 0.1494
         },
         {
           "strike": 51.0,
@@ -1270,7 +1270,7 @@
           "ask": 0.75,
           "volume": null,
           "openInterest": 18,
-          "impliedVolatility": 0.7402
+          "impliedVolatility": 0.8555
         }
       ],
       "earnings_within_30d": {
@@ -1280,72 +1280,72 @@
       },
       "wheel": {
         "expiration": "2027-02-05",
-        "dte": 35,
+        "dte": 34,
         "in_30_45_window": true,
-        "spot": 55.43,
+        "spot": 54.9,
         "strikes_by_target_delta": {
           "0.15": {
-            "strike": 52.5,
-            "delta": 0.166,
-            "bid": 0.38,
-            "ask": 0.48,
-            "mid": 0.43,
-            "open_interest": 0,
-            "iv": 0.2017,
-            "spread_pct_of_mid": 23.26,
-            "collateral_usd": 5250.0,
-            "annualised_yield_pct": 8.54,
+            "strike": 52.0,
+            "delta": 0.167,
+            "bid": 0.29,
+            "ask": 0.37,
+            "mid": 0.33,
+            "open_interest": 5,
+            "iv": 0.2051,
+            "spread_pct_of_mid": 24.24,
+            "collateral_usd": 5200.0,
+            "annualised_yield_pct": 6.81,
             "gate4_liquidity_ok": false,
             "target_delta": 0.15,
-            "delta_gap": 0.016,
+            "delta_gap": 0.017,
             "delta_match_ok": true
           },
           "0.20": {
             "strike": 52.5,
-            "delta": 0.166,
+            "delta": 0.208,
             "bid": 0.38,
             "ask": 0.48,
             "mid": 0.43,
             "open_interest": 0,
-            "iv": 0.2017,
+            "iv": 0.2044,
             "spread_pct_of_mid": 23.26,
             "collateral_usd": 5250.0,
-            "annualised_yield_pct": 8.54,
+            "annualised_yield_pct": 8.79,
             "gate4_liquidity_ok": false,
             "target_delta": 0.2,
-            "delta_gap": 0.034,
-            "delta_match_ok": false
+            "delta_gap": 0.008,
+            "delta_match_ok": true
           },
           "0.25": {
             "strike": 52.5,
-            "delta": 0.166,
+            "delta": 0.208,
             "bid": 0.38,
             "ask": 0.48,
             "mid": 0.43,
             "open_interest": 0,
-            "iv": 0.2017,
+            "iv": 0.2044,
             "spread_pct_of_mid": 23.26,
             "collateral_usd": 5250.0,
-            "annualised_yield_pct": 8.54,
+            "annualised_yield_pct": 8.79,
             "gate4_liquidity_ok": false,
             "target_delta": 0.25,
-            "delta_gap": 0.084,
+            "delta_gap": 0.042,
             "delta_match_ok": false
           },
           "0.30": {
             "strike": 52.5,
-            "delta": 0.166,
+            "delta": 0.208,
             "bid": 0.38,
             "ask": 0.48,
             "mid": 0.43,
             "open_interest": 0,
-            "iv": 0.2017,
+            "iv": 0.2044,
             "spread_pct_of_mid": 23.26,
             "collateral_usd": 5250.0,
-            "annualised_yield_pct": 8.54,
+            "annualised_yield_pct": 8.79,
             "gate4_liquidity_ok": false,
             "target_delta": 0.3,
-            "delta_gap": 0.134,
+            "delta_gap": 0.092,
             "delta_match_ok": false
           }
         },
@@ -1353,53 +1353,53 @@
         "note": "annualised_yield_pct is gross of commission; subtract round-trip fees before comparing to the tier hurdle. Delta is Black-Scholes, no dividend adjustment."
       },
       "iv_rank_to_date": {
-        "rank_pct": 40.1,
-        "sample_size": 106,
+        "rank_pct": 44.4,
+        "sample_size": 107,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "XLE": {
-      "as_of": "2026-12-30",
-      "spot": 62.67,
+      "as_of": "2026-12-31",
+      "spot": 62.74,
       "iv_term_structure": [
         {
           "expiration": "2027-01-04",
-          "dte": 3,
-          "atm_iv": 0.2393
+          "dte": 2,
+          "atm_iv": 0.2761
         },
         {
           "expiration": "2027-01-06",
-          "dte": 5,
-          "atm_iv": 0.2844
+          "dte": 4,
+          "atm_iv": 0.3115
         },
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.2935
+          "dte": 6,
+          "atm_iv": 0.3137
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.2756
+          "dte": 13,
+          "atm_iv": 0.2857
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.2767
+          "dte": 20,
+          "atm_iv": 0.2833
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.2716
+          "dte": 27,
+          "atm_iv": 0.2765
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.2731
+          "dte": 34,
+          "atm_iv": 0.2769
         }
       ],
-      "iv30_interpolated": 0.272,
-      "term_structure_ratio": 0.88,
+      "iv30_interpolated": 0.2767,
+      "term_structure_ratio": 0.998,
       "volume_put_call_ratio": 0.339,
       "oi_put_call_ratio": 1.651,
       "skew_25d_proxy_volpts": -2.34,
@@ -1414,7 +1414,7 @@
           "ask": 0.25,
           "volume": 4048,
           "openInterest": 588,
-          "impliedVolatility": 0.2676
+          "impliedVolatility": 0.3096
         },
         {
           "strike": 62.0,
@@ -1423,7 +1423,7 @@
           "ask": 1.3,
           "volume": 87,
           "openInterest": 23,
-          "impliedVolatility": 0.3379
+          "impliedVolatility": 0.3906
         },
         {
           "strike": 61.0,
@@ -1432,7 +1432,7 @@
           "ask": 2.25,
           "volume": 2,
           "openInterest": 10,
-          "impliedVolatility": 0.457
+          "impliedVolatility": 0.5283
         },
         {
           "strike": 63.0,
@@ -1441,7 +1441,7 @@
           "ask": 0.53,
           "volume": 1866,
           "openInterest": 2,
-          "impliedVolatility": 0.2481
+          "impliedVolatility": 0.2866
         }
       ],
       "puts_top5_oi": [
@@ -1452,7 +1452,7 @@
           "ask": 0.5,
           "volume": 4,
           "openInterest": 54,
-          "impliedVolatility": 0.5791
+          "impliedVolatility": 0.5078
         },
         {
           "strike": 61.0,
@@ -1461,7 +1461,7 @@
           "ask": 0.09,
           "volume": 261,
           "openInterest": 25,
-          "impliedVolatility": 0.2305
+          "impliedVolatility": 0.2656
         },
         {
           "strike": 59.0,
@@ -1470,7 +1470,7 @@
           "ask": 0.94,
           "volume": 12,
           "openInterest": 3,
-          "impliedVolatility": 0.6826
+          "impliedVolatility": 0.7891
         }
       ],
       "earnings_within_30d": {
@@ -1480,72 +1480,72 @@
       },
       "wheel": {
         "expiration": "2027-02-05",
-        "dte": 35,
+        "dte": 34,
         "in_30_45_window": true,
-        "spot": 62.67,
+        "spot": 62.74,
         "strikes_by_target_delta": {
           "0.15": {
             "strike": 56.0,
-            "delta": 0.092,
+            "delta": 0.091,
             "bid": 0.15,
             "ask": 0.29,
             "mid": 0.22,
             "open_interest": 14,
-            "iv": 0.2944,
+            "iv": 0.2988,
             "spread_pct_of_mid": 63.64,
             "collateral_usd": 5600.0,
-            "annualised_yield_pct": 4.1,
+            "annualised_yield_pct": 4.22,
             "gate4_liquidity_ok": false,
             "target_delta": 0.15,
-            "delta_gap": 0.058,
+            "delta_gap": 0.059,
             "delta_match_ok": false
           },
           "0.20": {
             "strike": 59.0,
-            "delta": 0.225,
+            "delta": 0.222,
             "bid": 0.36,
             "ask": 0.85,
             "mid": 0.6,
             "open_interest": 0,
-            "iv": 0.294,
+            "iv": 0.2983,
             "spread_pct_of_mid": 80.99,
             "collateral_usd": 5900.0,
-            "annualised_yield_pct": 10.69,
+            "annualised_yield_pct": 11.01,
             "gate4_liquidity_ok": false,
             "target_delta": 0.2,
-            "delta_gap": 0.025,
+            "delta_gap": 0.022,
             "delta_match_ok": true
           },
           "0.25": {
             "strike": 60.0,
-            "delta": 0.26,
+            "delta": 0.255,
             "bid": 0.56,
             "ask": 0.89,
             "mid": 0.73,
             "open_interest": 4,
-            "iv": 0.2554,
+            "iv": 0.259,
             "spread_pct_of_mid": 45.52,
             "collateral_usd": 6000.0,
-            "annualised_yield_pct": 12.6,
+            "annualised_yield_pct": 12.97,
             "gate4_liquidity_ok": false,
             "target_delta": 0.25,
-            "delta_gap": 0.01,
+            "delta_gap": 0.005,
             "delta_match_ok": true
           },
           "0.30": {
             "strike": 60.0,
-            "delta": 0.26,
+            "delta": 0.255,
             "bid": 0.56,
             "ask": 0.89,
             "mid": 0.73,
             "open_interest": 4,
-            "iv": 0.2554,
+            "iv": 0.259,
             "spread_pct_of_mid": 45.52,
             "collateral_usd": 6000.0,
-            "annualised_yield_pct": 12.6,
+            "annualised_yield_pct": 12.97,
             "gate4_liquidity_ok": false,
             "target_delta": 0.3,
-            "delta_gap": 0.04,
+            "delta_gap": 0.045,
             "delta_match_ok": false
           }
         },
@@ -1553,56 +1553,56 @@
         "note": "annualised_yield_pct is gross of commission; subtract round-trip fees before comparing to the tier hurdle. Delta is Black-Scholes, no dividend adjustment."
       },
       "iv_rank_to_date": {
-        "rank_pct": 46.8,
-        "sample_size": 106,
+        "rank_pct": 47.7,
+        "sample_size": 107,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "SMH": {
-      "as_of": "2026-12-30",
-      "spot": 437.14,
+      "as_of": "2026-12-31",
+      "spot": 431.04,
       "iv_term_structure": [
         {
           "expiration": "2027-01-04",
-          "dte": 3,
-          "atm_iv": 0.3302
+          "dte": 2,
+          "atm_iv": 0.3591
         },
         {
           "expiration": "2027-01-06",
-          "dte": 5,
-          "atm_iv": 0.4126
+          "dte": 4,
+          "atm_iv": 0.4772
         },
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.445
+          "dte": 6,
+          "atm_iv": 0.4907
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.4455
+          "dte": 13,
+          "atm_iv": 0.4734
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.4422
+          "dte": 20,
+          "atm_iv": 0.4625
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.4555
+          "dte": 27,
+          "atm_iv": 0.4759
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.4667
+          "dte": 34,
+          "atm_iv": 0.4733
         }
       ],
-      "iv30_interpolated": 0.4587,
-      "term_structure_ratio": 0.72,
+      "iv30_interpolated": 0.4748,
+      "term_structure_ratio": 0.756,
       "volume_put_call_ratio": 3.595,
       "oi_put_call_ratio": 1.303,
-      "skew_25d_proxy_volpts": 2.26,
+      "skew_25d_proxy_volpts": 2.35,
       "skew_expiry_used": "2027-01-29",
       "max_pain_nearest_expiry": 450.0,
       "nearest_expiration": "2027-01-04",
@@ -1614,7 +1614,7 @@
           "ask": 0.26,
           "volume": 65.0,
           "openInterest": 131,
-          "impliedVolatility": 0.3765
+          "impliedVolatility": 0.4351
         },
         {
           "strike": 490.0,
@@ -1623,7 +1623,7 @@
           "ask": 1.0,
           "volume": 99.0,
           "openInterest": 108,
-          "impliedVolatility": 0.689
+          "impliedVolatility": 0.7954
         },
         {
           "strike": 495.0,
@@ -1632,7 +1632,7 @@
           "ask": 0.86,
           "volume": 2.0,
           "openInterest": 68,
-          "impliedVolatility": 0.7134
+          "impliedVolatility": 0.8232
         },
         {
           "strike": 435.0,
@@ -1641,7 +1641,7 @@
           "ask": 3.9,
           "volume": 591.0,
           "openInterest": 32,
-          "impliedVolatility": 0.313
+          "impliedVolatility": 0.3615
         },
         {
           "strike": 475.0,
@@ -1650,7 +1650,7 @@
           "ask": 0.62,
           "volume": 2.0,
           "openInterest": 32,
-          "impliedVolatility": 0.5049
+          "impliedVolatility": 0.583
         }
       ],
       "puts_top5_oi": [
@@ -1661,7 +1661,7 @@
           "ask": 20.65,
           "volume": 31.0,
           "openInterest": 4198,
-          "impliedVolatility": 0.421
+          "impliedVolatility": 0.4861
         },
         {
           "strike": 390.0,
@@ -1670,7 +1670,7 @@
           "ask": 0.09,
           "volume": 90.0,
           "openInterest": 622,
-          "impliedVolatility": 0.4336
+          "impliedVolatility": 0.501
         },
         {
           "strike": 440.0,
@@ -1679,7 +1679,7 @@
           "ask": 11.65,
           "volume": 65.0,
           "openInterest": 91,
-          "impliedVolatility": 0.3388
+          "impliedVolatility": 0.3912
         },
         {
           "strike": 430.0,
@@ -1688,7 +1688,7 @@
           "ask": 5.05,
           "volume": 592.0,
           "openInterest": 71,
-          "impliedVolatility": 0.309
+          "impliedVolatility": 0.3567
         },
         {
           "strike": 355.0,
@@ -1697,7 +1697,7 @@
           "ask": 2.13,
           "volume": null,
           "openInterest": 68,
-          "impliedVolatility": 1.1506
+          "impliedVolatility": 1.3286
         }
       ],
       "earnings_within_30d": {
@@ -1707,124 +1707,124 @@
       },
       "wheel": {
         "expiration": "2027-02-05",
-        "dte": 35,
+        "dte": 34,
         "in_30_45_window": true,
-        "spot": 437.14,
+        "spot": 431.04,
         "strikes_by_target_delta": {
           "0.15": {
             "strike": 415.0,
-            "delta": 0.323,
+            "delta": 0.359,
             "bid": 15.6,
             "ask": 17.75,
             "mid": 16.68,
             "open_interest": 0,
-            "iv": 0.4713,
+            "iv": 0.478,
             "spread_pct_of_mid": 12.89,
             "collateral_usd": 41500.0,
-            "annualised_yield_pct": 41.9,
+            "annualised_yield_pct": 43.14,
             "gate4_liquidity_ok": false,
             "target_delta": 0.15,
-            "delta_gap": 0.173,
+            "delta_gap": 0.209,
             "delta_match_ok": false
           },
           "0.20": {
             "strike": 415.0,
-            "delta": 0.323,
+            "delta": 0.359,
             "bid": 15.6,
             "ask": 17.75,
             "mid": 16.68,
             "open_interest": 0,
-            "iv": 0.4713,
+            "iv": 0.478,
             "spread_pct_of_mid": 12.89,
             "collateral_usd": 41500.0,
-            "annualised_yield_pct": 41.9,
+            "annualised_yield_pct": 43.14,
             "gate4_liquidity_ok": false,
             "target_delta": 0.2,
-            "delta_gap": 0.123,
+            "delta_gap": 0.159,
             "delta_match_ok": false
           },
           "0.25": {
             "strike": 415.0,
-            "delta": 0.323,
+            "delta": 0.359,
             "bid": 15.6,
             "ask": 17.75,
             "mid": 16.68,
             "open_interest": 0,
-            "iv": 0.4713,
+            "iv": 0.478,
             "spread_pct_of_mid": 12.89,
             "collateral_usd": 41500.0,
-            "annualised_yield_pct": 41.9,
+            "annualised_yield_pct": 43.14,
             "gate4_liquidity_ok": false,
             "target_delta": 0.25,
-            "delta_gap": 0.073,
+            "delta_gap": 0.109,
             "delta_match_ok": false
           },
           "0.30": {
             "strike": 415.0,
-            "delta": 0.323,
+            "delta": 0.359,
             "bid": 15.6,
             "ask": 17.75,
             "mid": 16.68,
             "open_interest": 0,
-            "iv": 0.4713,
+            "iv": 0.478,
             "spread_pct_of_mid": 12.89,
             "collateral_usd": 41500.0,
-            "annualised_yield_pct": 41.9,
+            "annualised_yield_pct": 43.14,
             "gate4_liquidity_ok": false,
             "target_delta": 0.3,
-            "delta_gap": 0.023,
-            "delta_match_ok": true
+            "delta_gap": 0.059,
+            "delta_match_ok": false
           }
         },
         "unquoted_strikes_excluded": 0,
         "note": "annualised_yield_pct is gross of commission; subtract round-trip fees before comparing to the tier hurdle. Delta is Black-Scholes, no dividend adjustment."
       },
       "iv_rank_to_date": {
-        "rank_pct": 69.7,
-        "sample_size": 106,
+        "rank_pct": 72.2,
+        "sample_size": 107,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "INTC": {
-      "as_of": "2026-12-30",
-      "spot": 56.57,
+      "as_of": "2026-12-31",
+      "spot": 55.52,
       "iv_term_structure": [
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.6282
+          "dte": 6,
+          "atm_iv": 0.6743
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.6475
+          "dte": 13,
+          "atm_iv": 0.6732
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.6589
+          "dte": 20,
+          "atm_iv": 0.6689
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.8224
+          "dte": 27,
+          "atm_iv": 0.8311
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.7561
+          "dte": 34,
+          "atm_iv": 0.7815
         },
         {
           "expiration": "2027-02-19",
-          "dte": 49,
-          "atm_iv": 0.7119
+          "dte": 48,
+          "atm_iv": 0.729
         }
       ],
-      "iv30_interpolated": 0.8035,
-      "term_structure_ratio": 0.782,
+      "iv30_interpolated": 0.8098,
+      "term_structure_ratio": 0.833,
       "volume_put_call_ratio": 1.516,
       "oi_put_call_ratio": 0.665,
-      "skew_25d_proxy_volpts": -0.9,
+      "skew_25d_proxy_volpts": -0.98,
       "skew_expiry_used": "2027-01-29",
       "max_pain_nearest_expiry": 56.0,
       "nearest_expiration": "2027-01-08",
@@ -1836,7 +1836,7 @@
           "ask": 0.13,
           "volume": 3458,
           "openInterest": 16964,
-          "impliedVolatility": 0.6465
+          "impliedVolatility": 0.6914
         },
         {
           "strike": 60.0,
@@ -1845,7 +1845,7 @@
           "ask": 0.64,
           "volume": 16351,
           "openInterest": 14347,
-          "impliedVolatility": 0.6357
+          "impliedVolatility": 0.6797
         },
         {
           "strike": 57.0,
@@ -1854,7 +1854,7 @@
           "ask": 1.49,
           "volume": 4560,
           "openInterest": 13378,
-          "impliedVolatility": 0.6314
+          "impliedVolatility": 0.6748
         },
         {
           "strike": 70.0,
@@ -1863,7 +1863,7 @@
           "ask": 0.05,
           "volume": 233,
           "openInterest": 7210,
-          "impliedVolatility": 0.7188
+          "impliedVolatility": 0.7695
         },
         {
           "strike": 59.0,
@@ -1872,7 +1872,7 @@
           "ask": 0.87,
           "volume": 1718,
           "openInterest": 6787,
-          "impliedVolatility": 0.6367
+          "impliedVolatility": 0.6807
         }
       ],
       "puts_top5_oi": [
@@ -1883,7 +1883,7 @@
           "ask": 0.06,
           "volume": 517.0,
           "openInterest": 4671,
-          "impliedVolatility": 0.7227
+          "impliedVolatility": 0.7734
         },
         {
           "strike": 50.0,
@@ -1892,7 +1892,7 @@
           "ask": 0.38,
           "volume": 1162.0,
           "openInterest": 2842,
-          "impliedVolatility": 0.6582
+          "impliedVolatility": 0.7031
         },
         {
           "strike": 55.0,
@@ -1901,7 +1901,7 @@
           "ask": 1.82,
           "volume": 2224.0,
           "openInterest": 2709,
-          "impliedVolatility": 0.625
+          "impliedVolatility": 0.668
         },
         {
           "strike": 56.0,
@@ -1910,7 +1910,7 @@
           "ask": 2.37,
           "volume": 1594.0,
           "openInterest": 1804,
-          "impliedVolatility": 0.6274
+          "impliedVolatility": 0.6709
         },
         {
           "strike": 58.0,
@@ -1919,82 +1919,82 @@
           "ask": 3.65,
           "volume": 248.0,
           "openInterest": 1777,
-          "impliedVolatility": 0.6206
+          "impliedVolatility": 0.6631
         }
       ],
       "earnings_within_30d": {
         "flag": true,
         "date": "2027-01-28",
-        "days_away": 27
+        "days_away": 26
       },
       "wheel": {
         "expiration": "2027-02-05",
-        "dte": 35,
+        "dte": 34,
         "in_30_45_window": true,
-        "spot": 56.57,
+        "spot": 55.52,
         "strikes_by_target_delta": {
           "0.15": {
             "strike": 45.0,
-            "delta": 0.14,
+            "delta": 0.158,
             "bid": 1.14,
             "ask": 1.54,
             "mid": 1.34,
             "open_interest": 0,
-            "iv": 0.7842,
+            "iv": 0.7954,
             "spread_pct_of_mid": 29.85,
             "collateral_usd": 4500.0,
-            "annualised_yield_pct": 31.05,
+            "annualised_yield_pct": 31.97,
             "gate4_liquidity_ok": false,
             "target_delta": 0.15,
-            "delta_gap": 0.01,
+            "delta_gap": 0.008,
             "delta_match_ok": true
           },
           "0.20": {
-            "strike": 48.0,
-            "delta": 0.203,
-            "bid": 1.86,
-            "ask": 2.25,
-            "mid": 2.06,
-            "open_interest": 0,
-            "iv": 0.7632,
-            "spread_pct_of_mid": 18.98,
-            "collateral_usd": 4800.0,
-            "annualised_yield_pct": 44.65,
+            "strike": 47.0,
+            "delta": 0.205,
+            "bid": 1.66,
+            "ask": 2.09,
+            "mid": 1.88,
+            "open_interest": 153,
+            "iv": 0.7979,
+            "spread_pct_of_mid": 22.93,
+            "collateral_usd": 4700.0,
+            "annualised_yield_pct": 42.83,
             "gate4_liquidity_ok": false,
             "target_delta": 0.2,
-            "delta_gap": 0.003,
-            "delta_match_ok": true
-          },
-          "0.25": {
-            "strike": 50.0,
-            "delta": 0.255,
-            "bid": 2.65,
-            "ask": 2.86,
-            "mid": 2.75,
-            "open_interest": 0,
-            "iv": 0.7651,
-            "spread_pct_of_mid": 7.62,
-            "collateral_usd": 5000.0,
-            "annualised_yield_pct": 57.46,
-            "gate4_liquidity_ok": false,
-            "target_delta": 0.25,
             "delta_gap": 0.005,
             "delta_match_ok": true
           },
+          "0.25": {
+            "strike": 49.0,
+            "delta": 0.257,
+            "bid": 2.26,
+            "ask": 2.79,
+            "mid": 2.52,
+            "open_interest": 21,
+            "iv": 0.7993,
+            "spread_pct_of_mid": 20.99,
+            "collateral_usd": 4900.0,
+            "annualised_yield_pct": 55.32,
+            "gate4_liquidity_ok": false,
+            "target_delta": 0.25,
+            "delta_gap": 0.007,
+            "delta_match_ok": true
+          },
           "0.30": {
-            "strike": 52.0,
-            "delta": 0.31,
-            "bid": 3.4,
-            "ask": 3.65,
-            "mid": 3.52,
+            "strike": 51.0,
+            "delta": 0.313,
+            "bid": 3.0,
+            "ask": 3.55,
+            "mid": 3.27,
             "open_interest": 0,
-            "iv": 0.7583,
-            "spread_pct_of_mid": 7.09,
-            "collateral_usd": 5200.0,
-            "annualised_yield_pct": 70.69,
+            "iv": 0.7969,
+            "spread_pct_of_mid": 16.79,
+            "collateral_usd": 5100.0,
+            "annualised_yield_pct": 68.94,
             "gate4_liquidity_ok": false,
             "target_delta": 0.3,
-            "delta_gap": 0.01,
+            "delta_gap": 0.013,
             "delta_match_ok": true
           }
         },
@@ -2002,56 +2002,56 @@
         "note": "annualised_yield_pct is gross of commission; subtract round-trip fees before comparing to the tier hurdle. Delta is Black-Scholes, no dividend adjustment."
       },
       "iv_rank_to_date": {
-        "rank_pct": 93.1,
-        "sample_size": 105,
+        "rank_pct": 93.8,
+        "sample_size": 106,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "MU": {
-      "as_of": "2026-12-30",
-      "spot": 698.22,
+      "as_of": "2026-12-31",
+      "spot": 680.03,
       "iv_term_structure": [
         {
           "expiration": "2027-01-04",
-          "dte": 3,
-          "atm_iv": 0.3856
+          "dte": 2,
+          "atm_iv": 0.4537
         },
         {
           "expiration": "2027-01-06",
-          "dte": 5,
-          "atm_iv": 0.5254
+          "dte": 4,
+          "atm_iv": 0.58
         },
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.5804
+          "dte": 6,
+          "atm_iv": 0.628
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.5928
+          "dte": 13,
+          "atm_iv": 0.6255
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.5755
+          "dte": 20,
+          "atm_iv": 0.596
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.5873
+          "dte": 27,
+          "atm_iv": 0.6064
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.5895
+          "dte": 34,
+          "atm_iv": 0.5979
         }
       ],
-      "iv30_interpolated": 0.5879,
-      "term_structure_ratio": 0.656,
+      "iv30_interpolated": 0.6028,
+      "term_structure_ratio": 0.753,
       "volume_put_call_ratio": 0.812,
       "oi_put_call_ratio": 0.761,
-      "skew_25d_proxy_volpts": -0.78,
+      "skew_25d_proxy_volpts": -1.21,
       "skew_expiry_used": "2027-01-29",
       "max_pain_nearest_expiry": 710.0,
       "nearest_expiration": "2027-01-04",
@@ -2063,7 +2063,7 @@
           "ask": 0.2,
           "volume": 3848.0,
           "openInterest": 1818,
-          "impliedVolatility": 0.4404
+          "impliedVolatility": 0.5068
         },
         {
           "strike": 800.0,
@@ -2072,7 +2072,7 @@
           "ask": 0.1,
           "volume": 955.0,
           "openInterest": 1743,
-          "impliedVolatility": 0.6074
+          "impliedVolatility": 0.7031
         },
         {
           "strike": 700.0,
@@ -2081,7 +2081,7 @@
           "ask": 3.75,
           "volume": 11540.0,
           "openInterest": 1662,
-          "impliedVolatility": 0.3804
+          "impliedVolatility": 0.4392
         },
         {
           "strike": 710.0,
@@ -2090,7 +2090,7 @@
           "ask": 2.0,
           "volume": 6784.0,
           "openInterest": 1569,
-          "impliedVolatility": 0.3827
+          "impliedVolatility": 0.4419
         },
         {
           "strike": 900.0,
@@ -2099,7 +2099,7 @@
           "ask": 0.08,
           "volume": 12.0,
           "openInterest": 1481,
-          "impliedVolatility": 0.9297
+          "impliedVolatility": 1.0742
         }
       ],
       "puts_top5_oi": [
@@ -2110,7 +2110,7 @@
           "ask": 0.15,
           "volume": 3484.0,
           "openInterest": 1902,
-          "impliedVolatility": 0.5186
+          "impliedVolatility": 0.5996
         },
         {
           "strike": 650.0,
@@ -2119,7 +2119,7 @@
           "ask": 1.96,
           "volume": 5008.0,
           "openInterest": 1326,
-          "impliedVolatility": 0.398
+          "impliedVolatility": 0.4595
         },
         {
           "strike": 700.0,
@@ -2128,7 +2128,7 @@
           "ask": 23.95,
           "volume": 1530.0,
           "openInterest": 980,
-          "impliedVolatility": 0.3908
+          "impliedVolatility": 0.4512
         },
         {
           "strike": 665.0,
@@ -2137,7 +2137,7 @@
           "ask": 5.05,
           "volume": 1914.0,
           "openInterest": 655,
-          "impliedVolatility": 0.3904
+          "impliedVolatility": 0.4509
         },
         {
           "strike": 670.0,
@@ -2146,7 +2146,7 @@
           "ask": 6.6,
           "volume": 3941.0,
           "openInterest": 637,
-          "impliedVolatility": 0.3862
+          "impliedVolatility": 0.4461
         }
       ],
       "earnings_within_30d": {
@@ -2158,51 +2158,51 @@
         "error": "no usable OTM puts on the chosen expiry"
       },
       "iv_rank_to_date": {
-        "rank_pct": 61.2,
-        "sample_size": 106,
+        "rank_pct": 62.8,
+        "sample_size": 107,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "CSCO": {
-      "as_of": "2026-12-30",
-      "spot": 137.38,
+      "as_of": "2026-12-31",
+      "spot": 134.31,
       "iv_term_structure": [
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.5475
+          "dte": 6,
+          "atm_iv": 0.4585
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.5099
+          "dte": 13,
+          "atm_iv": 0.5236
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.5078
+          "dte": 20,
+          "atm_iv": 0.5065
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.4713
+          "dte": 27,
+          "atm_iv": 0.4725
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.4362
+          "dte": 34,
+          "atm_iv": 0.4296
         },
         {
           "expiration": "2027-02-19",
-          "dte": 49,
-          "atm_iv": 0.4807
+          "dte": 48,
+          "atm_iv": 0.4856
         }
       ],
-      "iv30_interpolated": 0.4613,
-      "term_structure_ratio": 1.187,
+      "iv30_interpolated": 0.4541,
+      "term_structure_ratio": 1.01,
       "volume_put_call_ratio": 0.058,
       "oi_put_call_ratio": 0.671,
-      "skew_25d_proxy_volpts": 8.15,
+      "skew_25d_proxy_volpts": 1.35,
       "skew_expiry_used": "2027-01-29",
       "max_pain_nearest_expiry": 120.0,
       "nearest_expiration": "2027-01-08",
@@ -2214,7 +2214,7 @@
           "ask": 15.9,
           "volume": 2533.0,
           "openInterest": 1548,
-          "impliedVolatility": 0.5488
+          "impliedVolatility": 0.5869
         },
         {
           "strike": 140.0,
@@ -2223,7 +2223,7 @@
           "ask": 1.02,
           "volume": 2057.0,
           "openInterest": 963,
-          "impliedVolatility": 0.3779
+          "impliedVolatility": 0.4038
         },
         {
           "strike": 96.0,
@@ -2232,7 +2232,7 @@
           "ask": 39.95,
           "volume": 2520.0,
           "openInterest": 605,
-          "impliedVolatility": 1.8491
+          "impliedVolatility": 1.9766
         },
         {
           "strike": 89.0,
@@ -2241,7 +2241,7 @@
           "ask": 46.9,
           "volume": 2100.0,
           "openInterest": 571,
-          "impliedVolatility": 2.1484
+          "impliedVolatility": 2.2969
         },
         {
           "strike": 142.0,
@@ -2250,7 +2250,7 @@
           "ask": 0.94,
           "volume": 2017.0,
           "openInterest": 478,
-          "impliedVolatility": 0.4326
+          "impliedVolatility": 0.4627
         }
       ],
       "puts_top5_oi": [
@@ -2261,7 +2261,7 @@
           "ask": 1.82,
           "volume": 98.0,
           "openInterest": 952,
-          "impliedVolatility": 0.5037
+          "impliedVolatility": 0.5386
         },
         {
           "strike": 118.0,
@@ -2270,7 +2270,7 @@
           "ask": 0.4,
           "volume": 15.0,
           "openInterest": 715,
-          "impliedVolatility": 0.5283
+          "impliedVolatility": 0.5645
         },
         {
           "strike": 121.0,
@@ -2279,7 +2279,7 @@
           "ask": 0.47,
           "volume": 6.0,
           "openInterest": 710,
-          "impliedVolatility": 0.5435
+          "impliedVolatility": 0.5811
         },
         {
           "strike": 135.0,
@@ -2288,7 +2288,7 @@
           "ask": 4.7,
           "volume": 136.0,
           "openInterest": 232,
-          "impliedVolatility": 0.5466
+          "impliedVolatility": 0.5845
         },
         {
           "strike": 114.0,
@@ -2297,7 +2297,7 @@
           "ask": 1.08,
           "volume": 2.0,
           "openInterest": 215,
-          "impliedVolatility": 0.7944
+          "impliedVolatility": 0.8496
         }
       ],
       "earnings_within_30d": {
@@ -2307,72 +2307,72 @@
       },
       "wheel": {
         "expiration": "2027-02-05",
-        "dte": 35,
+        "dte": 34,
         "in_30_45_window": true,
-        "spot": 137.38,
+        "spot": 134.31,
         "strikes_by_target_delta": {
           "0.15": {
+            "strike": 118.0,
+            "delta": 0.155,
+            "bid": 1.08,
+            "ask": 1.81,
+            "mid": 1.45,
+            "open_interest": 0,
+            "iv": 0.464,
+            "spread_pct_of_mid": 50.52,
+            "collateral_usd": 11800.0,
+            "annualised_yield_pct": 13.15,
+            "gate4_liquidity_ok": false,
+            "target_delta": 0.15,
+            "delta_gap": 0.005,
+            "delta_match_ok": true
+          },
+          "0.20": {
             "strike": 120.0,
-            "delta": 0.151,
+            "delta": 0.19,
             "bid": 0.9,
             "ask": 2.39,
             "mid": 1.65,
             "open_interest": 0,
-            "iv": 0.4692,
+            "iv": 0.476,
             "spread_pct_of_mid": 90.58,
             "collateral_usd": 12000.0,
-            "annualised_yield_pct": 14.3,
+            "annualised_yield_pct": 14.72,
             "gate4_liquidity_ok": false,
-            "target_delta": 0.15,
-            "delta_gap": 0.001,
+            "target_delta": 0.2,
+            "delta_gap": 0.01,
             "delta_match_ok": true
           },
-          "0.20": {
+          "0.25": {
             "strike": 123.0,
-            "delta": 0.2,
+            "delta": 0.245,
             "bid": 0.97,
             "ask": 3.4,
             "mid": 2.19,
             "open_interest": 3,
-            "iv": 0.4836,
+            "iv": 0.4905,
             "spread_pct_of_mid": 111.21,
             "collateral_usd": 12300.0,
-            "annualised_yield_pct": 18.53,
+            "annualised_yield_pct": 19.07,
             "gate4_liquidity_ok": false,
-            "target_delta": 0.2,
-            "delta_gap": 0.0,
+            "target_delta": 0.25,
+            "delta_gap": 0.005,
             "delta_match_ok": true
           },
-          "0.25": {
+          "0.30": {
             "strike": 126.0,
-            "delta": 0.234,
+            "delta": 0.287,
             "bid": 2.65,
             "ask": 3.85,
             "mid": 3.25,
             "open_interest": 5,
-            "iv": 0.4458,
+            "iv": 0.4522,
             "spread_pct_of_mid": 36.92,
             "collateral_usd": 12600.0,
-            "annualised_yield_pct": 26.9,
-            "gate4_liquidity_ok": false,
-            "target_delta": 0.25,
-            "delta_gap": 0.016,
-            "delta_match_ok": true
-          },
-          "0.30": {
-            "strike": 129.0,
-            "delta": 0.294,
-            "bid": 3.05,
-            "ask": 5.25,
-            "mid": 4.15,
-            "open_interest": 0,
-            "iv": 0.4619,
-            "spread_pct_of_mid": 53.01,
-            "collateral_usd": 12900.0,
-            "annualised_yield_pct": 33.55,
+            "annualised_yield_pct": 27.69,
             "gate4_liquidity_ok": false,
             "target_delta": 0.3,
-            "delta_gap": 0.006,
+            "delta_gap": 0.013,
             "delta_match_ok": true
           }
         },
@@ -2380,56 +2380,56 @@
         "note": "annualised_yield_pct is gross of commission; subtract round-trip fees before comparing to the tier hurdle. Delta is Black-Scholes, no dividend adjustment."
       },
       "iv_rank_to_date": {
-        "rank_pct": 82.5,
-        "sample_size": 106,
+        "rank_pct": 81.2,
+        "sample_size": 107,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "AMD": {
-      "as_of": "2026-12-30",
-      "spot": 473.05,
+      "as_of": "2026-12-31",
+      "spot": 466.37,
       "iv_term_structure": [
         {
           "expiration": "2027-01-04",
-          "dte": 3,
-          "atm_iv": 0.4428
+          "dte": 2,
+          "atm_iv": 0.5131
         },
         {
           "expiration": "2027-01-06",
-          "dte": 5,
-          "atm_iv": 0.5273
+          "dte": 4,
+          "atm_iv": 0.5986
         },
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.6147
+          "dte": 6,
+          "atm_iv": 0.6443
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.6154
+          "dte": 13,
+          "atm_iv": 0.6518
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.6058
+          "dte": 20,
+          "atm_iv": 0.6316
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.608
+          "dte": 27,
+          "atm_iv": 0.6267
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.6837
+          "dte": 34,
+          "atm_iv": 0.6951
         }
       ],
-      "iv30_interpolated": 0.6296,
-      "term_structure_ratio": 0.703,
+      "iv30_interpolated": 0.656,
+      "term_structure_ratio": 0.782,
       "volume_put_call_ratio": 0.651,
       "oi_put_call_ratio": 1.076,
-      "skew_25d_proxy_volpts": -0.41,
+      "skew_25d_proxy_volpts": -0.64,
       "skew_expiry_used": "2027-01-29",
       "max_pain_nearest_expiry": 475.0,
       "nearest_expiration": "2027-01-04",
@@ -2441,7 +2441,7 @@
           "ask": 0.35,
           "volume": 1445.0,
           "openInterest": 542,
-          "impliedVolatility": 0.3887
+          "impliedVolatility": 0.4487
         },
         {
           "strike": 480.0,
@@ -2450,7 +2450,7 @@
           "ask": 2.8,
           "volume": 1893.0,
           "openInterest": 481,
-          "impliedVolatility": 0.3943
+          "impliedVolatility": 0.4553
         },
         {
           "strike": 490.0,
@@ -2459,7 +2459,7 @@
           "ask": 1.02,
           "volume": 1199.0,
           "openInterest": 333,
-          "impliedVolatility": 0.3845
+          "impliedVolatility": 0.4441
         },
         {
           "strike": 522.5,
@@ -2468,7 +2468,7 @@
           "ask": 0.06,
           "volume": 28.0,
           "openInterest": 273,
-          "impliedVolatility": 0.4492
+          "impliedVolatility": 0.5195
         },
         {
           "strike": 520.0,
@@ -2477,7 +2477,7 @@
           "ask": 0.08,
           "volume": 280.0,
           "openInterest": 259,
-          "impliedVolatility": 0.4482
+          "impliedVolatility": 0.5176
         }
       ],
       "puts_top5_oi": [
@@ -2488,7 +2488,7 @@
           "ask": 12.75,
           "volume": 168.0,
           "openInterest": 650,
-          "impliedVolatility": 0.4779
+          "impliedVolatility": 0.5518
         },
         {
           "strike": 450.0,
@@ -2497,7 +2497,7 @@
           "ask": 2.57,
           "volume": 1824.0,
           "openInterest": 534,
-          "impliedVolatility": 0.4346
+          "impliedVolatility": 0.5018
         },
         {
           "strike": 470.0,
@@ -2506,7 +2506,7 @@
           "ask": 10.45,
           "volume": 540.0,
           "openInterest": 426,
-          "impliedVolatility": 0.4354
+          "impliedVolatility": 0.5027
         },
         {
           "strike": 420.0,
@@ -2515,7 +2515,7 @@
           "ask": 0.22,
           "volume": 253.0,
           "openInterest": 295,
-          "impliedVolatility": 0.5093
+          "impliedVolatility": 0.5742
         },
         {
           "strike": 415.0,
@@ -2524,7 +2524,7 @@
           "ask": 0.25,
           "volume": 318.0,
           "openInterest": 215,
-          "impliedVolatility": 0.5264
+          "impliedVolatility": 0.6084
         }
       ],
       "earnings_within_30d": {
@@ -2534,69 +2534,69 @@
       },
       "wheel": {
         "expiration": "2027-02-05",
-        "dte": 35,
+        "dte": 34,
         "in_30_45_window": true,
-        "spot": 473.05,
+        "spot": 466.37,
         "strikes_by_target_delta": {
           "0.15": {
             "strike": 410.0,
-            "delta": 0.22,
+            "delta": 0.239,
             "bid": 16.15,
             "ask": 18.75,
             "mid": 17.45,
             "open_interest": 119,
-            "iv": 0.7199,
+            "iv": 0.7301,
             "spread_pct_of_mid": 14.9,
             "collateral_usd": 41000.0,
-            "annualised_yield_pct": 44.39,
+            "annualised_yield_pct": 45.69,
             "gate4_liquidity_ok": false,
             "target_delta": 0.15,
-            "delta_gap": 0.07,
+            "delta_gap": 0.089,
             "delta_match_ok": false
           },
           "0.20": {
             "strike": 410.0,
-            "delta": 0.22,
+            "delta": 0.239,
             "bid": 16.15,
             "ask": 18.75,
             "mid": 17.45,
             "open_interest": 119,
-            "iv": 0.7199,
+            "iv": 0.7301,
             "spread_pct_of_mid": 14.9,
             "collateral_usd": 41000.0,
-            "annualised_yield_pct": 44.39,
+            "annualised_yield_pct": 45.69,
             "gate4_liquidity_ok": false,
             "target_delta": 0.2,
-            "delta_gap": 0.02,
-            "delta_match_ok": true
+            "delta_gap": 0.039,
+            "delta_match_ok": false
           },
           "0.25": {
-            "strike": 420.0,
-            "delta": 0.251,
-            "bid": 18.85,
-            "ask": 22.05,
-            "mid": 20.45,
-            "open_interest": 32,
-            "iv": 0.7111,
-            "spread_pct_of_mid": 15.65,
-            "collateral_usd": 42000.0,
-            "annualised_yield_pct": 50.78,
+            "strike": 415.0,
+            "delta": 0.257,
+            "bid": 17.55,
+            "ask": 20.7,
+            "mid": 19.12,
+            "open_interest": 55,
+            "iv": 0.7303,
+            "spread_pct_of_mid": 16.47,
+            "collateral_usd": 41500.0,
+            "annualised_yield_pct": 49.47,
             "gate4_liquidity_ok": false,
             "target_delta": 0.25,
-            "delta_gap": 0.001,
+            "delta_gap": 0.007,
             "delta_match_ok": true
           },
           "0.30": {
-            "strike": 435.0,
+            "strike": 430.0,
             "delta": 0.304,
-            "bid": 24.05,
-            "ask": 27.6,
-            "mid": 25.83,
-            "open_interest": 8,
-            "iv": 0.7021,
-            "spread_pct_of_mid": 13.75,
-            "collateral_usd": 43500.0,
-            "annualised_yield_pct": 61.91,
+            "bid": 20.7,
+            "ask": 24.2,
+            "mid": 22.45,
+            "open_interest": 15,
+            "iv": 0.686,
+            "spread_pct_of_mid": 15.59,
+            "collateral_usd": 43000.0,
+            "annualised_yield_pct": 56.05,
             "gate4_liquidity_ok": false,
             "target_delta": 0.3,
             "delta_gap": 0.004,
@@ -2607,51 +2607,51 @@
         "note": "annualised_yield_pct is gross of commission; subtract round-trip fees before comparing to the tier hurdle. Delta is Black-Scholes, no dividend adjustment."
       },
       "iv_rank_to_date": {
-        "rank_pct": 70.3,
-        "sample_size": 106,
+        "rank_pct": 73.4,
+        "sample_size": 107,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "BAC": {
-      "as_of": "2026-12-30",
-      "spot": 46.7,
+      "as_of": "2026-12-31",
+      "spot": 46.49,
       "iv_term_structure": [
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.2583
+          "dte": 6,
+          "atm_iv": 0.2764
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.3897
+          "dte": 13,
+          "atm_iv": 0.4033
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.349
+          "dte": 20,
+          "atm_iv": 0.3533
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.324
+          "dte": 27,
+          "atm_iv": 0.3552
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.3141
+          "dte": 34,
+          "atm_iv": 0.3389
         },
         {
           "expiration": "2027-02-19",
-          "dte": 49,
-          "atm_iv": 0.2913
+          "dte": 48,
+          "atm_iv": 0.2942
         }
       ],
-      "iv30_interpolated": 0.3212,
-      "term_structure_ratio": 0.804,
+      "iv30_interpolated": 0.3482,
+      "term_structure_ratio": 0.794,
       "volume_put_call_ratio": 0.664,
       "oi_put_call_ratio": 1.044,
-      "skew_25d_proxy_volpts": 2.08,
+      "skew_25d_proxy_volpts": 2.1,
       "skew_expiry_used": "2027-01-29",
       "max_pain_nearest_expiry": 46.0,
       "nearest_expiration": "2027-01-08",
@@ -2663,7 +2663,7 @@
           "ask": 0.14,
           "volume": 789.0,
           "openInterest": 5626,
-          "impliedVolatility": 0.2246
+          "impliedVolatility": 0.2393
         },
         {
           "strike": 49.0,
@@ -2672,7 +2672,7 @@
           "ask": 0.05,
           "volume": 792.0,
           "openInterest": 5599,
-          "impliedVolatility": 0.2383
+          "impliedVolatility": 0.2539
         },
         {
           "strike": 53.0,
@@ -2681,7 +2681,7 @@
           "ask": 0.01,
           "volume": 1.0,
           "openInterest": 2058,
-          "impliedVolatility": 0.3828
+          "impliedVolatility": 0.4063
         },
         {
           "strike": 50.0,
@@ -2690,7 +2690,7 @@
           "ask": 0.03,
           "volume": 406.0,
           "openInterest": 1822,
-          "impliedVolatility": 0.2774
+          "impliedVolatility": 0.2969
         },
         {
           "strike": 47.0,
@@ -2699,7 +2699,7 @@
           "ask": 0.44,
           "volume": 1406.0,
           "openInterest": 1383,
-          "impliedVolatility": 0.2402
+          "impliedVolatility": 0.2568
         }
       ],
       "puts_top5_oi": [
@@ -2710,7 +2710,7 @@
           "ask": 0.02,
           "volume": 2,
           "openInterest": 5006,
-          "impliedVolatility": 0.4141
+          "impliedVolatility": 0.4453
         },
         {
           "strike": 45.0,
@@ -2719,7 +2719,7 @@
           "ask": 0.19,
           "volume": 957,
           "openInterest": 3000,
-          "impliedVolatility": 0.2578
+          "impliedVolatility": 0.2754
         },
         {
           "strike": 42.0,
@@ -2728,7 +2728,7 @@
           "ask": 0.03,
           "volume": 510,
           "openInterest": 2386,
-          "impliedVolatility": 0.3711
+          "impliedVolatility": 0.3945
         },
         {
           "strike": 43.0,
@@ -2737,7 +2737,7 @@
           "ask": 0.04,
           "volume": 407,
           "openInterest": 1056,
-          "impliedVolatility": 0.3125
+          "impliedVolatility": 0.3359
         },
         {
           "strike": 44.0,
@@ -2746,82 +2746,82 @@
           "ask": 0.08,
           "volume": 1149,
           "openInterest": 844,
-          "impliedVolatility": 0.2793
+          "impliedVolatility": 0.2988
         }
       ],
       "earnings_within_30d": {
         "flag": true,
         "date": "2027-01-15",
-        "days_away": 14
+        "days_away": 13
       },
       "wheel": {
         "expiration": "2027-02-05",
-        "dte": 35,
+        "dte": 34,
         "in_30_45_window": true,
-        "spot": 46.7,
+        "spot": 46.49,
         "strikes_by_target_delta": {
           "0.15": {
             "strike": 42.0,
-            "delta": 0.133,
+            "delta": 0.143,
             "bid": 0.26,
             "ask": 0.42,
             "mid": 0.34,
             "open_interest": 0,
-            "iv": 0.3369,
+            "iv": 0.3418,
             "spread_pct_of_mid": 47.06,
             "collateral_usd": 4200.0,
-            "annualised_yield_pct": 8.44,
+            "annualised_yield_pct": 8.69,
             "gate4_liquidity_ok": false,
             "target_delta": 0.15,
-            "delta_gap": 0.017,
+            "delta_gap": 0.007,
             "delta_match_ok": true
           },
           "0.20": {
-            "strike": 44.0,
-            "delta": 0.256,
-            "bid": 0.75,
-            "ask": 0.94,
-            "mid": 0.84,
-            "open_interest": 121,
+            "strike": 42.0,
+            "delta": 0.143,
+            "bid": 0.26,
+            "ask": 0.42,
+            "mid": 0.34,
+            "open_interest": 0,
             "iv": 0.3418,
-            "spread_pct_of_mid": 22.49,
-            "collateral_usd": 4400.0,
-            "annualised_yield_pct": 20.03,
+            "spread_pct_of_mid": 47.06,
+            "collateral_usd": 4200.0,
+            "annualised_yield_pct": 8.69,
             "gate4_liquidity_ok": false,
             "target_delta": 0.2,
-            "delta_gap": 0.056,
+            "delta_gap": 0.057,
             "delta_match_ok": false
           },
           "0.25": {
             "strike": 44.0,
-            "delta": 0.256,
+            "delta": 0.27,
             "bid": 0.75,
             "ask": 0.94,
             "mid": 0.84,
             "open_interest": 121,
-            "iv": 0.3418,
+            "iv": 0.3467,
             "spread_pct_of_mid": 22.49,
             "collateral_usd": 4400.0,
-            "annualised_yield_pct": 20.03,
+            "annualised_yield_pct": 20.62,
             "gate4_liquidity_ok": false,
             "target_delta": 0.25,
-            "delta_gap": 0.006,
+            "delta_gap": 0.02,
             "delta_match_ok": true
           },
           "0.30": {
-            "strike": 45.0,
-            "delta": 0.321,
-            "bid": 1.03,
-            "ask": 1.19,
-            "mid": 1.11,
-            "open_interest": 0,
-            "iv": 0.3213,
-            "spread_pct_of_mid": 14.41,
-            "collateral_usd": 4500.0,
-            "annualised_yield_pct": 25.72,
+            "strike": 44.0,
+            "delta": 0.27,
+            "bid": 0.75,
+            "ask": 0.94,
+            "mid": 0.84,
+            "open_interest": 121,
+            "iv": 0.3467,
+            "spread_pct_of_mid": 22.49,
+            "collateral_usd": 4400.0,
+            "annualised_yield_pct": 20.62,
             "gate4_liquidity_ok": false,
             "target_delta": 0.3,
-            "delta_gap": 0.021,
+            "delta_gap": 0.03,
             "delta_match_ok": true
           }
         },
@@ -2829,51 +2829,51 @@
         "note": "annualised_yield_pct is gross of commission; subtract round-trip fees before comparing to the tier hurdle. Delta is Black-Scholes, no dividend adjustment."
       },
       "iv_rank_to_date": {
-        "rank_pct": 92.7,
-        "sample_size": 106,
+        "rank_pct": 100.0,
+        "sample_size": 107,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "WFC": {
-      "as_of": "2026-12-30",
-      "spot": 78.48,
+      "as_of": "2026-12-31",
+      "spot": 78.06,
       "iv_term_structure": [
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.2776
+          "dte": 6,
+          "atm_iv": 0.2969
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.3867
+          "dte": 13,
+          "atm_iv": 0.4003
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.3573
+          "dte": 20,
+          "atm_iv": 0.3657
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.3351
+          "dte": 27,
+          "atm_iv": 0.3411
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.3489
+          "dte": 34,
+          "atm_iv": 0.3539
         },
         {
           "expiration": "2027-02-19",
-          "dte": 49,
-          "atm_iv": 0.3108
+          "dte": 48,
+          "atm_iv": 0.314
         }
       ],
-      "iv30_interpolated": 0.339,
-      "term_structure_ratio": 0.819,
+      "iv30_interpolated": 0.3466,
+      "term_structure_ratio": 0.857,
       "volume_put_call_ratio": 0.929,
       "oi_put_call_ratio": 1.5,
-      "skew_25d_proxy_volpts": 0.12,
+      "skew_25d_proxy_volpts": 0.56,
       "skew_expiry_used": "2027-01-29",
       "max_pain_nearest_expiry": 79.0,
       "nearest_expiration": "2027-01-08",
@@ -2885,7 +2885,7 @@
           "ask": 0.19,
           "volume": 757.0,
           "openInterest": 2621,
-          "impliedVolatility": 0.2793
+          "impliedVolatility": 0.2988
         },
         {
           "strike": 83.0,
@@ -2894,7 +2894,7 @@
           "ask": 0.05,
           "volume": 61.0,
           "openInterest": 1847,
-          "impliedVolatility": 0.2402
+          "impliedVolatility": 0.2578
         },
         {
           "strike": 86.0,
@@ -2903,7 +2903,7 @@
           "ask": 0.05,
           "volume": 12.0,
           "openInterest": 1198,
-          "impliedVolatility": 0.3496
+          "impliedVolatility": 0.3731
         },
         {
           "strike": 79.0,
@@ -2912,7 +2912,7 @@
           "ask": 0.79,
           "volume": 711.0,
           "openInterest": 647,
-          "impliedVolatility": 0.2593
+          "impliedVolatility": 0.2769
         },
         {
           "strike": 80.0,
@@ -2921,7 +2921,7 @@
           "ask": 0.52,
           "volume": 1410.0,
           "openInterest": 451,
-          "impliedVolatility": 0.27
+          "impliedVolatility": 0.2886
         }
       ],
       "puts_top5_oi": [
@@ -2932,7 +2932,7 @@
           "ask": 0.23,
           "volume": 7.0,
           "openInterest": 1585,
-          "impliedVolatility": 0.5371
+          "impliedVolatility": 0.5742
         },
         {
           "strike": 76.0,
@@ -2941,7 +2941,7 @@
           "ask": 0.71,
           "volume": 244.0,
           "openInterest": 1066,
-          "impliedVolatility": 0.335
+          "impliedVolatility": 0.3579
         },
         {
           "strike": 73.0,
@@ -2950,7 +2950,7 @@
           "ask": 0.12,
           "volume": 24.0,
           "openInterest": 661,
-          "impliedVolatility": 0.3154
+          "impliedVolatility": 0.3379
         },
         {
           "strike": 69.0,
@@ -2959,7 +2959,7 @@
           "ask": 0.81,
           "volume": 5.0,
           "openInterest": 526,
-          "impliedVolatility": 0.6856
+          "impliedVolatility": 0.7334
         },
         {
           "strike": 77.0,
@@ -2968,82 +2968,82 @@
           "ask": 0.71,
           "volume": 501.0,
           "openInterest": 439,
-          "impliedVolatility": 0.2544
+          "impliedVolatility": 0.272
         }
       ],
       "earnings_within_30d": {
         "flag": true,
         "date": "2027-01-14",
-        "days_away": 13
+        "days_away": 12
       },
       "wheel": {
         "expiration": "2027-02-05",
-        "dte": 35,
+        "dte": 34,
         "in_30_45_window": true,
-        "spot": 78.48,
+        "spot": 78.06,
         "strikes_by_target_delta": {
           "0.15": {
             "strike": 73.0,
-            "delta": 0.228,
+            "delta": 0.243,
             "bid": 0.97,
             "ask": 1.45,
             "mid": 1.21,
             "open_interest": 0,
-            "iv": 0.3594,
+            "iv": 0.3645,
             "spread_pct_of_mid": 39.67,
             "collateral_usd": 7300.0,
-            "annualised_yield_pct": 17.29,
+            "annualised_yield_pct": 17.79,
             "gate4_liquidity_ok": false,
             "target_delta": 0.15,
-            "delta_gap": 0.078,
+            "delta_gap": 0.093,
             "delta_match_ok": false
           },
           "0.20": {
             "strike": 73.0,
-            "delta": 0.228,
+            "delta": 0.243,
             "bid": 0.97,
             "ask": 1.45,
             "mid": 1.21,
             "open_interest": 0,
-            "iv": 0.3594,
+            "iv": 0.3645,
             "spread_pct_of_mid": 39.67,
             "collateral_usd": 7300.0,
-            "annualised_yield_pct": 17.29,
+            "annualised_yield_pct": 17.79,
             "gate4_liquidity_ok": false,
             "target_delta": 0.2,
-            "delta_gap": 0.028,
-            "delta_match_ok": true
+            "delta_gap": 0.043,
+            "delta_match_ok": false
           },
           "0.25": {
             "strike": 73.0,
-            "delta": 0.228,
+            "delta": 0.243,
             "bid": 0.97,
             "ask": 1.45,
             "mid": 1.21,
             "open_interest": 0,
-            "iv": 0.3594,
+            "iv": 0.3645,
             "spread_pct_of_mid": 39.67,
             "collateral_usd": 7300.0,
-            "annualised_yield_pct": 17.29,
+            "annualised_yield_pct": 17.79,
             "gate4_liquidity_ok": false,
             "target_delta": 0.25,
-            "delta_gap": 0.022,
+            "delta_gap": 0.007,
             "delta_match_ok": true
           },
           "0.30": {
             "strike": 73.0,
-            "delta": 0.228,
+            "delta": 0.243,
             "bid": 0.97,
             "ask": 1.45,
             "mid": 1.21,
             "open_interest": 0,
-            "iv": 0.3594,
+            "iv": 0.3645,
             "spread_pct_of_mid": 39.67,
             "collateral_usd": 7300.0,
-            "annualised_yield_pct": 17.29,
+            "annualised_yield_pct": 17.79,
             "gate4_liquidity_ok": false,
             "target_delta": 0.3,
-            "delta_gap": 0.072,
+            "delta_gap": 0.057,
             "delta_match_ok": false
           }
         },
@@ -3051,51 +3051,51 @@
         "note": "annualised_yield_pct is gross of commission; subtract round-trip fees before comparing to the tier hurdle. Delta is Black-Scholes, no dividend adjustment."
       },
       "iv_rank_to_date": {
-        "rank_pct": 75.5,
-        "sample_size": 106,
+        "rank_pct": 77.2,
+        "sample_size": 107,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "SCHW": {
-      "as_of": "2026-12-30",
-      "spot": 93.47,
+      "as_of": "2026-12-31",
+      "spot": 92.25,
       "iv_term_structure": [
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.2629
+          "dte": 6,
+          "atm_iv": 0.2921
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.2579
+          "dte": 13,
+          "atm_iv": 0.2692
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.3535
+          "dte": 20,
+          "atm_iv": 0.3857
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.3446
+          "dte": 27,
+          "atm_iv": 0.3561
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.3309
+          "dte": 34,
+          "atm_iv": 0.3356
         },
         {
           "expiration": "2027-02-19",
-          "dte": 49,
-          "atm_iv": 0.2952
+          "dte": 48,
+          "atm_iv": 0.2982
         }
       ],
-      "iv30_interpolated": 0.3407,
-      "term_structure_ratio": 0.772,
+      "iv30_interpolated": 0.3473,
+      "term_structure_ratio": 0.841,
       "volume_put_call_ratio": 1.527,
       "oi_put_call_ratio": 1.03,
-      "skew_25d_proxy_volpts": -0.12,
+      "skew_25d_proxy_volpts": -0.02,
       "skew_expiry_used": "2027-01-29",
       "max_pain_nearest_expiry": 92.0,
       "nearest_expiration": "2027-01-08",
@@ -3107,7 +3107,7 @@
           "ask": 1.69,
           "volume": 22.0,
           "openInterest": 361,
-          "impliedVolatility": 0.2871
+          "impliedVolatility": 0.3069
         },
         {
           "strike": 99.0,
@@ -3116,7 +3116,7 @@
           "ask": 0.07,
           "volume": 121.0,
           "openInterest": 190,
-          "impliedVolatility": 0.2793
+          "impliedVolatility": 0.2979
         },
         {
           "strike": 93.0,
@@ -3125,7 +3125,7 @@
           "ask": 1.07,
           "volume": 155.0,
           "openInterest": 184,
-          "impliedVolatility": 0.2583
+          "impliedVolatility": 0.2764
         },
         {
           "strike": 98.0,
@@ -3134,7 +3134,7 @@
           "ask": 0.07,
           "volume": 279.0,
           "openInterest": 182,
-          "impliedVolatility": 0.2461
+          "impliedVolatility": 0.2637
         },
         {
           "strike": 96.0,
@@ -3143,7 +3143,7 @@
           "ask": 0.23,
           "volume": 62.0,
           "openInterest": 155,
-          "impliedVolatility": 0.2432
+          "impliedVolatility": 0.2603
         }
       ],
       "puts_top5_oi": [
@@ -3154,7 +3154,7 @@
           "ask": 0.56,
           "volume": 70,
           "openInterest": 1325,
-          "impliedVolatility": 0.2617
+          "impliedVolatility": 0.2798
         },
         {
           "strike": 85.0,
@@ -3163,7 +3163,7 @@
           "ask": 0.07,
           "volume": 9,
           "openInterest": 509,
-          "impliedVolatility": 0.3184
+          "impliedVolatility": 0.3399
         },
         {
           "strike": 88.0,
@@ -3172,7 +3172,7 @@
           "ask": 0.29,
           "volume": 80,
           "openInterest": 507,
-          "impliedVolatility": 0.2979
+          "impliedVolatility": 0.3184
         },
         {
           "strike": 87.0,
@@ -3181,7 +3181,7 @@
           "ask": 0.15,
           "volume": 49,
           "openInterest": 257,
-          "impliedVolatility": 0.2891
+          "impliedVolatility": 0.3086
         },
         {
           "strike": 55.0,
@@ -3190,82 +3190,82 @@
           "ask": 2.13,
           "volume": 5,
           "openInterest": 251,
-          "impliedVolatility": 2.5654
+          "impliedVolatility": 2.7422
         }
       ],
       "earnings_within_30d": {
         "flag": true,
         "date": "2027-01-21",
-        "days_away": 20
+        "days_away": 19
       },
       "wheel": {
         "expiration": "2027-02-05",
-        "dte": 35,
+        "dte": 34,
         "in_30_45_window": true,
-        "spot": 93.47,
+        "spot": 92.25,
         "strikes_by_target_delta": {
           "0.15": {
-            "strike": 84.0,
-            "delta": 0.132,
-            "bid": 0.61,
-            "ask": 0.96,
-            "mid": 0.78,
-            "open_interest": 1,
-            "iv": 0.3369,
-            "spread_pct_of_mid": 44.59,
-            "collateral_usd": 8400.0,
-            "annualised_yield_pct": 9.75,
+            "strike": 83.0,
+            "delta": 0.139,
+            "bid": 0.65,
+            "ask": 0.82,
+            "mid": 0.73,
+            "open_interest": 0,
+            "iv": 0.3489,
+            "spread_pct_of_mid": 23.13,
+            "collateral_usd": 8300.0,
+            "annualised_yield_pct": 9.51,
             "gate4_liquidity_ok": false,
             "target_delta": 0.15,
-            "delta_gap": 0.018,
-            "delta_match_ok": true
-          },
-          "0.20": {
-            "strike": 86.0,
-            "delta": 0.189,
-            "bid": 1.14,
-            "ask": 1.47,
-            "mid": 1.3,
-            "open_interest": 5,
-            "iv": 0.3412,
-            "spread_pct_of_mid": 25.29,
-            "collateral_usd": 8600.0,
-            "annualised_yield_pct": 15.82,
-            "gate4_liquidity_ok": false,
-            "target_delta": 0.2,
             "delta_gap": 0.011,
             "delta_match_ok": true
           },
+          "0.20": {
+            "strike": 85.0,
+            "delta": 0.2,
+            "bid": 0.89,
+            "ask": 1.32,
+            "mid": 1.1,
+            "open_interest": 6,
+            "iv": 0.3589,
+            "spread_pct_of_mid": 38.91,
+            "collateral_usd": 8500.0,
+            "annualised_yield_pct": 13.96,
+            "gate4_liquidity_ok": false,
+            "target_delta": 0.2,
+            "delta_gap": 0.0,
+            "delta_match_ok": true
+          },
           "0.25": {
+            "strike": 87.0,
+            "delta": 0.256,
+            "bid": 1.32,
+            "ask": 1.71,
+            "mid": 1.52,
+            "open_interest": 0,
+            "iv": 0.3406,
+            "spread_pct_of_mid": 25.74,
+            "collateral_usd": 8700.0,
+            "annualised_yield_pct": 18.69,
+            "gate4_liquidity_ok": false,
+            "target_delta": 0.25,
+            "delta_gap": 0.006,
+            "delta_match_ok": true
+          },
+          "0.30": {
             "strike": 88.0,
-            "delta": 0.248,
+            "delta": 0.291,
             "bid": 1.6,
             "ask": 2.0,
             "mid": 1.8,
             "open_interest": 0,
-            "iv": 0.3322,
+            "iv": 0.3369,
             "spread_pct_of_mid": 22.22,
             "collateral_usd": 8800.0,
-            "annualised_yield_pct": 21.33,
-            "gate4_liquidity_ok": false,
-            "target_delta": 0.25,
-            "delta_gap": 0.002,
-            "delta_match_ok": true
-          },
-          "0.30": {
-            "strike": 90.0,
-            "delta": 0.318,
-            "bid": 2.09,
-            "ask": 2.66,
-            "mid": 2.38,
-            "open_interest": 56,
-            "iv": 0.3222,
-            "spread_pct_of_mid": 24.0,
-            "collateral_usd": 9000.0,
-            "annualised_yield_pct": 27.52,
+            "annualised_yield_pct": 21.96,
             "gate4_liquidity_ok": false,
             "target_delta": 0.3,
-            "delta_gap": 0.018,
+            "delta_gap": 0.009,
             "delta_match_ok": true
           }
         },
@@ -3273,48 +3273,48 @@
         "note": "annualised_yield_pct is gross of commission; subtract round-trip fees before comparing to the tier hurdle. Delta is Black-Scholes, no dividend adjustment."
       },
       "iv_rank_to_date": {
-        "rank_pct": 83.0,
-        "sample_size": 106,
+        "rank_pct": 84.7,
+        "sample_size": 107,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "PFE": {
-      "as_of": "2026-12-30",
-      "spot": 26.55,
+      "as_of": "2026-12-31",
+      "spot": 26.41,
       "iv_term_structure": [
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.21
+          "dte": 6,
+          "atm_iv": 0.2241
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.2168
+          "dte": 13,
+          "atm_iv": 0.2246
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.2769
+          "dte": 20,
+          "atm_iv": 0.2649
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.2554
+          "dte": 27,
+          "atm_iv": 0.251
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.2654
+          "dte": 34,
+          "atm_iv": 0.2639
         },
         {
           "expiration": "2027-02-19",
-          "dte": 49,
-          "atm_iv": 0.2568
+          "dte": 48,
+          "atm_iv": 0.2498
         }
       ],
-      "iv30_interpolated": 0.2583,
-      "term_structure_ratio": 0.813,
+      "iv30_interpolated": 0.2565,
+      "term_structure_ratio": 0.874,
       "volume_put_call_ratio": 0.564,
       "oi_put_call_ratio": 0.959,
       "skew_25d_proxy_volpts": 7.42,
@@ -3329,7 +3329,7 @@
           "ask": 0.01,
           "volume": 100.0,
           "openInterest": 1437,
-          "impliedVolatility": 0.4063
+          "impliedVolatility": 0.4375
         },
         {
           "strike": 27.0,
@@ -3338,7 +3338,7 @@
           "ask": 0.1,
           "volume": 1079.0,
           "openInterest": 1328,
-          "impliedVolatility": 0.1963
+          "impliedVolatility": 0.209
         },
         {
           "strike": 28.0,
@@ -3347,7 +3347,7 @@
           "ask": 0.03,
           "volume": 33.0,
           "openInterest": 776,
-          "impliedVolatility": 0.2617
+          "impliedVolatility": 0.2813
         },
         {
           "strike": 29.0,
@@ -3356,7 +3356,7 @@
           "ask": 0.01,
           "volume": 1.0,
           "openInterest": 633,
-          "impliedVolatility": 0.3125
+          "impliedVolatility": 0.3281
         },
         {
           "strike": 26.0,
@@ -3365,7 +3365,7 @@
           "ask": 0.58,
           "volume": 380.0,
           "openInterest": 543,
-          "impliedVolatility": 0.2168
+          "impliedVolatility": 0.2324
         }
       ],
       "puts_top5_oi": [
@@ -3376,7 +3376,7 @@
           "ask": 0.15,
           "volume": 477,
           "openInterest": 422,
-          "impliedVolatility": 0.2031
+          "impliedVolatility": 0.2168
         },
         {
           "strike": 25.0,
@@ -3385,7 +3385,7 @@
           "ask": 0.03,
           "volume": 42,
           "openInterest": 342,
-          "impliedVolatility": 0.25
+          "impliedVolatility": 0.2695
         },
         {
           "strike": 28.0,
@@ -3394,7 +3394,7 @@
           "ask": 1.8,
           "volume": 8,
           "openInterest": 301,
-          "impliedVolatility": 0.4688
+          "impliedVolatility": 0.5
         },
         {
           "strike": 27.0,
@@ -3403,7 +3403,7 @@
           "ask": 0.79,
           "volume": 206,
           "openInterest": 259,
-          "impliedVolatility": 0.2744
+          "impliedVolatility": 0.293
         },
         {
           "strike": 25.5,
@@ -3412,7 +3412,7 @@
           "ask": 0.05,
           "volume": 218,
           "openInterest": 244,
-          "impliedVolatility": 0.207
+          "impliedVolatility": 0.2227
         }
       ],
       "earnings_within_30d": {
@@ -3422,72 +3422,72 @@
       },
       "wheel": {
         "expiration": "2027-02-05",
-        "dte": 35,
+        "dte": 34,
         "in_30_45_window": true,
-        "spot": 26.55,
+        "spot": 26.41,
         "strikes_by_target_delta": {
           "0.15": {
             "strike": 24.0,
-            "delta": 0.118,
+            "delta": 0.131,
             "bid": 0.14,
             "ask": 0.19,
             "mid": 0.17,
             "open_interest": 4,
-            "iv": 0.2988,
+            "iv": 0.3037,
             "spread_pct_of_mid": 30.3,
             "collateral_usd": 2400.0,
-            "annualised_yield_pct": 7.17,
+            "annualised_yield_pct": 7.38,
             "gate4_liquidity_ok": false,
             "target_delta": 0.15,
-            "delta_gap": 0.032,
-            "delta_match_ok": false
+            "delta_gap": 0.019,
+            "delta_match_ok": true
           },
           "0.20": {
             "strike": 25.0,
-            "delta": 0.222,
+            "delta": 0.24,
             "bid": 0.35,
             "ask": 0.39,
             "mid": 0.37,
             "open_interest": 1055,
-            "iv": 0.2891,
+            "iv": 0.293,
             "spread_pct_of_mid": 10.81,
             "collateral_usd": 2500.0,
-            "annualised_yield_pct": 15.43,
+            "annualised_yield_pct": 15.89,
             "gate4_liquidity_ok": false,
             "target_delta": 0.2,
-            "delta_gap": 0.022,
-            "delta_match_ok": true
+            "delta_gap": 0.04,
+            "delta_match_ok": false
           },
           "0.25": {
             "strike": 25.0,
-            "delta": 0.222,
+            "delta": 0.24,
             "bid": 0.35,
             "ask": 0.39,
             "mid": 0.37,
             "open_interest": 1055,
-            "iv": 0.2891,
+            "iv": 0.293,
             "spread_pct_of_mid": 10.81,
             "collateral_usd": 2500.0,
-            "annualised_yield_pct": 15.43,
+            "annualised_yield_pct": 15.89,
             "gate4_liquidity_ok": false,
             "target_delta": 0.25,
-            "delta_gap": 0.028,
+            "delta_gap": 0.01,
             "delta_match_ok": true
           },
           "0.30": {
-            "strike": 26.0,
-            "delta": 0.377,
-            "bid": 0.72,
-            "ask": 0.81,
-            "mid": 0.77,
-            "open_interest": 525,
-            "iv": 0.3052,
-            "spread_pct_of_mid": 11.76,
-            "collateral_usd": 2600.0,
-            "annualised_yield_pct": 30.68,
+            "strike": 25.0,
+            "delta": 0.24,
+            "bid": 0.35,
+            "ask": 0.39,
+            "mid": 0.37,
+            "open_interest": 1055,
+            "iv": 0.293,
+            "spread_pct_of_mid": 10.81,
+            "collateral_usd": 2500.0,
+            "annualised_yield_pct": 15.89,
             "gate4_liquidity_ok": false,
             "target_delta": 0.3,
-            "delta_gap": 0.077,
+            "delta_gap": 0.06,
             "delta_match_ok": false
           }
         },
@@ -3495,51 +3495,51 @@
         "note": "annualised_yield_pct is gross of commission; subtract round-trip fees before comparing to the tier hurdle. Delta is Black-Scholes, no dividend adjustment."
       },
       "iv_rank_to_date": {
-        "rank_pct": 65.9,
-        "sample_size": 106,
+        "rank_pct": 65.4,
+        "sample_size": 107,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "MRK": {
-      "as_of": "2026-12-30",
-      "spot": 137.2,
+      "as_of": "2026-12-31",
+      "spot": 137.39,
       "iv_term_structure": [
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.2806
+          "dte": 6,
+          "atm_iv": 0.3002
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.2858
+          "dte": 13,
+          "atm_iv": 0.2958
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.2994
+          "dte": 20,
+          "atm_iv": 0.3064
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.3143
+          "dte": 27,
+          "atm_iv": 0.3198
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.3507
+          "dte": 34,
+          "atm_iv": 0.3557
         },
         {
           "expiration": "2027-02-19",
-          "dte": 49,
-          "atm_iv": 0.3438
+          "dte": 48,
+          "atm_iv": 0.3473
         }
       ],
-      "iv30_interpolated": 0.3247,
-      "term_structure_ratio": 0.864,
+      "iv30_interpolated": 0.3352,
+      "term_structure_ratio": 0.896,
       "volume_put_call_ratio": 0.542,
       "oi_put_call_ratio": 1.044,
-      "skew_25d_proxy_volpts": 1.25,
+      "skew_25d_proxy_volpts": 0.55,
       "skew_expiry_used": "2027-01-29",
       "max_pain_nearest_expiry": 139.0,
       "nearest_expiration": "2027-01-08",
@@ -3551,7 +3551,7 @@
           "ask": 0.95,
           "volume": 1.0,
           "openInterest": 473,
-          "impliedVolatility": 0.5732
+          "impliedVolatility": 0.6128
         },
         {
           "strike": 152.5,
@@ -3560,7 +3560,7 @@
           "ask": 0.2,
           "volume": 14.0,
           "openInterest": 286,
-          "impliedVolatility": 0.4321
+          "impliedVolatility": 0.4619
         },
         {
           "strike": 148.0,
@@ -3569,7 +3569,7 @@
           "ask": 0.75,
           "volume": 15.0,
           "openInterest": 267,
-          "impliedVolatility": 0.4756
+          "impliedVolatility": 0.5083
         },
         {
           "strike": 141.0,
@@ -3578,7 +3578,7 @@
           "ask": 0.85,
           "volume": 91.0,
           "openInterest": 247,
-          "impliedVolatility": 0.2676
+          "impliedVolatility": 0.2861
         },
         {
           "strike": 147.0,
@@ -3587,7 +3587,7 @@
           "ask": 0.28,
           "volume": 1613.0,
           "openInterest": 205,
-          "impliedVolatility": 0.335
+          "impliedVolatility": 0.3584
         }
       ],
       "puts_top5_oi": [
@@ -3598,7 +3598,7 @@
           "ask": 3.85,
           "volume": 33,
           "openInterest": 515,
-          "impliedVolatility": 0.3648
+          "impliedVolatility": 0.3899
         },
         {
           "strike": 136.0,
@@ -3607,7 +3607,7 @@
           "ask": 1.74,
           "volume": 79,
           "openInterest": 178,
-          "impliedVolatility": 0.2937
+          "impliedVolatility": 0.314
         },
         {
           "strike": 137.0,
@@ -3616,7 +3616,7 @@
           "ask": 2.06,
           "volume": 37,
           "openInterest": 164,
-          "impliedVolatility": 0.2776
+          "impliedVolatility": 0.2969
         },
         {
           "strike": 133.0,
@@ -3625,7 +3625,7 @@
           "ask": 0.69,
           "volume": 26,
           "openInterest": 122,
-          "impliedVolatility": 0.2793
+          "impliedVolatility": 0.2988
         },
         {
           "strike": 125.0,
@@ -3634,7 +3634,7 @@
           "ask": 0.33,
           "volume": 6,
           "openInterest": 87,
-          "impliedVolatility": 0.458
+          "impliedVolatility": 0.4893
         }
       ],
       "earnings_within_30d": {
@@ -3644,72 +3644,72 @@
       },
       "wheel": {
         "expiration": "2027-02-05",
-        "dte": 35,
+        "dte": 34,
         "in_30_45_window": true,
-        "spot": 137.2,
+        "spot": 137.39,
         "strikes_by_target_delta": {
           "0.15": {
             "strike": 128.0,
-            "delta": 0.24,
+            "delta": 0.236,
             "bid": 1.65,
             "ask": 2.5,
             "mid": 2.08,
             "open_interest": 0,
-            "iv": 0.3659,
+            "iv": 0.371,
             "spread_pct_of_mid": 40.96,
             "collateral_usd": 12800.0,
-            "annualised_yield_pct": 16.91,
+            "annualised_yield_pct": 17.4,
             "gate4_liquidity_ok": false,
             "target_delta": 0.15,
-            "delta_gap": 0.09,
+            "delta_gap": 0.086,
             "delta_match_ok": false
           },
           "0.20": {
             "strike": 128.0,
-            "delta": 0.24,
+            "delta": 0.236,
             "bid": 1.65,
             "ask": 2.5,
             "mid": 2.08,
             "open_interest": 0,
-            "iv": 0.3659,
+            "iv": 0.371,
             "spread_pct_of_mid": 40.96,
             "collateral_usd": 12800.0,
-            "annualised_yield_pct": 16.91,
+            "annualised_yield_pct": 17.4,
             "gate4_liquidity_ok": false,
             "target_delta": 0.2,
-            "delta_gap": 0.04,
+            "delta_gap": 0.036,
             "delta_match_ok": false
           },
           "0.25": {
             "strike": 128.0,
-            "delta": 0.24,
+            "delta": 0.236,
             "bid": 1.65,
             "ask": 2.5,
             "mid": 2.08,
             "open_interest": 0,
-            "iv": 0.3659,
+            "iv": 0.371,
             "spread_pct_of_mid": 40.96,
             "collateral_usd": 12800.0,
-            "annualised_yield_pct": 16.91,
+            "annualised_yield_pct": 17.4,
             "gate4_liquidity_ok": false,
             "target_delta": 0.25,
-            "delta_gap": 0.01,
+            "delta_gap": 0.014,
             "delta_match_ok": true
           },
           "0.30": {
             "strike": 130.0,
-            "delta": 0.282,
+            "delta": 0.278,
             "bid": 2.27,
             "ask": 3.05,
             "mid": 2.66,
             "open_interest": 0,
-            "iv": 0.3608,
+            "iv": 0.366,
             "spread_pct_of_mid": 29.32,
             "collateral_usd": 13000.0,
-            "annualised_yield_pct": 21.34,
+            "annualised_yield_pct": 21.97,
             "gate4_liquidity_ok": false,
             "target_delta": 0.3,
-            "delta_gap": 0.018,
+            "delta_gap": 0.022,
             "delta_match_ok": true
           }
         },
@@ -3717,51 +3717,51 @@
         "note": "annualised_yield_pct is gross of commission; subtract round-trip fees before comparing to the tier hurdle. Delta is Black-Scholes, no dividend adjustment."
       },
       "iv_rank_to_date": {
-        "rank_pct": 71.1,
-        "sample_size": 106,
+        "rank_pct": 73.5,
+        "sample_size": 107,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "GILD": {
-      "as_of": "2026-12-30",
-      "spot": 164.59,
+      "as_of": "2026-12-31",
+      "spot": 163.84,
       "iv_term_structure": [
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.3359
+          "dte": 6,
+          "atm_iv": 0.3592
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.3499
+          "dte": 13,
+          "atm_iv": 0.3622
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.3305
+          "dte": 20,
+          "atm_iv": 0.3383
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.3521
+          "dte": 27,
+          "atm_iv": 0.3584
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.3705
+          "dte": 34,
+          "atm_iv": 0.3757
         },
         {
           "expiration": "2027-02-19",
-          "dte": 49,
-          "atm_iv": 0.3757
+          "dte": 48,
+          "atm_iv": 0.3795
         }
       ],
-      "iv30_interpolated": 0.3574,
-      "term_structure_ratio": 0.94,
+      "iv30_interpolated": 0.3658,
+      "term_structure_ratio": 0.982,
       "volume_put_call_ratio": 0.058,
       "oi_put_call_ratio": 0.473,
-      "skew_25d_proxy_volpts": 5.57,
+      "skew_25d_proxy_volpts": 4.21,
       "skew_expiry_used": "2027-01-29",
       "max_pain_nearest_expiry": 162.5,
       "nearest_expiration": "2027-01-08",
@@ -3773,7 +3773,7 @@
           "ask": 1.18,
           "volume": 8,
           "openInterest": 596,
-          "impliedVolatility": 0.3462
+          "impliedVolatility": 0.3699
         },
         {
           "strike": 187.5,
@@ -3782,7 +3782,7 @@
           "ask": 1.61,
           "volume": 1,
           "openInterest": 309,
-          "impliedVolatility": 0.6958
+          "impliedVolatility": 0.7437
         },
         {
           "strike": 165.0,
@@ -3791,7 +3791,7 @@
           "ask": 2.49,
           "volume": 44,
           "openInterest": 304,
-          "impliedVolatility": 0.3125
+          "impliedVolatility": 0.3341
         },
         {
           "strike": 162.5,
@@ -3800,7 +3800,7 @@
           "ask": 4.2,
           "volume": 74,
           "openInterest": 242,
-          "impliedVolatility": 0.3621
+          "impliedVolatility": 0.387
         },
         {
           "strike": 182.5,
@@ -3809,7 +3809,7 @@
           "ask": 1.56,
           "volume": 3,
           "openInterest": 103,
-          "impliedVolatility": 0.5884
+          "impliedVolatility": 0.6289
         }
       ],
       "puts_top5_oi": [
@@ -3820,7 +3820,7 @@
           "ask": 1.39,
           "volume": 5.0,
           "openInterest": 108,
-          "impliedVolatility": 0.3049
+          "impliedVolatility": 0.3262
         },
         {
           "strike": 165.0,
@@ -3829,7 +3829,7 @@
           "ask": 4.1,
           "volume": 31.0,
           "openInterest": 99,
-          "impliedVolatility": 0.3594
+          "impliedVolatility": 0.3843
         },
         {
           "strike": 152.5,
@@ -3838,7 +3838,7 @@
           "ask": 0.65,
           "volume": 1.0,
           "openInterest": 66,
-          "impliedVolatility": 0.4292
+          "impliedVolatility": 0.4585
         },
         {
           "strike": 157.5,
@@ -3847,7 +3847,7 @@
           "ask": 1.54,
           "volume": 2.0,
           "openInterest": 50,
-          "impliedVolatility": 0.4133
+          "impliedVolatility": 0.4419
         },
         {
           "strike": 150.0,
@@ -3856,7 +3856,7 @@
           "ask": 0.67,
           "volume": 1.0,
           "openInterest": 48,
-          "impliedVolatility": 0.502
+          "impliedVolatility": 0.5366
         }
       ],
       "earnings_within_30d": {
@@ -3868,51 +3868,51 @@
         "error": "no usable OTM puts on the chosen expiry"
       },
       "iv_rank_to_date": {
-        "rank_pct": 72.5,
-        "sample_size": 106,
+        "rank_pct": 74.3,
+        "sample_size": 107,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "KO": {
-      "as_of": "2026-12-30",
-      "spot": 94.11,
+      "as_of": "2026-12-31",
+      "spot": 93.24,
       "iv_term_structure": [
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.1836
+          "dte": 6,
+          "atm_iv": 0.2012
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.1913
+          "dte": 13,
+          "atm_iv": 0.2009
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.1941
+          "dte": 20,
+          "atm_iv": 0.2006
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.1974
+          "dte": 27,
+          "atm_iv": 0.2039
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.2078
+          "dte": 34,
+          "atm_iv": 0.209
         },
         {
           "expiration": "2027-02-19",
-          "dte": 49,
-          "atm_iv": 0.2206
+          "dte": 48,
+          "atm_iv": 0.2307
         }
       ],
-      "iv30_interpolated": 0.2004,
-      "term_structure_ratio": 0.916,
+      "iv30_interpolated": 0.2061,
+      "term_structure_ratio": 0.976,
       "volume_put_call_ratio": 0.743,
       "oi_put_call_ratio": 1.093,
-      "skew_25d_proxy_volpts": 0.37,
+      "skew_25d_proxy_volpts": 0.39,
       "skew_expiry_used": "2027-01-29",
       "max_pain_nearest_expiry": 93.0,
       "nearest_expiration": "2027-01-08",
@@ -3924,7 +3924,7 @@
           "ask": 0.18,
           "volume": 312.0,
           "openInterest": 6181,
-          "impliedVolatility": 0.1816
+          "impliedVolatility": 0.1943
         },
         {
           "strike": 94.0,
@@ -3933,7 +3933,7 @@
           "ask": 0.69,
           "volume": 682.0,
           "openInterest": 1882,
-          "impliedVolatility": 0.1856
+          "impliedVolatility": 0.1983
         },
         {
           "strike": 97.0,
@@ -3942,7 +3942,7 @@
           "ask": 0.08,
           "volume": 549.0,
           "openInterest": 941,
-          "impliedVolatility": 0.1816
+          "impliedVolatility": 0.1943
         },
         {
           "strike": 100.0,
@@ -3951,7 +3951,7 @@
           "ask": 0.01,
           "volume": 16.0,
           "openInterest": 790,
-          "impliedVolatility": 0.2031
+          "impliedVolatility": 0.2188
         },
         {
           "strike": 93.0,
@@ -3960,7 +3960,7 @@
           "ask": 1.21,
           "volume": 770.0,
           "openInterest": 589,
-          "impliedVolatility": 0.1973
+          "impliedVolatility": 0.2109
         }
       ],
       "puts_top5_oi": [
@@ -3971,7 +3971,7 @@
           "ask": 0.87,
           "volume": 396.0,
           "openInterest": 6763,
-          "impliedVolatility": 0.1792
+          "impliedVolatility": 0.1914
         },
         {
           "strike": 89.0,
@@ -3980,7 +3980,7 @@
           "ask": 0.08,
           "volume": 236.0,
           "openInterest": 1114,
-          "impliedVolatility": 0.208
+          "impliedVolatility": 0.2227
         },
         {
           "strike": 90.0,
@@ -3989,7 +3989,7 @@
           "ask": 0.14,
           "volume": 135.0,
           "openInterest": 776,
-          "impliedVolatility": 0.1943
+          "impliedVolatility": 0.208
         },
         {
           "strike": 91.0,
@@ -3998,7 +3998,7 @@
           "ask": 0.27,
           "volume": 224.0,
           "openInterest": 353,
-          "impliedVolatility": 0.188
+          "impliedVolatility": 0.2012
         },
         {
           "strike": 92.0,
@@ -4007,7 +4007,7 @@
           "ask": 0.5,
           "volume": 1983.0,
           "openInterest": 213,
-          "impliedVolatility": 0.1829
+          "impliedVolatility": 0.1953
         }
       ],
       "earnings_within_30d": {
@@ -4017,72 +4017,72 @@
       },
       "wheel": {
         "expiration": "2027-02-05",
-        "dte": 35,
+        "dte": 34,
         "in_30_45_window": true,
-        "spot": 94.11,
+        "spot": 93.24,
         "strikes_by_target_delta": {
           "0.15": {
             "strike": 88.0,
-            "delta": 0.126,
+            "delta": 0.158,
             "bid": 0.5,
             "ask": 0.6,
             "mid": 0.55,
             "open_interest": 2,
-            "iv": 0.2068,
+            "iv": 0.2097,
             "spread_pct_of_mid": 18.18,
             "collateral_usd": 8800.0,
-            "annualised_yield_pct": 6.52,
+            "annualised_yield_pct": 6.71,
             "gate4_liquidity_ok": false,
             "target_delta": 0.15,
-            "delta_gap": 0.024,
+            "delta_gap": 0.008,
             "delta_match_ok": true
           },
           "0.20": {
+            "strike": 88.0,
+            "delta": 0.158,
+            "bid": 0.5,
+            "ask": 0.6,
+            "mid": 0.55,
+            "open_interest": 2,
+            "iv": 0.2097,
+            "spread_pct_of_mid": 18.18,
+            "collateral_usd": 8800.0,
+            "annualised_yield_pct": 6.71,
+            "gate4_liquidity_ok": false,
+            "target_delta": 0.2,
+            "delta_gap": 0.042,
+            "delta_match_ok": false
+          },
+          "0.25": {
             "strike": 90.0,
-            "delta": 0.202,
+            "delta": 0.248,
             "bid": 0.87,
             "ask": 1.0,
             "mid": 0.94,
             "open_interest": 25,
-            "iv": 0.197,
+            "iv": 0.1997,
             "spread_pct_of_mid": 13.9,
             "collateral_usd": 9000.0,
-            "annualised_yield_pct": 10.83,
+            "annualised_yield_pct": 11.15,
             "gate4_liquidity_ok": false,
-            "target_delta": 0.2,
+            "target_delta": 0.25,
             "delta_gap": 0.002,
             "delta_match_ok": true
           },
-          "0.25": {
+          "0.30": {
             "strike": 91.0,
-            "delta": 0.255,
+            "delta": 0.307,
             "bid": 1.07,
             "ask": 1.3,
             "mid": 1.19,
             "open_interest": 3,
-            "iv": 0.1946,
+            "iv": 0.1973,
             "spread_pct_of_mid": 19.41,
             "collateral_usd": 9100.0,
-            "annualised_yield_pct": 13.58,
-            "gate4_liquidity_ok": false,
-            "target_delta": 0.25,
-            "delta_gap": 0.005,
-            "delta_match_ok": true
-          },
-          "0.30": {
-            "strike": 92.0,
-            "delta": 0.315,
-            "bid": 1.46,
-            "ask": 1.67,
-            "mid": 1.56,
-            "open_interest": 0,
-            "iv": 0.1926,
-            "spread_pct_of_mid": 13.42,
-            "collateral_usd": 9200.0,
-            "annualised_yield_pct": 17.74,
+            "annualised_yield_pct": 13.98,
             "gate4_liquidity_ok": false,
             "target_delta": 0.3,
-            "delta_gap": 0.015,
+            "delta_gap": 0.007,
             "delta_match_ok": true
           }
         },
@@ -4090,51 +4090,51 @@
         "note": "annualised_yield_pct is gross of commission; subtract round-trip fees before comparing to the tier hurdle. Delta is Black-Scholes, no dividend adjustment."
       },
       "iv_rank_to_date": {
-        "rank_pct": 63.1,
-        "sample_size": 106,
+        "rank_pct": 65.0,
+        "sample_size": 107,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "SBUX": {
-      "as_of": "2026-12-30",
-      "spot": 107.37,
+      "as_of": "2026-12-31",
+      "spot": 105.71,
       "iv_term_structure": [
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.3137
+          "dte": 6,
+          "atm_iv": 0.3046
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.3314
+          "dte": 13,
+          "atm_iv": 0.3135
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.41
+          "dte": 20,
+          "atm_iv": 0.385
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.4287
+          "dte": 27,
+          "atm_iv": 0.4469
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.4261
+          "dte": 34,
+          "atm_iv": 0.4321
         },
         {
           "expiration": "2027-02-19",
-          "dte": 49,
-          "atm_iv": 0.3549
+          "dte": 48,
+          "atm_iv": 0.3586
         }
       ],
-      "iv30_interpolated": 0.428,
-      "term_structure_ratio": 0.733,
+      "iv30_interpolated": 0.4406,
+      "term_structure_ratio": 0.691,
       "volume_put_call_ratio": 0.698,
       "oi_put_call_ratio": 1.008,
-      "skew_25d_proxy_volpts": -7.42,
+      "skew_25d_proxy_volpts": -3.12,
       "skew_expiry_used": "2027-01-29",
       "max_pain_nearest_expiry": 104.0,
       "nearest_expiration": "2027-01-08",
@@ -4146,7 +4146,7 @@
           "ask": 0.3,
           "volume": 247.0,
           "openInterest": 771,
-          "impliedVolatility": 0.2534
+          "impliedVolatility": 0.271
         },
         {
           "strike": 102.0,
@@ -4155,7 +4155,7 @@
           "ask": 5.75,
           "volume": 2.0,
           "openInterest": 468,
-          "impliedVolatility": 0.5862
+          "impliedVolatility": 0.6267
         },
         {
           "strike": 107.0,
@@ -4164,7 +4164,7 @@
           "ask": 1.03,
           "volume": 183.0,
           "openInterest": 396,
-          "impliedVolatility": 0.2534
+          "impliedVolatility": 0.271
         },
         {
           "strike": 112.0,
@@ -4173,7 +4173,7 @@
           "ask": 0.12,
           "volume": 47.0,
           "openInterest": 370,
-          "impliedVolatility": 0.2588
+          "impliedVolatility": 0.2764
         },
         {
           "strike": 113.0,
@@ -4182,7 +4182,7 @@
           "ask": 0.28,
           "volume": 43.0,
           "openInterest": 288,
-          "impliedVolatility": 0.3555
+          "impliedVolatility": 0.3799
         }
       ],
       "puts_top5_oi": [
@@ -4193,7 +4193,7 @@
           "ask": 1.0,
           "volume": 98,
           "openInterest": 541,
-          "impliedVolatility": 0.2781
+          "impliedVolatility": 0.2974
         },
         {
           "strike": 99.0,
@@ -4202,7 +4202,7 @@
           "ask": 0.29,
           "volume": 54,
           "openInterest": 330,
-          "impliedVolatility": 0.3613
+          "impliedVolatility": 0.3857
         },
         {
           "strike": 102.0,
@@ -4211,7 +4211,7 @@
           "ask": 0.5,
           "volume": 42,
           "openInterest": 166,
-          "impliedVolatility": 0.2886
+          "impliedVolatility": 0.3086
         },
         {
           "strike": 103.0,
@@ -4220,7 +4220,7 @@
           "ask": 0.6,
           "volume": 102,
           "openInterest": 118,
-          "impliedVolatility": 0.2603
+          "impliedVolatility": 0.2783
         },
         {
           "strike": 105.0,
@@ -4229,82 +4229,82 @@
           "ask": 1.25,
           "volume": 149,
           "openInterest": 101,
-          "impliedVolatility": 0.2539
+          "impliedVolatility": 0.2715
         }
       ],
       "earnings_within_30d": {
         "flag": true,
         "date": "2027-01-27",
-        "days_away": 26
+        "days_away": 25
       },
       "wheel": {
         "expiration": "2027-02-05",
-        "dte": 35,
+        "dte": 34,
         "in_30_45_window": true,
-        "spot": 107.37,
+        "spot": 105.71,
         "strikes_by_target_delta": {
           "0.15": {
             "strike": 93.0,
-            "delta": 0.12,
+            "delta": 0.145,
             "bid": 0.13,
             "ask": 1.23,
             "mid": 0.68,
             "open_interest": 0,
-            "iv": 0.4304,
+            "iv": 0.4365,
             "spread_pct_of_mid": 161.76,
             "collateral_usd": 9300.0,
-            "annualised_yield_pct": 7.63,
+            "annualised_yield_pct": 7.85,
             "gate4_liquidity_ok": false,
             "target_delta": 0.15,
-            "delta_gap": 0.03,
+            "delta_gap": 0.005,
             "delta_match_ok": true
           },
           "0.20": {
             "strike": 93.0,
-            "delta": 0.12,
+            "delta": 0.145,
             "bid": 0.13,
             "ask": 1.23,
             "mid": 0.68,
             "open_interest": 0,
-            "iv": 0.4304,
+            "iv": 0.4365,
             "spread_pct_of_mid": 161.76,
             "collateral_usd": 9300.0,
-            "annualised_yield_pct": 7.63,
+            "annualised_yield_pct": 7.85,
             "gate4_liquidity_ok": false,
             "target_delta": 0.2,
-            "delta_gap": 0.08,
+            "delta_gap": 0.055,
             "delta_match_ok": false
           },
           "0.25": {
             "strike": 93.0,
-            "delta": 0.12,
+            "delta": 0.145,
             "bid": 0.13,
             "ask": 1.23,
             "mid": 0.68,
             "open_interest": 0,
-            "iv": 0.4304,
+            "iv": 0.4365,
             "spread_pct_of_mid": 161.76,
             "collateral_usd": 9300.0,
-            "annualised_yield_pct": 7.63,
+            "annualised_yield_pct": 7.85,
             "gate4_liquidity_ok": false,
             "target_delta": 0.25,
-            "delta_gap": 0.13,
+            "delta_gap": 0.105,
             "delta_match_ok": false
           },
           "0.30": {
             "strike": 93.0,
-            "delta": 0.12,
+            "delta": 0.145,
             "bid": 0.13,
             "ask": 1.23,
             "mid": 0.68,
             "open_interest": 0,
-            "iv": 0.4304,
+            "iv": 0.4365,
             "spread_pct_of_mid": 161.76,
             "collateral_usd": 9300.0,
-            "annualised_yield_pct": 7.63,
+            "annualised_yield_pct": 7.85,
             "gate4_liquidity_ok": false,
             "target_delta": 0.3,
-            "delta_gap": 0.18,
+            "delta_gap": 0.155,
             "delta_match_ok": false
           }
         },
@@ -4312,48 +4312,48 @@
         "note": "annualised_yield_pct is gross of commission; subtract round-trip fees before comparing to the tier hurdle. Delta is Black-Scholes, no dividend adjustment."
       },
       "iv_rank_to_date": {
-        "rank_pct": 76.1,
-        "sample_size": 106,
+        "rank_pct": 78.4,
+        "sample_size": 107,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "NKE": {
-      "as_of": "2026-12-30",
-      "spot": 32.47,
+      "as_of": "2026-12-31",
+      "spot": 32.44,
       "iv_term_structure": [
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.3545
+          "dte": 6,
+          "atm_iv": 0.3789
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.3655
+          "dte": 13,
+          "atm_iv": 0.3782
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.3635
+          "dte": 20,
+          "atm_iv": 0.3718
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.3723
+          "dte": 27,
+          "atm_iv": 0.3792
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.3643
+          "dte": 34,
+          "atm_iv": 0.3694
         },
         {
           "expiration": "2027-02-19",
-          "dte": 49,
-          "atm_iv": 0.3538
+          "dte": 48,
+          "atm_iv": 0.3573
         }
       ],
-      "iv30_interpolated": 0.37,
-      "term_structure_ratio": 0.958,
+      "iv30_interpolated": 0.375,
+      "term_structure_ratio": 1.01,
       "volume_put_call_ratio": 1.363,
       "oi_put_call_ratio": 0.359,
       "skew_25d_proxy_volpts": -1.03,
@@ -4368,7 +4368,7 @@
           "ask": 0.06,
           "volume": 33,
           "openInterest": 1393,
-          "impliedVolatility": 0.4531
+          "impliedVolatility": 0.4844
         },
         {
           "strike": 33.5,
@@ -4377,7 +4377,7 @@
           "ask": 0.27,
           "volume": 485,
           "openInterest": 1099,
-          "impliedVolatility": 0.3447
+          "impliedVolatility": 0.3682
         },
         {
           "strike": 33.0,
@@ -4386,7 +4386,7 @@
           "ask": 0.39,
           "volume": 2307,
           "openInterest": 961,
-          "impliedVolatility": 0.3262
+          "impliedVolatility": 0.3486
         },
         {
           "strike": 42.0,
@@ -4395,7 +4395,7 @@
           "ask": 0.02,
           "volume": 12,
           "openInterest": 922,
-          "impliedVolatility": 0.7188
+          "impliedVolatility": 0.7656
         },
         {
           "strike": 35.0,
@@ -4404,7 +4404,7 @@
           "ask": 0.04,
           "volume": 101,
           "openInterest": 892,
-          "impliedVolatility": 0.3242
+          "impliedVolatility": 0.3477
         }
       ],
       "puts_top5_oi": [
@@ -4415,7 +4415,7 @@
           "ask": 0.26,
           "volume": 513,
           "openInterest": 957,
-          "impliedVolatility": 0.3281
+          "impliedVolatility": 0.3516
         },
         {
           "strike": 30.0,
@@ -4424,7 +4424,7 @@
           "ask": 0.04,
           "volume": 275,
           "openInterest": 798,
-          "impliedVolatility": 0.3399
+          "impliedVolatility": 0.3633
         },
         {
           "strike": 32.0,
@@ -4433,7 +4433,7 @@
           "ask": 0.45,
           "volume": 404,
           "openInterest": 781,
-          "impliedVolatility": 0.3399
+          "impliedVolatility": 0.3633
         },
         {
           "strike": 31.0,
@@ -4442,7 +4442,7 @@
           "ask": 0.16,
           "volume": 136,
           "openInterest": 473,
-          "impliedVolatility": 0.3399
+          "impliedVolatility": 0.3633
         },
         {
           "strike": 34.0,
@@ -4451,7 +4451,7 @@
           "ask": 1.92,
           "volume": 82,
           "openInterest": 464,
-          "impliedVolatility": 0.4805
+          "impliedVolatility": 0.5137
         }
       ],
       "earnings_within_30d": {
@@ -4461,72 +4461,72 @@
       },
       "wheel": {
         "expiration": "2027-02-05",
-        "dte": 35,
+        "dte": 34,
         "in_30_45_window": true,
-        "spot": 32.47,
+        "spot": 32.44,
         "strikes_by_target_delta": {
           "0.15": {
             "strike": 29.0,
-            "delta": 0.158,
+            "delta": 0.16,
             "bid": 0.08,
             "ask": 0.4,
             "mid": 0.24,
             "open_interest": 10,
-            "iv": 0.4033,
+            "iv": 0.4092,
             "spread_pct_of_mid": 133.33,
             "collateral_usd": 2900.0,
-            "annualised_yield_pct": 8.63,
+            "annualised_yield_pct": 8.88,
             "gate4_liquidity_ok": false,
             "target_delta": 0.15,
-            "delta_gap": 0.008,
+            "delta_gap": 0.01,
             "delta_match_ok": true
           },
           "0.20": {
             "strike": 30.0,
-            "delta": 0.222,
+            "delta": 0.225,
             "bid": 0.33,
             "ask": 0.58,
             "mid": 0.45,
             "open_interest": 17,
-            "iv": 0.3823,
+            "iv": 0.3877,
             "spread_pct_of_mid": 54.95,
             "collateral_usd": 3000.0,
-            "annualised_yield_pct": 15.82,
+            "annualised_yield_pct": 16.28,
             "gate4_liquidity_ok": false,
             "target_delta": 0.2,
-            "delta_gap": 0.022,
+            "delta_gap": 0.025,
             "delta_match_ok": true
           },
           "0.25": {
             "strike": 30.0,
-            "delta": 0.222,
+            "delta": 0.225,
             "bid": 0.33,
             "ask": 0.58,
             "mid": 0.45,
             "open_interest": 17,
-            "iv": 0.3823,
+            "iv": 0.3877,
             "spread_pct_of_mid": 54.95,
             "collateral_usd": 3000.0,
-            "annualised_yield_pct": 15.82,
+            "annualised_yield_pct": 16.28,
             "gate4_liquidity_ok": false,
             "target_delta": 0.25,
-            "delta_gap": 0.028,
+            "delta_gap": 0.025,
             "delta_match_ok": true
           },
           "0.30": {
             "strike": 30.0,
-            "delta": 0.222,
+            "delta": 0.225,
             "bid": 0.33,
             "ask": 0.58,
             "mid": 0.45,
             "open_interest": 17,
-            "iv": 0.3823,
+            "iv": 0.3877,
             "spread_pct_of_mid": 54.95,
             "collateral_usd": 3000.0,
-            "annualised_yield_pct": 15.82,
+            "annualised_yield_pct": 16.28,
             "gate4_liquidity_ok": false,
             "target_delta": 0.3,
-            "delta_gap": 0.078,
+            "delta_gap": 0.075,
             "delta_match_ok": false
           }
         },
@@ -4534,51 +4534,51 @@
         "note": "annualised_yield_pct is gross of commission; subtract round-trip fees before comparing to the tier hurdle. Delta is Black-Scholes, no dividend adjustment."
       },
       "iv_rank_to_date": {
-        "rank_pct": 64.6,
-        "sample_size": 106,
+        "rank_pct": 65.5,
+        "sample_size": 107,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "XOM": {
-      "as_of": "2026-12-30",
-      "spot": 161.81,
+      "as_of": "2026-12-31",
+      "spot": 163.73,
       "iv_term_structure": [
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.2778
+          "dte": 6,
+          "atm_iv": 0.3213
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.2799
+          "dte": 13,
+          "atm_iv": 0.2897
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.3091
+          "dte": 20,
+          "atm_iv": 0.3164
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.3108
+          "dte": 27,
+          "atm_iv": 0.3044
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.3011
+          "dte": 34,
+          "atm_iv": 0.3054
         },
         {
           "expiration": "2027-02-19",
-          "dte": 49,
-          "atm_iv": 0.3024
+          "dte": 48,
+          "atm_iv": 0.2907
         }
       ],
-      "iv30_interpolated": 0.308,
-      "term_structure_ratio": 0.902,
+      "iv30_interpolated": 0.3048,
+      "term_structure_ratio": 1.054,
       "volume_put_call_ratio": 0.319,
       "oi_put_call_ratio": 0.614,
-      "skew_25d_proxy_volpts": 3.43,
+      "skew_25d_proxy_volpts": 3.49,
       "skew_expiry_used": "2027-01-29",
       "max_pain_nearest_expiry": 155.0,
       "nearest_expiration": "2027-01-08",
@@ -4590,7 +4590,7 @@
           "ask": 0.07,
           "volume": 215.0,
           "openInterest": 20581,
-          "impliedVolatility": 0.3965
+          "impliedVolatility": 0.4238
         },
         {
           "strike": 155.0,
@@ -4599,7 +4599,7 @@
           "ask": 9.2,
           "volume": 22.0,
           "openInterest": 1095,
-          "impliedVolatility": 0.3215
+          "impliedVolatility": 0.3438
         },
         {
           "strike": 165.0,
@@ -4608,7 +4608,7 @@
           "ask": 2.0,
           "volume": 4864.0,
           "openInterest": 917,
-          "impliedVolatility": 0.2664
+          "impliedVolatility": 0.2847
         },
         {
           "strike": 160.0,
@@ -4617,7 +4617,7 @@
           "ask": 5.0,
           "volume": 184.0,
           "openInterest": 868,
-          "impliedVolatility": 0.2866
+          "impliedVolatility": 0.3064
         },
         {
           "strike": 175.0,
@@ -4626,7 +4626,7 @@
           "ask": 0.18,
           "volume": 304.0,
           "openInterest": 574,
-          "impliedVolatility": 0.2866
+          "impliedVolatility": 0.3066
         }
       ],
       "puts_top5_oi": [
@@ -4637,7 +4637,7 @@
           "ask": 0.25,
           "volume": 109.0,
           "openInterest": 1326,
-          "impliedVolatility": 0.3882
+          "impliedVolatility": 0.415
         },
         {
           "strike": 155.0,
@@ -4646,7 +4646,7 @@
           "ask": 0.35,
           "volume": 209.0,
           "openInterest": 738,
-          "impliedVolatility": 0.2954
+          "impliedVolatility": 0.3159
         },
         {
           "strike": 140.0,
@@ -4655,7 +4655,7 @@
           "ask": 0.03,
           "volume": 38.0,
           "openInterest": 407,
-          "impliedVolatility": 0.4453
+          "impliedVolatility": 0.4766
         },
         {
           "strike": 145.0,
@@ -4664,7 +4664,7 @@
           "ask": 0.26,
           "volume": 287.0,
           "openInterest": 382,
-          "impliedVolatility": 0.5078
+          "impliedVolatility": 0.543
         },
         {
           "strike": 160.0,
@@ -4673,134 +4673,134 @@
           "ask": 1.23,
           "volume": 375.0,
           "openInterest": 292,
-          "impliedVolatility": 0.2817
+          "impliedVolatility": 0.3013
         }
       ],
       "earnings_within_30d": {
         "flag": true,
         "date": "2027-01-29",
-        "days_away": 28
+        "days_away": 27
       },
       "wheel": {
         "expiration": "2027-02-05",
-        "dte": 35,
+        "dte": 34,
         "in_30_45_window": true,
-        "spot": 161.81,
+        "spot": 163.73,
         "strikes_by_target_delta": {
           "0.15": {
             "strike": 150.0,
-            "delta": 0.194,
+            "delta": 0.163,
             "bid": 1.27,
             "ask": 1.63,
             "mid": 1.45,
             "open_interest": 0,
-            "iv": 0.3174,
+            "iv": 0.3219,
             "spread_pct_of_mid": 24.83,
             "collateral_usd": 15000.0,
-            "annualised_yield_pct": 10.08,
+            "annualised_yield_pct": 10.38,
             "gate4_liquidity_ok": false,
             "target_delta": 0.15,
-            "delta_gap": 0.044,
-            "delta_match_ok": false
+            "delta_gap": 0.013,
+            "delta_match_ok": true
           },
           "0.20": {
             "strike": 150.0,
-            "delta": 0.194,
+            "delta": 0.163,
             "bid": 1.27,
             "ask": 1.63,
             "mid": 1.45,
             "open_interest": 0,
-            "iv": 0.3174,
+            "iv": 0.3219,
             "spread_pct_of_mid": 24.83,
             "collateral_usd": 15000.0,
-            "annualised_yield_pct": 10.08,
+            "annualised_yield_pct": 10.38,
             "gate4_liquidity_ok": false,
             "target_delta": 0.2,
-            "delta_gap": 0.006,
-            "delta_match_ok": true
+            "delta_gap": 0.037,
+            "delta_match_ok": false
           },
           "0.25": {
             "strike": 155.0,
-            "delta": 0.291,
+            "delta": 0.25,
             "bid": 2.26,
             "ask": 2.68,
             "mid": 2.47,
             "open_interest": 0,
-            "iv": 0.3043,
+            "iv": 0.3087,
             "spread_pct_of_mid": 17.0,
             "collateral_usd": 15500.0,
-            "annualised_yield_pct": 16.62,
+            "annualised_yield_pct": 17.11,
             "gate4_liquidity_ok": false,
             "target_delta": 0.25,
-            "delta_gap": 0.041,
-            "delta_match_ok": false
+            "delta_gap": 0.0,
+            "delta_match_ok": true
           },
           "0.30": {
             "strike": 155.0,
-            "delta": 0.291,
+            "delta": 0.25,
             "bid": 2.26,
             "ask": 2.68,
             "mid": 2.47,
             "open_interest": 0,
-            "iv": 0.3043,
+            "iv": 0.3087,
             "spread_pct_of_mid": 17.0,
             "collateral_usd": 15500.0,
-            "annualised_yield_pct": 16.62,
+            "annualised_yield_pct": 17.11,
             "gate4_liquidity_ok": false,
             "target_delta": 0.3,
-            "delta_gap": 0.009,
-            "delta_match_ok": true
+            "delta_gap": 0.05,
+            "delta_match_ok": false
           }
         },
         "unquoted_strikes_excluded": 0,
         "note": "annualised_yield_pct is gross of commission; subtract round-trip fees before comparing to the tier hurdle. Delta is Black-Scholes, no dividend adjustment."
       },
       "iv_rank_to_date": {
-        "rank_pct": 77.6,
-        "sample_size": 106,
+        "rank_pct": 76.7,
+        "sample_size": 107,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "CVX": {
-      "as_of": "2026-12-30",
-      "spot": 213.12,
+      "as_of": "2026-12-31",
+      "spot": 215.87,
       "iv_term_structure": [
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.2944
+          "dte": 6,
+          "atm_iv": 0.2787
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.3004
+          "dte": 13,
+          "atm_iv": 0.3184
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.2922
+          "dte": 20,
+          "atm_iv": 0.2991
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.3249
+          "dte": 27,
+          "atm_iv": 0.3306
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.3215
+          "dte": 34,
+          "atm_iv": 0.3261
         },
         {
           "expiration": "2027-02-19",
-          "dte": 49,
-          "atm_iv": 0.2978
+          "dte": 48,
+          "atm_iv": 0.2914
         }
       ],
-      "iv30_interpolated": 0.3239,
-      "term_structure_ratio": 0.909,
+      "iv30_interpolated": 0.3287,
+      "term_structure_ratio": 0.848,
       "volume_put_call_ratio": 0.468,
       "oi_put_call_ratio": 0.654,
-      "skew_25d_proxy_volpts": 5.09,
+      "skew_25d_proxy_volpts": 6.24,
       "skew_expiry_used": "2027-01-29",
       "max_pain_nearest_expiry": 205.0,
       "nearest_expiration": "2027-01-08",
@@ -4812,7 +4812,7 @@
           "ask": 0.17,
           "volume": 552,
           "openInterest": 21522,
-          "impliedVolatility": 0.2578
+          "impliedVolatility": 0.2754
         },
         {
           "strike": 220.0,
@@ -4821,7 +4821,7 @@
           "ask": 1.53,
           "volume": 390,
           "openInterest": 583,
-          "impliedVolatility": 0.2468
+          "impliedVolatility": 0.2639
         },
         {
           "strike": 235.0,
@@ -4830,7 +4830,7 @@
           "ask": 0.7,
           "volume": 2,
           "openInterest": 566,
-          "impliedVolatility": 0.4463
+          "impliedVolatility": 0.4773
         },
         {
           "strike": 215.0,
@@ -4839,7 +4839,7 @@
           "ask": 3.8,
           "volume": 458,
           "openInterest": 560,
-          "impliedVolatility": 0.2631
+          "impliedVolatility": 0.2813
         },
         {
           "strike": 225.0,
@@ -4848,7 +4848,7 @@
           "ask": 0.52,
           "volume": 222,
           "openInterest": 477,
-          "impliedVolatility": 0.2473
+          "impliedVolatility": 0.2644
         }
       ],
       "puts_top5_oi": [
@@ -4859,7 +4859,7 @@
           "ask": 0.07,
           "volume": 42.0,
           "openInterest": 719,
-          "impliedVolatility": 0.4023
+          "impliedVolatility": 0.4316
         },
         {
           "strike": 195.0,
@@ -4868,7 +4868,7 @@
           "ask": 0.17,
           "volume": 24.0,
           "openInterest": 519,
-          "impliedVolatility": 0.3838
+          "impliedVolatility": 0.4102
         },
         {
           "strike": 180.0,
@@ -4877,7 +4877,7 @@
           "ask": 0.05,
           "volume": 2.0,
           "openInterest": 387,
-          "impliedVolatility": 0.5254
+          "impliedVolatility": 0.5156
         },
         {
           "strike": 175.0,
@@ -4886,7 +4886,7 @@
           "ask": 0.04,
           "volume": 1.0,
           "openInterest": 271,
-          "impliedVolatility": 0.5391
+          "impliedVolatility": 0.5742
         },
         {
           "strike": 185.0,
@@ -4895,82 +4895,82 @@
           "ask": 1.16,
           "volume": 2.0,
           "openInterest": 248,
-          "impliedVolatility": 0.689
+          "impliedVolatility": 0.7368
         }
       ],
       "earnings_within_30d": {
         "flag": true,
         "date": "2027-01-29",
-        "days_away": 28
+        "days_away": 27
       },
       "wheel": {
         "expiration": "2027-02-05",
-        "dte": 35,
+        "dte": 34,
         "in_30_45_window": true,
-        "spot": 213.12,
+        "spot": 215.87,
         "strikes_by_target_delta": {
           "0.15": {
             "strike": 200.0,
-            "delta": 0.223,
+            "delta": 0.185,
             "bid": 1.91,
             "ask": 2.44,
             "mid": 2.17,
             "open_interest": 0,
-            "iv": 0.307,
+            "iv": 0.3113,
             "spread_pct_of_mid": 24.37,
             "collateral_usd": 20000.0,
-            "annualised_yield_pct": 11.34,
+            "annualised_yield_pct": 11.67,
             "gate4_liquidity_ok": false,
             "target_delta": 0.15,
-            "delta_gap": 0.073,
+            "delta_gap": 0.035,
             "delta_match_ok": false
           },
           "0.20": {
             "strike": 200.0,
-            "delta": 0.223,
+            "delta": 0.185,
             "bid": 1.91,
             "ask": 2.44,
             "mid": 2.17,
             "open_interest": 0,
-            "iv": 0.307,
+            "iv": 0.3113,
             "spread_pct_of_mid": 24.37,
             "collateral_usd": 20000.0,
-            "annualised_yield_pct": 11.34,
+            "annualised_yield_pct": 11.67,
             "gate4_liquidity_ok": false,
             "target_delta": 0.2,
-            "delta_gap": 0.023,
+            "delta_gap": 0.015,
             "delta_match_ok": true
           },
           "0.25": {
             "strike": 200.0,
-            "delta": 0.223,
+            "delta": 0.185,
             "bid": 1.91,
             "ask": 2.44,
             "mid": 2.17,
             "open_interest": 0,
-            "iv": 0.307,
+            "iv": 0.3113,
             "spread_pct_of_mid": 24.37,
             "collateral_usd": 20000.0,
-            "annualised_yield_pct": 11.34,
+            "annualised_yield_pct": 11.67,
             "gate4_liquidity_ok": false,
             "target_delta": 0.25,
-            "delta_gap": 0.027,
-            "delta_match_ok": true
+            "delta_gap": 0.065,
+            "delta_match_ok": false
           },
           "0.30": {
             "strike": 200.0,
-            "delta": 0.223,
+            "delta": 0.185,
             "bid": 1.91,
             "ask": 2.44,
             "mid": 2.17,
             "open_interest": 0,
-            "iv": 0.307,
+            "iv": 0.3113,
             "spread_pct_of_mid": 24.37,
             "collateral_usd": 20000.0,
-            "annualised_yield_pct": 11.34,
+            "annualised_yield_pct": 11.67,
             "gate4_liquidity_ok": false,
             "target_delta": 0.3,
-            "delta_gap": 0.077,
+            "delta_gap": 0.115,
             "delta_match_ok": false
           }
         },
@@ -4978,51 +4978,51 @@
         "note": "annualised_yield_pct is gross of commission; subtract round-trip fees before comparing to the tier hurdle. Delta is Black-Scholes, no dividend adjustment."
       },
       "iv_rank_to_date": {
-        "rank_pct": 94.3,
-        "sample_size": 106,
+        "rank_pct": 95.8,
+        "sample_size": 107,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "VZ": {
-      "as_of": "2026-12-30",
-      "spot": 51.23,
+      "as_of": "2026-12-31",
+      "spot": 51.16,
       "iv_term_structure": [
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.2627
+          "dte": 6,
+          "atm_iv": 0.2808
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.2549
+          "dte": 13,
+          "atm_iv": 0.2639
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.2665
+          "dte": 20,
+          "atm_iv": 0.273
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.2784
+          "dte": 27,
+          "atm_iv": 0.2832
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.2758
+          "dte": 34,
+          "atm_iv": 0.2797
         },
         {
           "expiration": "2027-02-19",
-          "dte": 49,
-          "atm_iv": 0.246
+          "dte": 48,
+          "atm_iv": 0.2484
         }
       ],
-      "iv30_interpolated": 0.2777,
-      "term_structure_ratio": 0.946,
+      "iv30_interpolated": 0.2817,
+      "term_structure_ratio": 0.997,
       "volume_put_call_ratio": 1.119,
       "oi_put_call_ratio": 0.742,
-      "skew_25d_proxy_volpts": 11.82,
+      "skew_25d_proxy_volpts": 12.01,
       "skew_expiry_used": "2027-01-29",
       "max_pain_nearest_expiry": 49.5,
       "nearest_expiration": "2027-01-08",
@@ -5034,7 +5034,7 @@
           "ask": 0.64,
           "volume": 1280,
           "openInterest": 6663,
-          "impliedVolatility": 0.1846
+          "impliedVolatility": 0.1973
         },
         {
           "strike": 52.0,
@@ -5043,7 +5043,7 @@
           "ask": 0.24,
           "volume": 450,
           "openInterest": 1352,
-          "impliedVolatility": 0.1846
+          "impliedVolatility": 0.1973
         },
         {
           "strike": 50.0,
@@ -5052,7 +5052,7 @@
           "ask": 1.36,
           "volume": 151,
           "openInterest": 1345,
-          "impliedVolatility": 0.2051
+          "impliedVolatility": 0.2197
         },
         {
           "strike": 49.0,
@@ -5061,7 +5061,7 @@
           "ask": 2.29,
           "volume": 138,
           "openInterest": 990,
-          "impliedVolatility": 0.2617
+          "impliedVolatility": 0.2803
         },
         {
           "strike": 48.0,
@@ -5070,7 +5070,7 @@
           "ask": 3.35,
           "volume": 123,
           "openInterest": 374,
-          "impliedVolatility": 0.3867
+          "impliedVolatility": 0.4141
         }
       ],
       "puts_top5_oi": [
@@ -5081,7 +5081,7 @@
           "ask": 0.06,
           "volume": 1951,
           "openInterest": 2007,
-          "impliedVolatility": 0.6406
+          "impliedVolatility": 0.6875
         },
         {
           "strike": 50.0,
@@ -5090,7 +5090,7 @@
           "ask": 0.41,
           "volume": 558,
           "openInterest": 676,
-          "impliedVolatility": 0.291
+          "impliedVolatility": 0.3115
         },
         {
           "strike": 46.0,
@@ -5099,7 +5099,7 @@
           "ask": 0.06,
           "volume": 33,
           "openInterest": 673,
-          "impliedVolatility": 0.4297
+          "impliedVolatility": 0.459
         },
         {
           "strike": 47.0,
@@ -5108,7 +5108,7 @@
           "ask": 0.24,
           "volume": 45,
           "openInterest": 466,
-          "impliedVolatility": 0.5078
+          "impliedVolatility": 0.543
         },
         {
           "strike": 49.5,
@@ -5117,79 +5117,79 @@
           "ask": 0.35,
           "volume": 75,
           "openInterest": 381,
-          "impliedVolatility": 0.3232
+          "impliedVolatility": 0.3457
         }
       ],
       "earnings_within_30d": {
         "flag": true,
         "date": "2027-01-28",
-        "days_away": 27
+        "days_away": 26
       },
       "wheel": {
         "expiration": "2027-02-05",
-        "dte": 35,
+        "dte": 34,
         "in_30_45_window": true,
-        "spot": 51.23,
+        "spot": 51.16,
         "strikes_by_target_delta": {
           "0.15": {
             "strike": 47.0,
-            "delta": 0.163,
+            "delta": 0.167,
             "bid": 0.24,
             "ask": 0.52,
             "mid": 0.38,
             "open_interest": 0,
-            "iv": 0.3135,
+            "iv": 0.3179,
             "spread_pct_of_mid": 73.68,
             "collateral_usd": 4700.0,
-            "annualised_yield_pct": 8.43,
+            "annualised_yield_pct": 8.68,
             "gate4_liquidity_ok": false,
             "target_delta": 0.15,
-            "delta_gap": 0.013,
+            "delta_gap": 0.017,
             "delta_match_ok": true
           },
           "0.20": {
             "strike": 48.0,
-            "delta": 0.222,
+            "delta": 0.227,
             "bid": 0.48,
             "ask": 0.76,
             "mid": 0.62,
             "open_interest": 0,
-            "iv": 0.3135,
+            "iv": 0.3179,
             "spread_pct_of_mid": 45.16,
             "collateral_usd": 4800.0,
-            "annualised_yield_pct": 13.47,
+            "annualised_yield_pct": 13.87,
             "gate4_liquidity_ok": false,
             "target_delta": 0.2,
-            "delta_gap": 0.022,
+            "delta_gap": 0.027,
             "delta_match_ok": true
           },
           "0.25": {
             "strike": 48.0,
-            "delta": 0.222,
+            "delta": 0.227,
             "bid": 0.48,
             "ask": 0.76,
             "mid": 0.62,
             "open_interest": 0,
-            "iv": 0.3135,
+            "iv": 0.3179,
             "spread_pct_of_mid": 45.16,
             "collateral_usd": 4800.0,
-            "annualised_yield_pct": 13.47,
+            "annualised_yield_pct": 13.87,
             "gate4_liquidity_ok": false,
             "target_delta": 0.25,
-            "delta_gap": 0.028,
+            "delta_gap": 0.023,
             "delta_match_ok": true
           },
           "0.30": {
-            "strike": 50.0,
-            "delta": 0.373,
-            "bid": 1.2,
-            "ask": 1.64,
-            "mid": 1.42,
+            "strike": 48.0,
+            "delta": 0.227,
+            "bid": 0.48,
+            "ask": 0.76,
+            "mid": 0.62,
             "open_interest": 0,
-            "iv": 0.3428,
-            "spread_pct_of_mid": 30.99,
-            "collateral_usd": 5000.0,
-            "annualised_yield_pct": 29.62,
+            "iv": 0.3179,
+            "spread_pct_of_mid": 45.16,
+            "collateral_usd": 4800.0,
+            "annualised_yield_pct": 13.87,
             "gate4_liquidity_ok": false,
             "target_delta": 0.3,
             "delta_gap": 0.073,
@@ -5200,51 +5200,51 @@
         "note": "annualised_yield_pct is gross of commission; subtract round-trip fees before comparing to the tier hurdle. Delta is Black-Scholes, no dividend adjustment."
       },
       "iv_rank_to_date": {
-        "rank_pct": 61.1,
-        "sample_size": 105,
+        "rank_pct": 62.0,
+        "sample_size": 106,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "DIS": {
-      "as_of": "2026-12-30",
-      "spot": 134.86,
+      "as_of": "2026-12-31",
+      "spot": 133.12,
       "iv_term_structure": [
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.2504
+          "dte": 6,
+          "atm_iv": 0.2583
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.2526
+          "dte": 13,
+          "atm_iv": 0.2462
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.2443
+          "dte": 20,
+          "atm_iv": 0.2592
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.2377
+          "dte": 27,
+          "atm_iv": 0.2602
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.314
+          "dte": 34,
+          "atm_iv": 0.3453
         },
         {
           "expiration": "2027-02-19",
-          "dte": 49,
-          "atm_iv": 0.3073
+          "dte": 48,
+          "atm_iv": 0.3104
         }
       ],
-      "iv30_interpolated": 0.2595,
-      "term_structure_ratio": 0.965,
+      "iv30_interpolated": 0.2967,
+      "term_structure_ratio": 0.871,
       "volume_put_call_ratio": 0.571,
       "oi_put_call_ratio": 0.804,
-      "skew_25d_proxy_volpts": 4.3,
+      "skew_25d_proxy_volpts": 0.93,
       "skew_expiry_used": "2027-01-29",
       "max_pain_nearest_expiry": 131.0,
       "nearest_expiration": "2027-01-08",
@@ -5256,7 +5256,7 @@
           "ask": 0.66,
           "volume": 277,
           "openInterest": 1042,
-          "impliedVolatility": 0.218
+          "impliedVolatility": 0.2329
         },
         {
           "strike": 135.0,
@@ -5265,7 +5265,7 @@
           "ask": 0.95,
           "volume": 199,
           "openInterest": 987,
-          "impliedVolatility": 0.2185
+          "impliedVolatility": 0.2337
         },
         {
           "strike": 133.0,
@@ -5274,7 +5274,7 @@
           "ask": 2.01,
           "volume": 442,
           "openInterest": 528,
-          "impliedVolatility": 0.2481
+          "impliedVolatility": 0.2651
         },
         {
           "strike": 137.0,
@@ -5283,7 +5283,7 @@
           "ask": 0.6,
           "volume": 125,
           "openInterest": 237,
-          "impliedVolatility": 0.2456
+          "impliedVolatility": 0.2625
         },
         {
           "strike": 140.0,
@@ -5292,7 +5292,7 @@
           "ask": 0.25,
           "volume": 356,
           "openInterest": 201,
-          "impliedVolatility": 0.2647
+          "impliedVolatility": 0.2827
         }
       ],
       "puts_top5_oi": [
@@ -5303,7 +5303,7 @@
           "ask": 0.64,
           "volume": 360.0,
           "openInterest": 850,
-          "impliedVolatility": 0.2295
+          "impliedVolatility": 0.2451
         },
         {
           "strike": 122.0,
@@ -5312,7 +5312,7 @@
           "ask": 0.12,
           "volume": 15.0,
           "openInterest": 488,
-          "impliedVolatility": 0.3467
+          "impliedVolatility": 0.3711
         },
         {
           "strike": 131.0,
@@ -5321,7 +5321,7 @@
           "ask": 1.03,
           "volume": 198.0,
           "openInterest": 455,
-          "impliedVolatility": 0.2444
+          "impliedVolatility": 0.2612
         },
         {
           "strike": 126.0,
@@ -5330,7 +5330,7 @@
           "ask": 0.18,
           "volume": 33.0,
           "openInterest": 391,
-          "impliedVolatility": 0.2627
+          "impliedVolatility": 0.2813
         },
         {
           "strike": 129.0,
@@ -5339,134 +5339,134 @@
           "ask": 0.48,
           "volume": 150.0,
           "openInterest": 309,
-          "impliedVolatility": 0.2398
+          "impliedVolatility": 0.2564
         }
       ],
       "earnings_within_30d": {
-        "flag": false,
-        "date": null,
-        "days_away": null
+        "flag": true,
+        "date": "2027-02-01",
+        "days_away": 30
       },
       "wheel": {
         "expiration": "2027-02-05",
-        "dte": 35,
+        "dte": 34,
         "in_30_45_window": true,
-        "spot": 134.86,
+        "spot": 133.12,
         "strikes_by_target_delta": {
           "0.15": {
             "strike": 121.0,
-            "delta": 0.137,
+            "delta": 0.165,
             "bid": 0.9,
             "ask": 1.49,
             "mid": 1.2,
             "open_interest": 0,
-            "iv": 0.3507,
+            "iv": 0.3557,
             "spread_pct_of_mid": 49.37,
             "collateral_usd": 12100.0,
-            "annualised_yield_pct": 10.3,
+            "annualised_yield_pct": 10.6,
             "gate4_liquidity_ok": false,
             "target_delta": 0.15,
-            "delta_gap": 0.013,
+            "delta_gap": 0.015,
             "delta_match_ok": true
           },
           "0.20": {
             "strike": 125.0,
-            "delta": 0.195,
+            "delta": 0.233,
             "bid": 1.49,
             "ask": 2.09,
             "mid": 1.79,
             "open_interest": 0,
-            "iv": 0.3198,
+            "iv": 0.3243,
             "spread_pct_of_mid": 33.52,
             "collateral_usd": 12500.0,
-            "annualised_yield_pct": 14.93,
+            "annualised_yield_pct": 15.37,
             "gate4_liquidity_ok": false,
             "target_delta": 0.2,
-            "delta_gap": 0.005,
-            "delta_match_ok": true
+            "delta_gap": 0.033,
+            "delta_match_ok": false
           },
           "0.25": {
+            "strike": 125.0,
+            "delta": 0.233,
+            "bid": 1.49,
+            "ask": 2.09,
+            "mid": 1.79,
+            "open_interest": 0,
+            "iv": 0.3243,
+            "spread_pct_of_mid": 33.52,
+            "collateral_usd": 12500.0,
+            "annualised_yield_pct": 15.37,
+            "gate4_liquidity_ok": false,
+            "target_delta": 0.25,
+            "delta_gap": 0.017,
+            "delta_match_ok": true
+          },
+          "0.30": {
             "strike": 126.0,
-            "delta": 0.229,
+            "delta": 0.268,
             "bid": 1.81,
             "ask": 2.64,
             "mid": 2.23,
             "open_interest": 1,
-            "iv": 0.3379,
+            "iv": 0.3427,
             "spread_pct_of_mid": 37.3,
             "collateral_usd": 12600.0,
-            "annualised_yield_pct": 18.42,
-            "gate4_liquidity_ok": false,
-            "target_delta": 0.25,
-            "delta_gap": 0.021,
-            "delta_match_ok": true
-          },
-          "0.30": {
-            "strike": 130.0,
-            "delta": 0.316,
-            "bid": 2.8,
-            "ask": 3.65,
-            "mid": 3.22,
-            "open_interest": 27,
-            "iv": 0.307,
-            "spread_pct_of_mid": 26.36,
-            "collateral_usd": 13000.0,
-            "annualised_yield_pct": 25.87,
+            "annualised_yield_pct": 18.96,
             "gate4_liquidity_ok": false,
             "target_delta": 0.3,
-            "delta_gap": 0.016,
-            "delta_match_ok": true
+            "delta_gap": 0.032,
+            "delta_match_ok": false
           }
         },
         "unquoted_strikes_excluded": 0,
         "note": "annualised_yield_pct is gross of commission; subtract round-trip fees before comparing to the tier hurdle. Delta is Black-Scholes, no dividend adjustment."
       },
       "iv_rank_to_date": {
-        "rank_pct": 60.7,
-        "sample_size": 106,
+        "rank_pct": 69.9,
+        "sample_size": 107,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     },
     "PYPL": {
-      "as_of": "2026-12-30",
-      "spot": 55.84,
+      "as_of": "2026-12-31",
+      "spot": 54.48,
       "iv_term_structure": [
         {
           "expiration": "2027-01-08",
-          "dte": 7,
-          "atm_iv": 0.5557
+          "dte": 6,
+          "atm_iv": 0.478
         },
         {
           "expiration": "2027-01-15",
-          "dte": 14,
-          "atm_iv": 0.4627
+          "dte": 13,
+          "atm_iv": 0.3999
         },
         {
           "expiration": "2027-01-22",
-          "dte": 21,
-          "atm_iv": 0.4624
+          "dte": 20,
+          "atm_iv": 0.4224
         },
         {
           "expiration": "2027-01-29",
-          "dte": 28,
-          "atm_iv": 0.3505
+          "dte": 27,
+          "atm_iv": 0.3641
         },
         {
           "expiration": "2027-02-05",
-          "dte": 35,
-          "atm_iv": 0.424
+          "dte": 34,
+          "atm_iv": 0.5371
         },
         {
           "expiration": "2027-02-19",
-          "dte": 49,
-          "atm_iv": 0.4235
+          "dte": 48,
+          "atm_iv": 0.4277
         }
       ],
-      "iv30_interpolated": 0.3715,
-      "term_structure_ratio": 1.496,
+      "iv30_interpolated": 0.4382,
+      "term_structure_ratio": 1.091,
       "volume_put_call_ratio": 0.725,
       "oi_put_call_ratio": 0.341,
-      "skew_25d_proxy_volpts": -2.83,
+      "skew_25d_proxy_volpts": 7.76,
       "skew_expiry_used": "2027-01-29",
       "max_pain_nearest_expiry": 56.0,
       "nearest_expiration": "2027-01-08",
@@ -5478,7 +5478,7 @@
           "ask": 0.03,
           "volume": 42.0,
           "openInterest": 1142,
-          "impliedVolatility": 0.3399
+          "impliedVolatility": 0.3633
         },
         {
           "strike": 58.0,
@@ -5487,7 +5487,7 @@
           "ask": 0.13,
           "volume": 41.0,
           "openInterest": 283,
-          "impliedVolatility": 0.3301
+          "impliedVolatility": 0.3525
         },
         {
           "strike": 61.0,
@@ -5496,7 +5496,7 @@
           "ask": 0.04,
           "volume": 29.0,
           "openInterest": 253,
-          "impliedVolatility": 0.4063
+          "impliedVolatility": 0.4336
         },
         {
           "strike": 56.0,
@@ -5505,7 +5505,7 @@
           "ask": 0.6,
           "volume": 2489.0,
           "openInterest": 230,
-          "impliedVolatility": 0.3711
+          "impliedVolatility": 0.397
         },
         {
           "strike": 63.0,
@@ -5514,7 +5514,7 @@
           "ask": 0.52,
           "volume": 1.0,
           "openInterest": 228,
-          "impliedVolatility": 0.7285
+          "impliedVolatility": 0.7793
         }
       ],
       "puts_top5_oi": [
@@ -5525,7 +5525,7 @@
           "ask": 1.38,
           "volume": 207.0,
           "openInterest": 705,
-          "impliedVolatility": 0.5024
+          "impliedVolatility": 0.5371
         },
         {
           "strike": 35.0,
@@ -5534,7 +5534,7 @@
           "ask": 0.1,
           "volume": 249.0,
           "openInterest": 503,
-          "impliedVolatility": 1.3906
+          "impliedVolatility": 1.4844
         },
         {
           "strike": 55.0,
@@ -5543,7 +5543,7 @@
           "ask": 1.74,
           "volume": 1143.0,
           "openInterest": 281,
-          "impliedVolatility": 0.4531
+          "impliedVolatility": 0.4844
         },
         {
           "strike": 57.0,
@@ -5552,7 +5552,7 @@
           "ask": 4.6,
           "volume": 30.0,
           "openInterest": 192,
-          "impliedVolatility": 0.9678
+          "impliedVolatility": 0.5098
         },
         {
           "strike": 56.0,
@@ -5561,7 +5561,7 @@
           "ask": 3.25,
           "volume": 77.0,
           "openInterest": 159,
-          "impliedVolatility": 0.7402
+          "impliedVolatility": 0.7915
         }
       ],
       "earnings_within_30d": {
@@ -5571,72 +5571,72 @@
       },
       "wheel": {
         "expiration": "2027-02-05",
-        "dte": 35,
+        "dte": 34,
         "in_30_45_window": true,
-        "spot": 55.84,
+        "spot": 54.48,
         "strikes_by_target_delta": {
           "0.15": {
             "strike": 48.0,
-            "delta": 0.158,
+            "delta": 0.196,
             "bid": 0.07,
             "ask": 1.18,
             "mid": 0.62,
             "open_interest": 36,
-            "iv": 0.5479,
+            "iv": 0.5557,
             "spread_pct_of_mid": 177.6,
             "collateral_usd": 4800.0,
-            "annualised_yield_pct": 13.58,
+            "annualised_yield_pct": 13.98,
             "gate4_liquidity_ok": false,
             "target_delta": 0.15,
-            "delta_gap": 0.008,
-            "delta_match_ok": true
+            "delta_gap": 0.046,
+            "delta_match_ok": false
           },
           "0.20": {
-            "strike": 49.0,
-            "delta": 0.189,
-            "bid": 0.16,
-            "ask": 1.46,
-            "mid": 0.81,
-            "open_interest": 2,
-            "iv": 0.5483,
-            "spread_pct_of_mid": 160.49,
-            "collateral_usd": 4900.0,
-            "annualised_yield_pct": 17.24,
+            "strike": 48.0,
+            "delta": 0.196,
+            "bid": 0.07,
+            "ask": 1.18,
+            "mid": 0.62,
+            "open_interest": 36,
+            "iv": 0.5557,
+            "spread_pct_of_mid": 177.6,
+            "collateral_usd": 4800.0,
+            "annualised_yield_pct": 13.98,
             "gate4_liquidity_ok": false,
             "target_delta": 0.2,
-            "delta_gap": 0.011,
+            "delta_gap": 0.004,
             "delta_match_ok": true
           },
           "0.25": {
-            "strike": 49.0,
-            "delta": 0.189,
-            "bid": 0.16,
-            "ask": 1.46,
-            "mid": 0.81,
-            "open_interest": 2,
-            "iv": 0.5483,
-            "spread_pct_of_mid": 160.49,
-            "collateral_usd": 4900.0,
-            "annualised_yield_pct": 17.24,
+            "strike": 50.0,
+            "delta": 0.237,
+            "bid": 0.94,
+            "ask": 1.23,
+            "mid": 1.08,
+            "open_interest": 5,
+            "iv": 0.4568,
+            "spread_pct_of_mid": 26.73,
+            "collateral_usd": 5000.0,
+            "annualised_yield_pct": 23.3,
             "gate4_liquidity_ok": false,
             "target_delta": 0.25,
-            "delta_gap": 0.061,
-            "delta_match_ok": false
+            "delta_gap": 0.013,
+            "delta_match_ok": true
           },
           "0.30": {
-            "strike": 54.0,
-            "delta": 0.379,
-            "bid": 1.74,
-            "ask": 3.5,
-            "mid": 2.62,
-            "open_interest": 1,
-            "iv": 0.5503,
-            "spread_pct_of_mid": 67.18,
-            "collateral_usd": 5400.0,
-            "annualised_yield_pct": 50.6,
+            "strike": 50.0,
+            "delta": 0.237,
+            "bid": 0.94,
+            "ask": 1.23,
+            "mid": 1.08,
+            "open_interest": 5,
+            "iv": 0.4568,
+            "spread_pct_of_mid": 26.73,
+            "collateral_usd": 5000.0,
+            "annualised_yield_pct": 23.3,
             "gate4_liquidity_ok": false,
             "target_delta": 0.3,
-            "delta_gap": 0.079,
+            "delta_gap": 0.063,
             "delta_match_ok": false
           }
         },
@@ -5644,8 +5644,8 @@
         "note": "annualised_yield_pct is gross of commission; subtract round-trip fees before comparing to the tier hurdle. Delta is Black-Scholes, no dividend adjustment."
       },
       "iv_rank_to_date": {
-        "rank_pct": 59.2,
-        "sample_size": 106,
+        "rank_pct": 70.3,
+        "sample_size": 107,
         "note": "rank within stored history only; needs ~252 samples to equal a true 52-week IVR"
       }
     }
